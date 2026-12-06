@@ -186,7 +186,7 @@ def draft_day(day: Day, wbso: set) -> None:
             marks.append((m, project))
             if src == "sim_jobs":  # a job's end is a second mark (unattended overnight runs cut at 4h)
                 marks.append((min(minute_of(row["end"], day.date), m + 240), project))
-    votes = time_votes(taken, marks, blocks)
+    votes = time_votes(taken, marks, blocks, day.contracted_minutes)
 
     # 3-5. Fill the rest of the contracted day.
     booked = len(taken)
@@ -212,7 +212,7 @@ def draft_day(day: Day, wbso: set) -> None:
             day.basis[project]["split by timing of commits/jobs/tickets"] += share
 
 
-def time_votes(taken: dict, marks: list, blocks: list) -> Counter:
+def time_votes(taken: dict, marks: list, blocks: list, contract: int) -> Counter:
     """Minutes of free time per project: each free minute goes to the nearest mark.
 
     Free time is the part of the working day not covered by calendar events or
@@ -220,11 +220,17 @@ def time_votes(taken: dict, marks: list, blocks: list) -> Counter:
     (commits, ticket moves, job starts/ends) that fall inside it, minute by
     minute, to whichever mark is closest. A stretch with no marks gets nothing.
     The result is used as proportions, not as exact minutes.
+
+    The working day runs from the first piece of evidence until at least the
+    contracted hours plus a 30-minute lunch later, so work after the last
+    commit of the day still counts.
     """
     if not marks:
         return Counter()
     edges = [m for m, _ in marks] + [b[1] for b in blocks] + [b[2] for b in blocks]
-    free = [m for m in range(min(edges), max(edges)) if m not in taken]
+    start = min(edges)
+    end = max(max(edges) + 1, start + contract + 30)
+    free = [m for m in range(start, end) if m not in taken]
     runs, run = [], []
     for m in free:
         if run and m != run[-1] + 1:

@@ -21,3 +21,10 @@ One entry per working session: what was built, what broke, what's next.
 - **Broke:** (1) The keyword "training" turned "DDR PHY training sequence" into non-R&D, so keywords now match at the start of the title only. (2) Dec 26 (a Saturday and a public holiday) was treated as a day off for everyone. (3) The first attempt at timing-based splitting left too much real work unassigned. (4) The scorer crashed on an empty flag list.
 - **Known limit:** hours sometimes land on the wrong WBSO project (P1 +48h, P3 −74h over the half-year). The total is right.
 - **Next:** your Phase 2 checks (look at five misses, check the dashboard totals), then Phase 3: Supabase and the Slack confirmation loop.
+
+### Phase 2 checks (same day)
+- **Misses:** 215 of 3,315 person-days (6.5%) miss by more than 0.5h. About three quarters have the right WBSO total but the wrong project mix. The rest are time with no evidence, which is left as `unassigned` on purpose. In 27 of the wrong-mix days, a project the engineer really worked on left no trace at all that day, so no rule could have found it.
+- **Bug found while checking:** the last commit of the day fell one minute outside the time window, and work after the last piece of evidence was ignored. Fixed: accuracy went from 93.1% to 93.5%, and wrong-project days from 168 to 157.
+- **Traps:** all 165 caught by the expected rule. The seven trap-specific flags fire *only* on planted trap days. Every flag on other days is `unassigned_time` or `calendar_only_rd`: thin evidence that needs a human.
+- **Dashboard vs ledger:** they match exactly. 14,901 WBSO hours, project totals 6,182.3 / 4,566.3 / 4,152.4, 406 days needing review, 434 flags.
+- **Lesson:** the scorecard is only honest because we looked at individual misses. Two of this phase's three real bugs (the "training" keyword and the window edge) were found by reading examples, not from the headline number.

@@ -75,7 +75,7 @@ Design choices for the R&D Evidence Agent. Each entry: the decision, the options
 - **Options considered:**
   - (a) Split by the *number* of commits, jobs and tickets per project. This got 89.6% of days right, but two P2 commits counted the same as two P1 commits regardless of time.
   - (b) Give each project only the minutes nearest its evidence and leave everything else unassigned. This got 85.3%, because real work at the start and end of the day fell outside the evidence window.
-  - (c) Use (b)'s timing only to set the proportions. **Chosen: 93.1%.**
+  - (c) Use (b)'s timing only to set the proportions. **Chosen: 93.1%, later 93.5%.**
 - **Why:** (c) is the most accurate of the three and still deterministic and explainable. Every line's `basis` column says where its hours came from.
 
 ### 2026-12-06 — Match meeting types on how the title starts, not on any word
