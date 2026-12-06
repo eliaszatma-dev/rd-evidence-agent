@@ -1,0 +1,3316 @@
+person_id,date,day_type,contracted_hours,drafted_hours,wbso_hours,status,confirmed_at
+E01,2026-07-01,working,8.0,8.0,0.0,drafted,
+E01,2026-07-02,working,8.0,8.0,0.0,drafted,
+E01,2026-07-03,working,8.0,8.0,0.0,drafted,
+E01,2026-07-06,working,8.0,8.0,0.0,drafted,
+E01,2026-07-07,working,8.0,8.0,0.0,drafted,
+E01,2026-07-08,working,8.0,8.0,0.0,drafted,
+E01,2026-07-09,working,8.0,8.0,0.0,drafted,
+E01,2026-07-10,working,8.0,8.0,0.0,drafted,
+E01,2026-07-13,working,8.0,8.0,0.0,drafted,
+E01,2026-07-14,working,8.0,8.0,0.0,drafted,
+E01,2026-07-15,working,8.0,8.0,0.0,drafted,
+E01,2026-07-16,working,8.0,8.0,0.0,drafted,
+E01,2026-07-17,working,8.0,8.0,0.0,drafted,
+E01,2026-07-20,working,8.0,8.0,0.0,drafted,
+E01,2026-07-21,working,8.0,8.0,0.0,drafted,
+E01,2026-07-22,working,8.0,8.0,0.0,drafted,
+E01,2026-07-23,working,8.0,8.0,0.0,drafted,
+E01,2026-07-24,working,8.0,8.0,0.0,drafted,
+E01,2026-07-27,working,8.0,8.0,0.0,drafted,
+E01,2026-07-28,working,8.0,8.0,0.0,drafted,
+E01,2026-07-29,working,8.0,8.0,0.0,drafted,
+E01,2026-07-30,working,8.0,8.0,0.0,drafted,
+E01,2026-07-31,working,8.0,8.0,0.0,drafted,
+E01,2026-08-03,working,8.0,8.0,0.0,drafted,
+E01,2026-08-04,working,8.0,8.0,0.0,drafted,
+E01,2026-08-05,working,8.0,8.0,0.0,drafted,
+E01,2026-08-06,working,8.0,8.0,0.0,drafted,
+E01,2026-08-07,working,8.0,8.0,0.0,drafted,
+E01,2026-08-10,working,8.0,8.0,0.0,drafted,
+E01,2026-08-11,working,8.0,8.0,0.0,drafted,
+E01,2026-08-12,holiday,0.0,0.0,0.0,drafted,
+E01,2026-08-13,working,8.0,8.0,0.0,drafted,
+E01,2026-08-14,working,8.0,8.0,0.0,drafted,
+E01,2026-08-17,working,8.0,8.0,0.0,drafted,
+E01,2026-08-18,working,8.0,8.0,0.0,drafted,
+E01,2026-08-19,working,8.0,8.0,0.0,drafted,
+E01,2026-08-20,working,8.0,8.0,0.0,drafted,
+E01,2026-08-21,working,8.0,8.0,0.0,drafted,
+E01,2026-08-24,holiday,0.0,0.0,0.0,drafted,
+E01,2026-08-25,working,8.0,8.0,0.0,drafted,
+E01,2026-08-26,working,8.0,8.0,0.0,drafted,
+E01,2026-08-27,working,8.0,8.0,0.0,drafted,
+E01,2026-08-28,working,8.0,8.0,0.0,drafted,
+E01,2026-08-31,working,8.0,8.0,0.0,drafted,
+E01,2026-09-01,working,8.0,8.0,0.0,drafted,
+E01,2026-09-02,working,8.0,8.0,0.0,drafted,
+E01,2026-09-03,working,8.0,8.0,0.0,drafted,
+E01,2026-09-04,working,8.0,8.0,0.0,drafted,
+E01,2026-09-07,working,8.0,8.0,0.0,drafted,
+E01,2026-09-08,working,8.0,8.0,0.0,drafted,
+E01,2026-09-09,working,8.0,8.0,0.0,drafted,
+E01,2026-09-10,working,8.0,8.0,0.0,drafted,
+E01,2026-09-11,working,8.0,8.0,0.0,drafted,
+E01,2026-09-14,working,8.0,8.0,0.0,drafted,
+E01,2026-09-15,working,8.0,8.0,0.0,drafted,
+E01,2026-09-16,working,8.0,8.0,0.0,drafted,
+E01,2026-09-17,working,8.0,8.0,0.0,drafted,
+E01,2026-09-18,working,8.0,8.0,0.0,drafted,
+E01,2026-09-21,working,8.0,8.0,0.0,drafted,
+E01,2026-09-22,working,8.0,8.0,0.0,drafted,
+E01,2026-09-23,working,8.0,8.0,0.0,drafted,
+E01,2026-09-24,working,8.0,8.0,0.0,drafted,
+E01,2026-09-25,working,8.0,8.0,0.0,drafted,
+E01,2026-09-28,working,8.0,8.0,0.0,drafted,
+E01,2026-09-29,working,8.0,8.0,0.0,drafted,
+E01,2026-09-30,working,8.0,8.0,0.0,drafted,
+E01,2026-10-01,working,8.0,8.0,0.0,drafted,
+E01,2026-10-02,working,8.0,8.0,0.0,drafted,
+E01,2026-10-05,working,8.0,8.0,0.0,drafted,
+E01,2026-10-06,working,8.0,8.0,0.0,drafted,
+E01,2026-10-07,working,8.0,8.0,0.0,drafted,
+E01,2026-10-08,working,8.0,8.0,0.0,drafted,
+E01,2026-10-09,working,8.0,8.0,0.0,drafted,
+E01,2026-10-12,working,8.0,8.0,0.0,drafted,
+E01,2026-10-13,working,8.0,8.0,0.0,drafted,
+E01,2026-10-14,working,8.0,8.0,0.0,drafted,
+E01,2026-10-15,working,8.0,8.0,0.0,drafted,
+E01,2026-10-16,working,8.0,8.0,0.0,drafted,
+E01,2026-10-19,working,8.0,8.0,0.0,drafted,
+E01,2026-10-20,working,8.0,8.0,0.0,drafted,
+E01,2026-10-21,working,8.0,8.0,0.0,drafted,
+E01,2026-10-22,working,8.0,8.0,0.0,drafted,
+E01,2026-10-23,working,8.0,8.0,0.0,drafted,
+E01,2026-10-26,working,8.0,8.0,0.0,drafted,
+E01,2026-10-27,working,8.0,8.0,0.0,drafted,
+E01,2026-10-28,working,8.0,8.0,0.0,drafted,
+E01,2026-10-29,working,8.0,8.0,0.0,drafted,
+E01,2026-10-30,working,8.0,8.0,0.0,drafted,
+E01,2026-11-02,working,8.0,8.0,0.0,drafted,
+E01,2026-11-03,working,8.0,8.0,0.0,drafted,
+E01,2026-11-04,working,8.0,8.0,0.0,drafted,
+E01,2026-11-05,working,8.0,8.0,0.0,drafted,
+E01,2026-11-06,working,8.0,8.0,0.0,drafted,
+E01,2026-11-09,working,8.0,8.0,0.0,drafted,
+E01,2026-11-10,working,8.0,8.0,0.0,drafted,
+E01,2026-11-11,working,8.0,8.0,0.0,drafted,
+E01,2026-11-12,working,8.0,8.0,0.0,drafted,
+E01,2026-11-13,working,8.0,8.0,0.0,drafted,
+E01,2026-11-16,working,8.0,8.0,0.0,drafted,
+E01,2026-11-17,working,8.0,8.0,0.0,drafted,
+E01,2026-11-18,working,8.0,8.0,0.0,drafted,
+E01,2026-11-19,working,8.0,8.0,0.0,drafted,
+E01,2026-11-20,working,8.0,8.0,0.0,drafted,
+E01,2026-11-23,working,8.0,8.0,0.0,drafted,
+E01,2026-11-24,working,8.0,8.0,0.0,drafted,
+E01,2026-11-25,working,8.0,8.0,0.0,drafted,
+E01,2026-11-26,working,8.0,8.0,0.0,drafted,
+E01,2026-11-27,working,8.0,8.0,0.0,drafted,
+E01,2026-11-30,working,8.0,8.0,0.0,drafted,
+E01,2026-12-01,working,8.0,8.0,0.0,drafted,
+E01,2026-12-02,working,8.0,8.0,0.0,drafted,
+E01,2026-12-03,working,8.0,8.0,0.0,drafted,
+E01,2026-12-04,working,8.0,8.0,0.0,drafted,
+E01,2026-12-07,working,8.0,8.0,0.0,drafted,
+E01,2026-12-08,working,8.0,8.0,0.0,drafted,
+E01,2026-12-09,working,8.0,8.0,0.0,drafted,
+E01,2026-12-10,working,8.0,8.0,0.0,drafted,
+E01,2026-12-11,working,8.0,8.0,0.0,drafted,
+E01,2026-12-14,working,8.0,8.0,0.0,drafted,
+E01,2026-12-15,working,8.0,8.0,0.0,drafted,
+E01,2026-12-16,working,8.0,8.0,0.0,drafted,
+E01,2026-12-17,working,8.0,8.0,0.0,drafted,
+E01,2026-12-18,working,8.0,8.0,0.0,drafted,
+E01,2026-12-21,working,8.0,8.0,0.0,drafted,
+E01,2026-12-22,working,8.0,8.0,0.0,drafted,
+E01,2026-12-23,working,8.0,8.0,0.0,drafted,
+E01,2026-12-24,working,8.0,8.0,0.0,drafted,
+E01,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E01,2026-12-28,working,8.0,8.0,0.0,drafted,
+E01,2026-12-29,working,8.0,8.0,0.0,drafted,
+E01,2026-12-30,working,8.0,8.0,0.0,drafted,
+E01,2026-12-31,working,8.0,8.0,0.0,drafted,
+E02,2026-07-01,working,7.2,7.2,0.0,drafted,
+E02,2026-07-02,working,7.2,7.2,0.0,drafted,
+E02,2026-07-03,working,7.2,7.2,0.0,drafted,
+E02,2026-07-06,working,7.2,7.2,0.0,drafted,
+E02,2026-07-07,working,7.2,7.2,0.0,drafted,
+E02,2026-07-08,working,7.2,7.2,0.0,drafted,
+E02,2026-07-09,holiday,0.0,0.0,0.0,drafted,
+E02,2026-07-10,working,7.2,7.2,0.0,drafted,
+E02,2026-07-13,working,7.2,7.2,0.0,drafted,
+E02,2026-07-14,working,7.2,7.2,0.0,drafted,
+E02,2026-07-15,working,7.2,7.2,0.0,drafted,
+E02,2026-07-16,working,7.2,7.2,0.0,drafted,
+E02,2026-07-17,working,7.2,7.2,0.0,drafted,
+E02,2026-07-20,working,7.2,7.2,0.0,drafted,
+E02,2026-07-21,holiday,0.0,0.0,0.0,drafted,
+E02,2026-07-22,working,7.2,7.2,0.0,drafted,
+E02,2026-07-23,working,7.2,7.2,0.0,drafted,
+E02,2026-07-24,working,7.2,7.2,0.0,drafted,
+E02,2026-07-27,working,7.2,7.2,0.0,drafted,
+E02,2026-07-28,working,7.2,7.2,0.0,drafted,
+E02,2026-07-29,working,7.2,7.2,0.0,drafted,
+E02,2026-07-30,holiday,0.0,0.0,0.0,drafted,
+E02,2026-07-31,working,7.2,7.2,0.0,drafted,
+E02,2026-08-03,working,7.2,7.2,0.0,drafted,
+E02,2026-08-04,working,7.2,7.2,0.0,drafted,
+E02,2026-08-05,working,7.2,7.2,0.0,drafted,
+E02,2026-08-06,working,7.2,7.2,0.0,drafted,
+E02,2026-08-07,working,7.2,7.2,0.0,drafted,
+E02,2026-08-10,working,7.2,7.2,0.0,drafted,
+E02,2026-08-11,working,7.2,7.2,0.0,drafted,
+E02,2026-08-12,working,7.2,7.2,0.0,drafted,
+E02,2026-08-13,working,7.2,7.2,0.0,drafted,
+E02,2026-08-14,working,7.2,7.2,0.0,drafted,
+E02,2026-08-17,working,7.2,7.2,0.0,drafted,
+E02,2026-08-18,working,7.2,7.2,0.0,drafted,
+E02,2026-08-19,working,7.2,7.2,0.0,drafted,
+E02,2026-08-20,working,7.2,7.2,0.0,drafted,
+E02,2026-08-21,working,7.2,7.2,0.0,drafted,
+E02,2026-08-24,working,7.2,7.2,0.0,drafted,
+E02,2026-08-25,working,7.2,7.2,0.0,drafted,
+E02,2026-08-26,working,7.2,7.2,0.0,drafted,
+E02,2026-08-27,working,7.2,7.2,0.0,drafted,
+E02,2026-08-28,working,7.2,7.2,0.0,drafted,
+E02,2026-08-31,working,7.2,7.2,0.0,drafted,
+E02,2026-09-01,working,7.2,7.2,0.0,drafted,
+E02,2026-09-02,working,7.2,7.2,0.0,drafted,
+E02,2026-09-03,working,7.2,7.2,0.0,drafted,
+E02,2026-09-04,working,7.2,7.2,0.0,drafted,
+E02,2026-09-07,working,7.2,7.2,0.0,drafted,
+E02,2026-09-08,working,7.2,7.2,0.0,drafted,
+E02,2026-09-09,working,7.2,7.2,0.0,drafted,
+E02,2026-09-10,working,7.2,7.2,0.0,drafted,
+E02,2026-09-11,working,7.2,7.2,0.0,drafted,
+E02,2026-09-14,sick,0.0,0.0,0.0,drafted,
+E02,2026-09-15,working,7.2,7.2,0.0,drafted,
+E02,2026-09-16,working,7.2,7.2,0.0,drafted,
+E02,2026-09-17,working,7.2,7.2,0.0,drafted,
+E02,2026-09-18,working,7.2,7.2,0.0,drafted,
+E02,2026-09-21,holiday,0.0,0.0,0.0,drafted,
+E02,2026-09-22,working,7.2,7.2,0.0,drafted,
+E02,2026-09-23,working,7.2,7.2,0.0,drafted,
+E02,2026-09-24,working,7.2,7.2,0.0,drafted,
+E02,2026-09-25,working,7.2,7.2,0.0,drafted,
+E02,2026-09-28,working,7.2,7.2,0.0,drafted,
+E02,2026-09-29,working,7.2,7.2,0.0,drafted,
+E02,2026-09-30,working,7.2,7.2,0.0,drafted,
+E02,2026-10-01,working,7.2,7.2,0.0,drafted,
+E02,2026-10-02,working,7.2,7.2,0.0,drafted,
+E02,2026-10-05,working,7.2,7.2,0.0,drafted,
+E02,2026-10-06,working,7.2,7.2,0.0,drafted,
+E02,2026-10-07,working,7.2,7.2,0.0,drafted,
+E02,2026-10-08,working,7.2,7.2,0.0,drafted,
+E02,2026-10-09,working,7.2,7.2,0.0,drafted,
+E02,2026-10-12,working,7.2,7.2,0.0,drafted,
+E02,2026-10-13,working,7.2,7.2,0.0,drafted,
+E02,2026-10-14,working,7.2,7.2,0.0,drafted,
+E02,2026-10-15,working,7.2,7.2,0.0,drafted,
+E02,2026-10-16,working,7.2,7.2,0.0,drafted,
+E02,2026-10-19,working,7.2,7.2,0.0,drafted,
+E02,2026-10-20,working,7.2,7.2,0.0,drafted,
+E02,2026-10-21,sick,0.0,0.0,0.0,drafted,
+E02,2026-10-22,holiday,0.0,0.0,0.0,drafted,
+E02,2026-10-23,working,7.2,7.2,0.0,drafted,
+E02,2026-10-26,working,7.2,7.2,0.0,drafted,
+E02,2026-10-27,working,7.2,7.2,0.0,drafted,
+E02,2026-10-28,sick,0.0,0.0,0.0,drafted,
+E02,2026-10-29,sick,0.0,0.0,0.0,drafted,
+E02,2026-10-30,sick,0.0,0.0,0.0,drafted,
+E02,2026-11-02,working,7.2,7.2,0.0,drafted,
+E02,2026-11-03,working,7.2,7.2,0.0,drafted,
+E02,2026-11-04,working,7.2,7.2,0.0,drafted,
+E02,2026-11-05,working,7.2,7.2,0.0,drafted,
+E02,2026-11-06,sick,0.0,0.0,0.0,drafted,
+E02,2026-11-09,working,7.2,7.2,0.0,drafted,
+E02,2026-11-10,working,7.2,7.2,0.0,drafted,
+E02,2026-11-11,working,7.2,7.2,0.0,drafted,
+E02,2026-11-12,working,7.2,7.2,0.0,drafted,
+E02,2026-11-13,working,7.2,7.2,0.0,drafted,
+E02,2026-11-16,working,7.2,7.2,0.0,drafted,
+E02,2026-11-17,working,7.2,7.2,0.0,drafted,
+E02,2026-11-18,working,7.2,7.2,0.0,drafted,
+E02,2026-11-19,working,7.2,7.2,0.0,drafted,
+E02,2026-11-20,working,7.2,7.2,0.0,drafted,
+E02,2026-11-23,working,7.2,7.2,0.0,drafted,
+E02,2026-11-24,working,7.2,7.2,0.0,drafted,
+E02,2026-11-25,working,7.2,7.2,0.0,drafted,
+E02,2026-11-26,working,7.2,7.2,0.0,drafted,
+E02,2026-11-27,working,7.2,7.2,0.0,drafted,
+E02,2026-11-30,working,7.2,7.2,0.0,drafted,
+E02,2026-12-01,working,7.2,7.2,0.0,drafted,
+E02,2026-12-02,working,7.2,7.2,0.0,drafted,
+E02,2026-12-03,working,7.2,7.2,0.0,drafted,
+E02,2026-12-04,working,7.2,7.2,0.0,drafted,
+E02,2026-12-07,working,7.2,7.2,0.0,drafted,
+E02,2026-12-08,working,7.2,7.2,0.0,drafted,
+E02,2026-12-09,working,7.2,7.2,0.0,drafted,
+E02,2026-12-10,working,7.2,7.2,0.0,drafted,
+E02,2026-12-11,working,7.2,7.2,0.0,drafted,
+E02,2026-12-14,working,7.2,7.2,0.0,drafted,
+E02,2026-12-15,working,7.2,7.2,0.0,drafted,
+E02,2026-12-16,working,7.2,7.2,0.0,drafted,
+E02,2026-12-17,working,7.2,7.2,0.0,drafted,
+E02,2026-12-18,working,7.2,7.2,0.0,drafted,
+E02,2026-12-21,working,7.2,7.2,0.0,drafted,
+E02,2026-12-22,working,7.2,7.2,0.0,drafted,
+E02,2026-12-23,working,7.2,7.2,0.0,drafted,
+E02,2026-12-24,working,7.2,7.2,0.0,drafted,
+E02,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E02,2026-12-28,working,7.2,7.2,0.0,drafted,
+E02,2026-12-29,working,7.2,7.2,0.0,drafted,
+E02,2026-12-30,working,7.2,7.2,0.0,drafted,
+E02,2026-12-31,working,7.2,7.2,0.0,drafted,
+E03,2026-07-01,working,6.4,6.4,0.0,drafted,
+E03,2026-07-02,working,6.4,6.4,0.0,drafted,
+E03,2026-07-03,working,6.4,6.4,0.0,drafted,
+E03,2026-07-06,working,6.4,6.4,0.0,drafted,
+E03,2026-07-07,working,6.4,6.4,0.0,drafted,
+E03,2026-07-08,working,6.4,6.4,0.0,drafted,
+E03,2026-07-09,working,6.4,6.4,0.0,drafted,
+E03,2026-07-10,working,6.4,6.4,0.0,drafted,
+E03,2026-07-13,working,6.4,6.4,0.0,drafted,
+E03,2026-07-14,working,6.4,6.4,0.0,drafted,
+E03,2026-07-15,working,6.4,6.4,0.0,drafted,
+E03,2026-07-16,working,6.4,6.4,0.0,drafted,
+E03,2026-07-17,working,6.4,6.4,0.0,drafted,
+E03,2026-07-20,holiday,0.0,0.0,0.0,drafted,
+E03,2026-07-21,holiday,0.0,0.0,0.0,drafted,
+E03,2026-07-22,holiday,0.0,0.0,0.0,drafted,
+E03,2026-07-23,holiday,0.0,0.0,0.0,drafted,
+E03,2026-07-24,holiday,0.0,0.0,0.0,drafted,
+E03,2026-07-27,holiday,0.0,0.0,0.0,drafted,
+E03,2026-07-28,holiday,0.0,0.0,0.0,drafted,
+E03,2026-07-29,holiday,0.0,0.0,0.0,drafted,
+E03,2026-07-30,holiday,0.0,0.0,0.0,drafted,
+E03,2026-07-31,holiday,0.0,0.0,0.0,drafted,
+E03,2026-08-03,working,6.4,6.4,0.0,drafted,
+E03,2026-08-04,working,6.4,6.4,0.0,drafted,
+E03,2026-08-05,working,6.4,6.4,0.0,drafted,
+E03,2026-08-06,working,6.4,6.4,0.0,drafted,
+E03,2026-08-07,working,6.4,6.4,0.0,drafted,
+E03,2026-08-10,working,6.4,6.4,0.0,drafted,
+E03,2026-08-11,working,6.4,6.4,0.0,drafted,
+E03,2026-08-12,working,6.4,6.4,0.0,drafted,
+E03,2026-08-13,working,6.4,6.4,0.0,drafted,
+E03,2026-08-14,working,6.4,6.4,0.0,drafted,
+E03,2026-08-17,holiday,0.0,0.0,0.0,drafted,
+E03,2026-08-18,holiday,0.0,0.0,0.0,drafted,
+E03,2026-08-19,working,6.4,6.4,0.0,drafted,
+E03,2026-08-20,working,6.4,6.4,0.0,drafted,
+E03,2026-08-21,working,6.4,6.4,0.0,drafted,
+E03,2026-08-24,working,6.4,6.4,0.0,drafted,
+E03,2026-08-25,working,6.4,6.4,0.0,drafted,
+E03,2026-08-26,working,6.4,6.4,0.0,drafted,
+E03,2026-08-27,working,6.4,6.4,0.0,drafted,
+E03,2026-08-28,working,6.4,6.4,0.0,drafted,
+E03,2026-08-31,working,6.4,6.4,0.0,drafted,
+E03,2026-09-01,working,6.4,6.4,0.0,drafted,
+E03,2026-09-02,working,6.4,6.4,0.0,drafted,
+E03,2026-09-03,working,6.4,6.4,0.0,drafted,
+E03,2026-09-04,working,6.4,6.4,0.0,drafted,
+E03,2026-09-07,working,6.4,6.4,0.0,drafted,
+E03,2026-09-08,working,6.4,6.4,0.0,drafted,
+E03,2026-09-09,working,6.4,6.4,0.0,drafted,
+E03,2026-09-10,working,6.4,6.4,0.0,drafted,
+E03,2026-09-11,working,6.4,6.4,0.0,drafted,
+E03,2026-09-14,working,6.4,6.4,0.0,drafted,
+E03,2026-09-15,working,6.4,6.4,0.0,drafted,
+E03,2026-09-16,working,6.4,6.4,0.0,drafted,
+E03,2026-09-17,working,6.4,6.4,0.0,drafted,
+E03,2026-09-18,working,6.4,6.4,0.0,drafted,
+E03,2026-09-21,working,6.4,6.4,0.0,drafted,
+E03,2026-09-22,working,6.4,6.4,0.0,drafted,
+E03,2026-09-23,working,6.4,6.4,0.0,drafted,
+E03,2026-09-24,working,6.4,6.4,0.0,drafted,
+E03,2026-09-25,working,6.4,6.4,0.0,drafted,
+E03,2026-09-28,working,6.4,6.4,0.0,drafted,
+E03,2026-09-29,working,6.4,6.4,0.0,drafted,
+E03,2026-09-30,working,6.4,6.4,0.0,drafted,
+E03,2026-10-01,working,6.4,6.4,0.0,drafted,
+E03,2026-10-02,working,6.4,6.4,0.0,drafted,
+E03,2026-10-05,working,6.4,6.4,0.0,drafted,
+E03,2026-10-06,working,6.4,6.4,0.0,drafted,
+E03,2026-10-07,working,6.4,6.4,0.0,drafted,
+E03,2026-10-08,working,6.4,6.4,0.0,drafted,
+E03,2026-10-09,working,6.4,6.4,0.0,drafted,
+E03,2026-10-12,working,6.4,6.4,0.0,drafted,
+E03,2026-10-13,working,6.4,6.4,0.0,drafted,
+E03,2026-10-14,working,6.4,6.4,0.0,drafted,
+E03,2026-10-15,working,6.4,6.4,0.0,drafted,
+E03,2026-10-16,working,6.4,6.4,0.0,drafted,
+E03,2026-10-19,working,6.4,6.4,0.0,drafted,
+E03,2026-10-20,working,6.4,6.4,0.0,drafted,
+E03,2026-10-21,working,6.4,6.4,0.0,drafted,
+E03,2026-10-22,working,6.4,6.4,0.0,drafted,
+E03,2026-10-23,working,6.4,6.4,0.0,drafted,
+E03,2026-10-26,working,6.4,6.4,0.0,drafted,
+E03,2026-10-27,working,6.4,6.4,0.0,drafted,
+E03,2026-10-28,working,6.4,6.4,0.0,drafted,
+E03,2026-10-29,working,6.4,6.4,0.0,drafted,
+E03,2026-10-30,working,6.4,6.4,0.0,drafted,
+E03,2026-11-02,working,6.4,6.4,0.0,drafted,
+E03,2026-11-03,working,6.4,6.4,0.0,drafted,
+E03,2026-11-04,working,6.4,6.4,0.0,drafted,
+E03,2026-11-05,working,6.4,6.4,0.0,drafted,
+E03,2026-11-06,working,6.4,6.4,0.0,drafted,
+E03,2026-11-09,working,6.4,6.4,0.0,drafted,
+E03,2026-11-10,working,6.4,6.4,0.0,drafted,
+E03,2026-11-11,working,6.4,6.4,0.0,drafted,
+E03,2026-11-12,working,6.4,6.4,0.0,drafted,
+E03,2026-11-13,working,6.4,6.4,0.0,drafted,
+E03,2026-11-16,working,6.4,6.4,0.0,drafted,
+E03,2026-11-17,working,6.4,6.4,0.0,drafted,
+E03,2026-11-18,working,6.4,6.4,0.0,drafted,
+E03,2026-11-19,working,6.4,6.4,0.0,drafted,
+E03,2026-11-20,working,6.4,6.4,0.0,drafted,
+E03,2026-11-23,working,6.4,6.4,0.0,drafted,
+E03,2026-11-24,working,6.4,6.4,0.0,drafted,
+E03,2026-11-25,working,6.4,6.4,0.0,drafted,
+E03,2026-11-26,working,6.4,6.4,0.0,drafted,
+E03,2026-11-27,working,6.4,6.4,0.0,drafted,
+E03,2026-11-30,working,6.4,6.4,0.0,drafted,
+E03,2026-12-01,working,6.4,6.4,0.0,drafted,
+E03,2026-12-02,working,6.4,6.4,0.0,drafted,
+E03,2026-12-03,working,6.4,6.4,0.0,drafted,
+E03,2026-12-04,working,6.4,6.4,0.0,drafted,
+E03,2026-12-07,working,6.4,6.4,0.0,drafted,
+E03,2026-12-08,working,6.4,6.4,0.0,drafted,
+E03,2026-12-09,working,6.4,6.4,0.0,drafted,
+E03,2026-12-10,working,6.4,6.4,0.0,drafted,
+E03,2026-12-11,working,6.4,6.4,0.0,drafted,
+E03,2026-12-14,working,6.4,6.4,0.0,drafted,
+E03,2026-12-15,working,6.4,6.4,0.0,drafted,
+E03,2026-12-16,working,6.4,6.4,0.0,drafted,
+E03,2026-12-17,working,6.4,6.4,0.0,drafted,
+E03,2026-12-18,sick,0.0,0.0,0.0,drafted,
+E03,2026-12-21,holiday,0.0,0.0,0.0,drafted,
+E03,2026-12-22,working,6.4,6.4,0.0,drafted,
+E03,2026-12-23,working,6.4,6.4,0.0,drafted,
+E03,2026-12-24,working,6.4,6.4,0.0,drafted,
+E03,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E03,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E03,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E03,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E03,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E04,2026-07-01,working,8.0,8.0,0.0,drafted,
+E04,2026-07-02,working,8.0,8.0,0.0,drafted,
+E04,2026-07-03,working,8.0,8.0,0.0,drafted,
+E04,2026-07-06,working,8.0,8.0,0.0,drafted,
+E04,2026-07-07,working,8.0,8.0,0.0,drafted,
+E04,2026-07-08,holiday,0.0,0.0,0.0,drafted,
+E04,2026-07-09,working,8.0,8.0,0.0,drafted,
+E04,2026-07-10,working,8.0,8.0,0.0,drafted,
+E04,2026-07-13,working,8.0,8.0,0.0,drafted,
+E04,2026-07-14,working,8.0,8.0,0.0,drafted,
+E04,2026-07-15,working,8.0,8.0,0.0,drafted,
+E04,2026-07-16,working,8.0,8.0,0.0,drafted,
+E04,2026-07-17,working,8.0,8.0,0.0,drafted,
+E04,2026-07-20,working,8.0,8.0,0.0,drafted,
+E04,2026-07-21,working,8.0,8.0,0.0,drafted,
+E04,2026-07-22,working,8.0,8.0,0.0,drafted,
+E04,2026-07-23,working,8.0,8.0,0.0,drafted,
+E04,2026-07-24,working,8.0,8.0,0.0,drafted,
+E04,2026-07-27,working,8.0,8.0,0.0,drafted,
+E04,2026-07-28,working,8.0,8.0,0.0,drafted,
+E04,2026-07-29,working,8.0,8.0,0.0,drafted,
+E04,2026-07-30,working,8.0,8.0,0.0,drafted,
+E04,2026-07-31,working,8.0,8.0,0.0,drafted,
+E04,2026-08-03,working,8.0,8.0,0.0,drafted,
+E04,2026-08-04,working,8.0,8.0,0.0,drafted,
+E04,2026-08-05,working,8.0,8.0,0.0,drafted,
+E04,2026-08-06,working,8.0,8.0,0.0,drafted,
+E04,2026-08-07,working,8.0,8.0,0.0,drafted,
+E04,2026-08-10,working,8.0,8.0,0.0,drafted,
+E04,2026-08-11,working,8.0,8.0,0.0,drafted,
+E04,2026-08-12,working,8.0,8.0,0.0,drafted,
+E04,2026-08-13,working,8.0,8.0,0.0,drafted,
+E04,2026-08-14,working,8.0,8.0,0.0,drafted,
+E04,2026-08-17,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-18,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-19,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-20,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-21,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-24,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-25,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-26,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-27,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-28,holiday,0.0,0.0,0.0,drafted,
+E04,2026-08-31,holiday,0.0,0.0,0.0,drafted,
+E04,2026-09-01,holiday,0.0,0.0,0.0,drafted,
+E04,2026-09-02,holiday,0.0,0.0,0.0,drafted,
+E04,2026-09-03,holiday,0.0,0.0,0.0,drafted,
+E04,2026-09-04,holiday,0.0,0.0,0.0,drafted,
+E04,2026-09-07,working,8.0,8.0,0.0,drafted,
+E04,2026-09-08,working,8.0,8.0,0.0,drafted,
+E04,2026-09-09,working,8.0,8.0,0.0,drafted,
+E04,2026-09-10,working,8.0,8.0,0.0,drafted,
+E04,2026-09-11,working,8.0,8.0,0.0,drafted,
+E04,2026-09-14,working,8.0,8.0,0.0,drafted,
+E04,2026-09-15,working,8.0,8.0,0.0,drafted,
+E04,2026-09-16,working,8.0,8.0,0.0,drafted,
+E04,2026-09-17,working,8.0,8.0,0.0,drafted,
+E04,2026-09-18,working,8.0,8.0,0.0,drafted,
+E04,2026-09-21,working,8.0,8.0,0.0,drafted,
+E04,2026-09-22,working,8.0,8.0,0.0,drafted,
+E04,2026-09-23,holiday,0.0,0.0,0.0,drafted,
+E04,2026-09-24,sick,0.0,0.0,0.0,drafted,
+E04,2026-09-25,working,8.0,8.0,0.0,drafted,
+E04,2026-09-28,working,8.0,8.0,0.0,drafted,
+E04,2026-09-29,working,8.0,8.0,0.0,drafted,
+E04,2026-09-30,working,8.0,8.0,0.0,drafted,
+E04,2026-10-01,working,8.0,8.0,0.0,drafted,
+E04,2026-10-02,working,8.0,8.0,0.0,drafted,
+E04,2026-10-05,working,8.0,8.0,0.0,drafted,
+E04,2026-10-06,working,8.0,8.0,0.0,drafted,
+E04,2026-10-07,working,8.0,8.0,0.0,drafted,
+E04,2026-10-08,working,8.0,8.0,0.0,drafted,
+E04,2026-10-09,working,8.0,8.0,0.0,drafted,
+E04,2026-10-12,working,8.0,8.0,0.0,drafted,
+E04,2026-10-13,working,8.0,8.0,0.0,drafted,
+E04,2026-10-14,working,8.0,8.0,0.0,drafted,
+E04,2026-10-15,working,8.0,8.0,0.0,drafted,
+E04,2026-10-16,working,8.0,8.0,0.0,drafted,
+E04,2026-10-19,working,8.0,8.0,0.0,drafted,
+E04,2026-10-20,working,8.0,8.0,0.0,drafted,
+E04,2026-10-21,working,8.0,8.0,0.0,drafted,
+E04,2026-10-22,working,8.0,8.0,0.0,drafted,
+E04,2026-10-23,working,8.0,8.0,0.0,drafted,
+E04,2026-10-26,working,8.0,8.0,0.0,drafted,
+E04,2026-10-27,working,8.0,8.0,0.0,drafted,
+E04,2026-10-28,working,8.0,8.0,0.0,drafted,
+E04,2026-10-29,working,8.0,8.0,0.0,drafted,
+E04,2026-10-30,working,8.0,8.0,0.0,drafted,
+E04,2026-11-02,working,8.0,8.0,0.0,drafted,
+E04,2026-11-03,working,8.0,8.0,0.0,drafted,
+E04,2026-11-04,working,8.0,8.0,0.0,drafted,
+E04,2026-11-05,working,8.0,8.0,0.0,drafted,
+E04,2026-11-06,working,8.0,8.0,0.0,drafted,
+E04,2026-11-09,working,8.0,8.0,0.0,drafted,
+E04,2026-11-10,working,8.0,8.0,0.0,drafted,
+E04,2026-11-11,working,8.0,8.0,0.0,drafted,
+E04,2026-11-12,working,8.0,8.0,0.0,drafted,
+E04,2026-11-13,working,8.0,8.0,0.0,drafted,
+E04,2026-11-16,working,8.0,8.0,0.0,drafted,
+E04,2026-11-17,working,8.0,8.0,0.0,drafted,
+E04,2026-11-18,working,8.0,8.0,0.0,drafted,
+E04,2026-11-19,working,8.0,8.0,0.0,drafted,
+E04,2026-11-20,working,8.0,8.0,0.0,drafted,
+E04,2026-11-23,working,8.0,8.0,0.0,drafted,
+E04,2026-11-24,working,8.0,8.0,0.0,drafted,
+E04,2026-11-25,working,8.0,8.0,0.0,drafted,
+E04,2026-11-26,working,8.0,8.0,0.0,drafted,
+E04,2026-11-27,working,8.0,8.0,0.0,drafted,
+E04,2026-11-30,working,8.0,8.0,0.0,drafted,
+E04,2026-12-01,working,8.0,8.0,0.0,drafted,
+E04,2026-12-02,working,8.0,8.0,0.0,drafted,
+E04,2026-12-03,working,8.0,8.0,0.0,drafted,
+E04,2026-12-04,working,8.0,8.0,0.0,drafted,
+E04,2026-12-07,working,8.0,8.0,0.0,drafted,
+E04,2026-12-08,working,8.0,8.0,0.0,drafted,
+E04,2026-12-09,working,8.0,8.0,0.0,drafted,
+E04,2026-12-10,working,8.0,8.0,0.0,drafted,
+E04,2026-12-11,working,8.0,8.0,0.0,drafted,
+E04,2026-12-14,working,8.0,8.0,0.0,drafted,
+E04,2026-12-15,working,8.0,8.0,0.0,drafted,
+E04,2026-12-16,working,8.0,8.0,0.0,drafted,
+E04,2026-12-17,working,8.0,8.0,0.0,drafted,
+E04,2026-12-18,working,8.0,8.0,0.0,drafted,
+E04,2026-12-21,working,8.0,8.0,0.0,drafted,
+E04,2026-12-22,working,8.0,8.0,0.0,drafted,
+E04,2026-12-23,working,8.0,8.0,0.0,drafted,
+E04,2026-12-24,working,8.0,8.0,0.0,drafted,
+E04,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E04,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E04,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E04,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E04,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E05,2026-07-01,working,6.4,6.4,0.0,drafted,
+E05,2026-07-02,working,6.4,6.4,0.0,drafted,
+E05,2026-07-03,working,6.4,6.4,0.0,drafted,
+E05,2026-07-06,working,6.4,6.4,0.0,drafted,
+E05,2026-07-07,working,6.4,6.4,0.0,drafted,
+E05,2026-07-08,working,6.4,6.4,0.0,drafted,
+E05,2026-07-09,working,6.4,6.4,0.0,drafted,
+E05,2026-07-10,working,6.4,6.4,0.0,drafted,
+E05,2026-07-13,working,6.4,6.4,0.0,drafted,
+E05,2026-07-14,working,6.4,6.4,0.0,drafted,
+E05,2026-07-15,working,6.4,6.4,0.0,drafted,
+E05,2026-07-16,working,6.4,6.4,0.0,drafted,
+E05,2026-07-17,working,6.4,6.4,0.0,drafted,
+E05,2026-07-20,working,6.4,6.4,0.0,drafted,
+E05,2026-07-21,working,6.4,6.4,0.0,drafted,
+E05,2026-07-22,working,6.4,6.4,0.0,drafted,
+E05,2026-07-23,working,6.4,6.4,0.0,drafted,
+E05,2026-07-24,working,6.4,6.4,0.0,drafted,
+E05,2026-07-27,working,6.4,6.4,0.0,drafted,
+E05,2026-07-28,working,6.4,6.4,0.0,drafted,
+E05,2026-07-29,working,6.4,6.4,0.0,drafted,
+E05,2026-07-30,working,6.4,6.4,0.0,drafted,
+E05,2026-07-31,working,6.4,6.4,0.0,drafted,
+E05,2026-08-03,working,6.4,6.4,0.0,drafted,
+E05,2026-08-04,working,6.4,6.4,0.0,drafted,
+E05,2026-08-05,working,6.4,6.4,0.0,drafted,
+E05,2026-08-06,working,6.4,6.4,0.0,drafted,
+E05,2026-08-07,working,6.4,6.4,0.0,drafted,
+E05,2026-08-10,working,6.4,6.4,0.0,drafted,
+E05,2026-08-11,working,6.4,6.4,0.0,drafted,
+E05,2026-08-12,working,6.4,6.4,0.0,drafted,
+E05,2026-08-13,working,6.4,6.4,0.0,drafted,
+E05,2026-08-14,working,6.4,6.4,0.0,drafted,
+E05,2026-08-17,holiday,0.0,0.0,0.0,drafted,
+E05,2026-08-18,holiday,0.0,0.0,0.0,drafted,
+E05,2026-08-19,holiday,0.0,0.0,0.0,drafted,
+E05,2026-08-20,holiday,0.0,0.0,0.0,drafted,
+E05,2026-08-21,holiday,0.0,0.0,0.0,drafted,
+E05,2026-08-24,working,6.4,6.4,0.0,drafted,
+E05,2026-08-25,working,6.4,6.4,0.0,drafted,
+E05,2026-08-26,working,6.4,6.4,0.0,drafted,
+E05,2026-08-27,working,6.4,6.4,0.0,drafted,
+E05,2026-08-28,working,6.4,6.4,0.0,drafted,
+E05,2026-08-31,working,6.4,6.4,0.0,drafted,
+E05,2026-09-01,working,6.4,6.4,0.0,drafted,
+E05,2026-09-02,working,6.4,6.4,0.0,drafted,
+E05,2026-09-03,working,6.4,6.4,0.0,drafted,
+E05,2026-09-04,working,6.4,6.4,0.0,drafted,
+E05,2026-09-07,working,6.4,6.4,0.0,drafted,
+E05,2026-09-08,working,6.4,6.4,0.0,drafted,
+E05,2026-09-09,working,6.4,6.4,0.0,drafted,
+E05,2026-09-10,working,6.4,6.4,0.0,drafted,
+E05,2026-09-11,working,6.4,6.4,0.0,drafted,
+E05,2026-09-14,working,6.4,6.4,0.0,drafted,
+E05,2026-09-15,working,6.4,6.4,0.0,drafted,
+E05,2026-09-16,working,6.4,6.4,0.0,drafted,
+E05,2026-09-17,working,6.4,6.4,0.0,drafted,
+E05,2026-09-18,working,6.4,6.4,0.0,drafted,
+E05,2026-09-21,working,6.4,6.4,0.0,drafted,
+E05,2026-09-22,working,6.4,6.4,0.0,drafted,
+E05,2026-09-23,working,6.4,6.4,0.0,drafted,
+E05,2026-09-24,working,6.4,6.4,0.0,drafted,
+E05,2026-09-25,working,6.4,6.4,0.0,drafted,
+E05,2026-09-28,working,6.4,6.4,0.0,drafted,
+E05,2026-09-29,working,6.4,6.4,0.0,drafted,
+E05,2026-09-30,working,6.4,6.4,0.0,drafted,
+E05,2026-10-01,working,6.4,6.4,0.0,drafted,
+E05,2026-10-02,working,6.4,6.4,0.0,drafted,
+E05,2026-10-05,working,6.4,6.4,0.0,drafted,
+E05,2026-10-06,working,6.4,6.4,0.0,drafted,
+E05,2026-10-07,sick,0.0,0.0,0.0,drafted,
+E05,2026-10-08,working,6.4,6.4,0.0,drafted,
+E05,2026-10-09,working,6.4,6.4,0.0,drafted,
+E05,2026-10-12,working,6.4,6.4,0.0,drafted,
+E05,2026-10-13,working,6.4,6.4,0.0,drafted,
+E05,2026-10-14,working,6.4,6.4,0.0,drafted,
+E05,2026-10-15,working,6.4,6.4,0.0,drafted,
+E05,2026-10-16,working,6.4,6.4,0.0,drafted,
+E05,2026-10-19,working,6.4,6.4,0.0,drafted,
+E05,2026-10-20,holiday,0.0,0.0,0.0,drafted,
+E05,2026-10-21,working,6.4,6.4,0.0,drafted,
+E05,2026-10-22,working,6.4,6.4,0.0,drafted,
+E05,2026-10-23,working,6.4,6.4,0.0,drafted,
+E05,2026-10-26,working,6.4,6.4,0.0,drafted,
+E05,2026-10-27,working,6.4,6.4,0.0,drafted,
+E05,2026-10-28,working,6.4,6.4,0.0,drafted,
+E05,2026-10-29,working,6.4,6.4,0.0,drafted,
+E05,2026-10-30,working,6.4,6.4,0.0,drafted,
+E05,2026-11-02,working,6.4,6.4,0.0,drafted,
+E05,2026-11-03,working,6.4,6.4,0.0,drafted,
+E05,2026-11-04,working,6.4,6.4,0.0,drafted,
+E05,2026-11-05,working,6.4,6.4,0.0,drafted,
+E05,2026-11-06,working,6.4,6.4,0.0,drafted,
+E05,2026-11-09,working,6.4,6.4,0.0,drafted,
+E05,2026-11-10,working,6.4,6.4,0.0,drafted,
+E05,2026-11-11,working,6.4,6.4,0.0,drafted,
+E05,2026-11-12,working,6.4,6.4,0.0,drafted,
+E05,2026-11-13,working,6.4,6.4,0.0,drafted,
+E05,2026-11-16,working,6.4,6.4,0.0,drafted,
+E05,2026-11-17,working,6.4,6.4,0.0,drafted,
+E05,2026-11-18,working,6.4,6.4,0.0,drafted,
+E05,2026-11-19,working,6.4,6.4,0.0,drafted,
+E05,2026-11-20,working,6.4,6.4,0.0,drafted,
+E05,2026-11-23,working,6.4,6.4,0.0,drafted,
+E05,2026-11-24,working,6.4,6.4,0.0,drafted,
+E05,2026-11-25,working,6.4,6.4,0.0,drafted,
+E05,2026-11-26,working,6.4,6.4,0.0,drafted,
+E05,2026-11-27,holiday,0.0,0.0,0.0,drafted,
+E05,2026-11-30,working,6.4,6.4,0.0,drafted,
+E05,2026-12-01,working,6.4,6.4,0.0,drafted,
+E05,2026-12-02,working,6.4,6.4,0.0,drafted,
+E05,2026-12-03,working,6.4,6.4,0.0,drafted,
+E05,2026-12-04,working,6.4,6.4,0.0,drafted,
+E05,2026-12-07,working,6.4,6.4,0.0,drafted,
+E05,2026-12-08,working,6.4,6.4,0.0,drafted,
+E05,2026-12-09,working,6.4,6.4,0.0,drafted,
+E05,2026-12-10,working,6.4,6.4,0.0,drafted,
+E05,2026-12-11,working,6.4,6.4,0.0,drafted,
+E05,2026-12-14,working,6.4,6.4,0.0,drafted,
+E05,2026-12-15,working,6.4,6.4,0.0,drafted,
+E05,2026-12-16,working,6.4,6.4,0.0,drafted,
+E05,2026-12-17,working,6.4,6.4,0.0,drafted,
+E05,2026-12-18,working,6.4,6.4,0.0,drafted,
+E05,2026-12-21,working,6.4,6.4,0.0,drafted,
+E05,2026-12-22,working,6.4,6.4,0.0,drafted,
+E05,2026-12-23,working,6.4,6.4,0.0,drafted,
+E05,2026-12-24,working,6.4,6.4,0.0,drafted,
+E05,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E05,2026-12-28,working,6.4,6.4,0.0,drafted,
+E05,2026-12-29,working,6.4,6.4,0.0,drafted,
+E05,2026-12-30,working,6.4,6.4,0.0,drafted,
+E05,2026-12-31,working,6.4,6.4,0.0,drafted,
+E06,2026-07-01,working,8.0,8.0,7.5,needs_review,2026-07-03 17:58
+E06,2026-07-02,sick,0.0,0.0,0.0,drafted,
+E06,2026-07-03,sick,0.0,0.0,0.0,drafted,
+E06,2026-07-06,sick,0.0,0.0,0.0,drafted,
+E06,2026-07-07,working,8.0,8.0,6.5,drafted,2026-07-09 17:31
+E06,2026-07-08,working,8.0,8.0,5.5,drafted,2026-07-08 17:02
+E06,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-09 16:21
+E06,2026-07-10,working,8.0,8.0,6.5,drafted,2026-07-10 17:14
+E06,2026-07-13,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-14,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-15,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-16,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-17,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-20,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-21,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-22,holiday,0.0,0.0,0.0,needs_review,
+E06,2026-07-23,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-24,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-27,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-28,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-29,holiday,0.0,0.0,0.0,needs_review,
+E06,2026-07-30,holiday,0.0,0.0,0.0,drafted,
+E06,2026-07-31,holiday,0.0,0.0,0.0,drafted,
+E06,2026-08-03,working,8.0,8.0,6.5,drafted,2026-08-04 17:38
+E06,2026-08-04,working,8.0,8.0,3.5,needs_review,2026-08-04 17:29
+E06,2026-08-05,working,8.0,8.0,7.5,drafted,2026-08-07 17:59
+E06,2026-08-06,working,8.0,8.0,7.5,drafted,2026-08-10 17:42
+E06,2026-08-07,working,8.0,8.0,6.5,drafted,2026-08-07 17:50
+E06,2026-08-10,working,8.0,8.0,6.5,drafted,2026-08-10 16:18
+E06,2026-08-11,working,8.0,8.0,6.5,drafted,2026-08-12 17:01
+E06,2026-08-12,working,8.0,8.0,7.5,drafted,2026-08-12 17:06
+E06,2026-08-13,working,8.0,8.0,5.5,drafted,2026-08-14 16:42
+E06,2026-08-14,working,8.0,8.0,4.5,drafted,2026-08-18 17:04
+E06,2026-08-17,working,8.0,8.0,6.5,drafted,2026-08-18 17:44
+E06,2026-08-18,working,8.0,8.0,7.5,drafted,2026-08-18 18:05
+E06,2026-08-19,holiday,0.0,0.0,0.0,needs_review,
+E06,2026-08-20,working,8.0,8.0,6.5,drafted,2026-08-25 18:08
+E06,2026-08-21,working,8.0,8.0,7.5,drafted,2026-08-24 16:37
+E06,2026-08-24,working,8.0,8.0,6.5,drafted,2026-08-25 17:03
+E06,2026-08-25,working,8.0,8.0,7.5,drafted,2026-08-26 17:46
+E06,2026-08-26,sick,0.0,0.0,0.0,drafted,
+E06,2026-08-27,sick,0.0,0.0,0.0,drafted,
+E06,2026-08-28,working,8.0,8.0,4.75,needs_review,2026-09-02 18:30
+E06,2026-08-31,working,8.0,8.0,4.5,drafted,2026-08-31 16:40
+E06,2026-09-01,working,8.0,8.0,5.5,drafted,2026-09-01 18:27
+E06,2026-09-02,working,8.0,8.0,5.0,drafted,2026-09-02 16:41
+E06,2026-09-03,working,8.0,8.0,7.5,drafted,2026-09-03 17:03
+E06,2026-09-04,working,8.0,8.0,7.5,drafted,2026-09-07 16:37
+E06,2026-09-07,working,8.0,8.0,6.5,drafted,2026-09-09 16:10
+E06,2026-09-08,working,8.0,8.0,6.5,drafted,2026-09-08 18:14
+E06,2026-09-09,working,8.0,8.0,7.5,drafted,2026-09-10 16:05
+E06,2026-09-10,working,8.0,8.0,5.5,drafted,2026-09-14 16:49
+E06,2026-09-11,working,8.0,8.0,5.5,drafted,2026-09-15 18:07
+E06,2026-09-14,working,8.0,8.0,5.5,drafted,2026-09-16 16:21
+E06,2026-09-15,working,8.0,8.0,3.5,needs_review,2026-09-15 16:56
+E06,2026-09-16,working,8.0,8.0,6.5,needs_review,2026-09-16 17:12
+E06,2026-09-17,working,8.0,8.0,5.5,drafted,2026-09-18 18:03
+E06,2026-09-18,working,8.0,8.0,7.5,drafted,2026-09-18 17:27
+E06,2026-09-21,working,8.0,8.0,5.5,drafted,2026-09-21 18:05
+E06,2026-09-22,working,8.0,8.0,6.5,drafted,2026-09-23 17:56
+E06,2026-09-23,holiday,0.0,0.0,0.0,drafted,
+E06,2026-09-24,working,8.0,8.0,7.5,drafted,2026-09-24 16:37
+E06,2026-09-25,working,8.0,8.0,6.5,drafted,2026-09-29 16:06
+E06,2026-09-28,working,8.0,8.0,5.5,drafted,2026-09-29 17:29
+E06,2026-09-29,working,8.0,8.0,6.5,drafted,2026-09-29 18:01
+E06,2026-09-30,working,8.0,8.0,7.5,drafted,2026-10-01 18:17
+E06,2026-10-01,working,8.0,8.0,6.5,drafted,2026-10-02 17:44
+E06,2026-10-02,working,8.0,8.0,7.5,drafted,2026-10-02 17:22
+E06,2026-10-05,working,8.0,8.0,4.25,needs_review,2026-10-05 18:14
+E06,2026-10-06,working,8.0,8.0,6.5,drafted,2026-10-06 18:01
+E06,2026-10-07,working,8.0,8.0,6.5,drafted,2026-10-08 17:57
+E06,2026-10-08,working,8.0,8.0,5.5,drafted,2026-10-08 17:04
+E06,2026-10-09,working,8.0,8.0,6.5,drafted,2026-10-13 17:07
+E06,2026-10-12,working,8.0,8.0,6.5,drafted,2026-10-13 16:40
+E06,2026-10-13,working,8.0,8.0,5.5,drafted,2026-10-15 18:27
+E06,2026-10-14,working,8.0,8.0,5.5,drafted,2026-10-15 18:14
+E06,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-20 16:05
+E06,2026-10-16,working,8.0,8.0,7.5,drafted,2026-10-16 16:14
+E06,2026-10-19,working,8.0,8.0,6.5,drafted,2026-10-20 17:21
+E06,2026-10-20,working,8.0,8.0,6.5,drafted,2026-10-23 17:55
+E06,2026-10-21,working,8.0,8.0,7.5,drafted,2026-10-26 17:37
+E06,2026-10-22,working,8.0,8.0,7.5,drafted,2026-10-22 18:17
+E06,2026-10-23,working,8.0,8.0,6.5,drafted,2026-10-26 17:25
+E06,2026-10-26,working,8.0,8.0,4.25,needs_review,2026-10-26 16:15
+E06,2026-10-27,working,8.0,8.0,6.5,drafted,2026-10-30 17:05
+E06,2026-10-28,working,8.0,8.0,5.5,drafted,2026-10-28 17:06
+E06,2026-10-29,working,8.0,8.0,7.5,drafted,2026-10-30 16:34
+E06,2026-10-30,working,8.0,8.0,6.5,drafted,2026-10-30 16:18
+E06,2026-11-02,working,8.0,8.0,5.5,drafted,2026-11-03 17:46
+E06,2026-11-03,working,8.0,8.0,6.5,drafted,2026-11-03 17:19
+E06,2026-11-04,working,8.0,8.0,4.5,drafted,2026-11-06 16:14
+E06,2026-11-05,working,8.0,8.0,6.25,needs_review,2026-11-06 16:19
+E06,2026-11-06,working,8.0,8.0,7.5,drafted,2026-11-10 16:17
+E06,2026-11-09,working,8.0,8.0,5.5,drafted,2026-11-09 18:29
+E06,2026-11-10,working,8.0,8.0,4.0,drafted,2026-11-10 16:41
+E06,2026-11-11,working,8.0,8.0,6.5,drafted,2026-11-12 18:11
+E06,2026-11-12,working,8.0,8.0,6.5,needs_review,2026-12-07 18:16
+E06,2026-11-13,working,8.0,8.0,7.5,drafted,2026-11-16 16:23
+E06,2026-11-16,working,8.0,8.0,6.5,drafted,2026-11-17 18:02
+E06,2026-11-17,working,8.0,8.0,6.5,drafted,2026-11-18 17:02
+E06,2026-11-18,working,8.0,8.0,6.5,drafted,2026-11-19 16:53
+E06,2026-11-19,working,8.0,8.0,7.5,drafted,2026-11-20 16:19
+E06,2026-11-20,working,8.0,8.0,7.5,drafted,2026-11-25 17:12
+E06,2026-11-23,working,8.0,8.0,6.5,drafted,2026-11-23 17:34
+E06,2026-11-24,working,8.0,8.0,5.0,needs_review,2026-11-27 16:48
+E06,2026-11-25,working,8.0,8.0,6.5,needs_review,2026-11-25 18:07
+E06,2026-11-26,working,8.0,8.0,5.5,drafted,2026-11-26 17:20
+E06,2026-11-27,working,8.0,8.0,6.5,needs_review,2026-12-02 16:38
+E06,2026-11-30,working,8.0,8.0,6.25,needs_review,2026-12-01 17:09
+E06,2026-12-01,working,8.0,8.0,7.25,needs_review,2026-12-01 16:50
+E06,2026-12-02,working,8.0,8.0,6.5,drafted,2026-12-03 18:11
+E06,2026-12-03,working,8.0,8.0,6.5,drafted,2026-12-08 18:27
+E06,2026-12-04,working,8.0,8.0,6.5,needs_review,2026-12-08 16:12
+E06,2026-12-07,working,8.0,8.0,5.5,drafted,2026-12-09 16:27
+E06,2026-12-08,working,8.0,8.0,6.5,drafted,2026-12-10 16:19
+E06,2026-12-09,working,8.0,8.0,6.5,drafted,2026-12-10 17:13
+E06,2026-12-10,working,8.0,8.0,6.5,drafted,2026-12-11 18:06
+E06,2026-12-11,working,8.0,8.0,6.5,drafted,2026-12-14 16:09
+E06,2026-12-14,working,8.0,8.0,6.5,drafted,2026-12-14 17:35
+E06,2026-12-15,working,8.0,8.0,6.25,needs_review,2026-12-16 17:08
+E06,2026-12-16,working,8.0,8.0,7.5,drafted,2026-12-17 16:27
+E06,2026-12-17,working,8.0,8.0,7.5,drafted,2026-12-22 16:14
+E06,2026-12-18,working,8.0,8.0,7.5,drafted,2026-12-18 17:35
+E06,2026-12-21,working,8.0,8.0,5.5,drafted,2026-12-24 17:56
+E06,2026-12-22,working,8.0,8.0,6.5,drafted,2026-12-22 18:08
+E06,2026-12-23,working,8.0,8.0,6.5,drafted,2026-12-23 17:39
+E06,2026-12-24,working,8.0,8.0,7.5,drafted,2026-12-24 18:02
+E06,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E06,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E06,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E06,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E06,2026-12-31,holiday,0.0,0.0,0.0,needs_review,
+E07,2026-07-01,working,7.2,7.2,6.7,needs_review,
+E07,2026-07-02,working,7.2,7.2,6.7,drafted,2026-07-03 18:18
+E07,2026-07-03,working,7.2,7.2,6.7,drafted,2026-07-03 16:48
+E07,2026-07-06,working,7.2,7.2,6.2,drafted,2026-07-07 16:31
+E07,2026-07-07,working,7.2,7.2,6.2,drafted,2026-07-07 17:32
+E07,2026-07-08,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-09,working,7.2,7.2,5.7,drafted,2026-07-09 17:39
+E07,2026-07-10,working,7.2,7.2,6.7,drafted,2026-07-10 17:10
+E07,2026-07-13,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-14,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-15,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-16,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-17,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-18,weekend,0.0,0.0,0.0,needs_review,
+E07,2026-07-20,holiday,0.0,0.0,0.0,needs_review,
+E07,2026-07-21,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-22,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-23,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-24,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-27,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-28,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-29,holiday,0.0,0.0,0.0,drafted,
+E07,2026-07-30,holiday,0.0,0.0,0.0,needs_review,
+E07,2026-07-31,holiday,0.0,0.0,0.0,drafted,
+E07,2026-08-03,working,7.2,7.2,6.2,drafted,2026-08-03 18:23
+E07,2026-08-04,working,7.2,7.2,6.2,drafted,2026-08-04 17:52
+E07,2026-08-05,working,7.2,7.2,6.7,drafted,2026-08-05 18:27
+E07,2026-08-06,working,7.2,7.2,6.7,drafted,2026-08-11 17:04
+E07,2026-08-07,working,7.2,7.2,4.7,drafted,2026-08-07 18:11
+E07,2026-08-10,working,7.2,7.2,6.2,drafted,2026-08-11 16:06
+E07,2026-08-11,working,7.2,7.2,6.2,drafted,2026-08-11 17:00
+E07,2026-08-12,working,7.2,7.2,5.7,drafted,2026-08-12 16:45
+E07,2026-08-13,working,7.2,7.2,6.7,drafted,2026-08-18 16:50
+E07,2026-08-14,working,7.2,7.2,6.7,drafted,2026-08-17 18:28
+E07,2026-08-17,working,7.2,7.2,6.2,drafted,2026-08-18 17:25
+E07,2026-08-18,working,7.2,7.2,6.2,drafted,2026-08-20 17:46
+E07,2026-08-19,working,7.2,7.2,6.7,drafted,2026-08-24 16:50
+E07,2026-08-20,holiday,0.0,0.0,0.0,drafted,
+E07,2026-08-21,working,7.2,7.2,6.7,drafted,2026-08-25 18:17
+E07,2026-08-23,weekend,0.0,0.0,0.0,needs_review,
+E07,2026-08-24,working,7.2,7.2,6.2,drafted,2026-08-24 17:32
+E07,2026-08-25,holiday,0.0,0.0,0.0,drafted,
+E07,2026-08-26,working,7.2,7.2,6.7,drafted,2026-08-26 18:12
+E07,2026-08-27,working,7.2,7.2,6.7,drafted,2026-08-28 16:50
+E07,2026-08-28,working,7.2,7.2,6.7,drafted,2026-09-01 17:12
+E07,2026-08-31,working,7.2,7.2,6.2,drafted,2026-09-02 16:28
+E07,2026-09-01,working,7.2,7.2,4.7,needs_review,2026-09-04 16:36
+E07,2026-09-02,working,7.2,7.2,6.7,drafted,2026-09-02 16:05
+E07,2026-09-03,working,7.2,7.2,6.7,needs_review,2026-09-07 17:38
+E07,2026-09-04,working,7.2,7.2,6.7,needs_review,2026-09-04 16:20
+E07,2026-09-07,working,7.2,7.2,6.2,drafted,2026-09-07 16:42
+E07,2026-09-08,working,7.2,7.2,6.2,drafted,2026-09-08 16:55
+E07,2026-09-09,working,7.2,7.2,6.7,needs_review,2026-09-14 16:49
+E07,2026-09-10,working,7.2,7.2,6.7,drafted,2026-09-15 17:40
+E07,2026-09-11,working,7.2,7.2,6.7,drafted,2026-09-11 18:08
+E07,2026-09-14,working,7.2,7.2,6.2,drafted,2026-09-14 17:30
+E07,2026-09-15,working,7.2,7.2,6.2,drafted,2026-09-17 17:33
+E07,2026-09-16,working,7.2,7.2,6.7,drafted,2026-09-17 17:10
+E07,2026-09-17,working,7.2,7.2,5.7,drafted,2026-09-21 17:55
+E07,2026-09-18,working,7.2,7.2,6.7,drafted,2026-09-22 17:34
+E07,2026-09-21,working,7.2,7.2,6.2,needs_review,2026-09-24 16:34
+E07,2026-09-22,working,7.2,7.2,6.2,drafted,2026-09-22 17:18
+E07,2026-09-23,working,7.2,7.2,4.7,drafted,2026-09-25 17:58
+E07,2026-09-24,working,7.2,7.2,5.7,drafted,2026-09-25 17:53
+E07,2026-09-25,holiday,0.0,0.0,0.0,drafted,
+E07,2026-09-28,working,7.2,7.2,6.2,needs_review,2026-10-26 18:03
+E07,2026-09-29,working,7.2,7.2,6.2,drafted,2026-09-29 16:32
+E07,2026-09-30,working,7.2,7.2,6.7,drafted,2026-10-02 17:13
+E07,2026-10-01,working,7.2,7.2,6.7,drafted,2026-10-05 16:24
+E07,2026-10-02,working,7.2,7.2,6.7,drafted,2026-10-02 17:31
+E07,2026-10-05,working,7.2,7.2,6.2,drafted,2026-10-06 17:49
+E07,2026-10-06,working,7.2,7.2,6.2,drafted,2026-10-09 16:50
+E07,2026-10-07,working,7.2,7.2,6.7,drafted,2026-10-07 17:41
+E07,2026-10-08,working,7.2,7.2,6.7,drafted,2026-10-09 18:10
+E07,2026-10-09,working,7.2,7.2,6.7,needs_review,2026-10-09 16:55
+E07,2026-10-12,working,7.2,7.2,6.2,drafted,2026-10-14 16:25
+E07,2026-10-13,working,7.2,7.2,6.2,drafted,2026-10-13 16:02
+E07,2026-10-14,working,7.2,7.2,6.7,drafted,2026-10-14 18:04
+E07,2026-10-15,working,7.2,7.2,6.7,needs_review,2026-10-16 17:36
+E07,2026-10-16,working,7.2,7.2,6.7,needs_review,2026-10-21 16:32
+E07,2026-10-18,weekend,0.0,0.0,0.0,needs_review,
+E07,2026-10-19,working,7.2,7.2,6.2,drafted,2026-10-20 16:15
+E07,2026-10-20,working,7.2,7.2,6.2,drafted,2026-10-20 17:46
+E07,2026-10-21,working,7.2,7.2,6.7,drafted,2026-10-22 16:58
+E07,2026-10-22,working,7.2,7.2,6.7,drafted,2026-10-27 18:16
+E07,2026-10-23,working,7.2,7.2,5.7,drafted,2026-10-26 18:01
+E07,2026-10-26,working,7.2,7.2,6.2,drafted,2026-10-27 17:34
+E07,2026-10-27,working,7.2,7.2,6.2,drafted,2026-10-28 18:17
+E07,2026-10-28,working,7.2,7.2,6.7,drafted,2026-10-28 16:41
+E07,2026-10-29,working,7.2,7.2,6.7,drafted,2026-10-30 16:10
+E07,2026-10-30,working,7.2,7.2,6.7,drafted,2026-11-04 16:06
+E07,2026-11-02,working,7.2,7.2,6.2,drafted,2026-11-04 17:04
+E07,2026-11-03,working,7.2,7.2,6.2,drafted,2026-11-04 16:41
+E07,2026-11-04,working,7.2,7.2,6.7,drafted,2026-11-06 17:29
+E07,2026-11-05,working,7.2,7.2,6.7,drafted,2026-11-05 18:12
+E07,2026-11-06,working,7.2,7.2,6.7,drafted,2026-11-06 16:30
+E07,2026-11-09,working,7.2,7.2,6.2,drafted,2026-11-09 17:37
+E07,2026-11-10,working,7.2,7.2,6.2,drafted,2026-11-11 17:15
+E07,2026-11-11,working,7.2,7.2,6.7,drafted,2026-11-12 16:48
+E07,2026-11-12,working,7.2,7.2,6.7,drafted,2026-11-17 17:23
+E07,2026-11-13,working,7.2,7.2,6.7,drafted,2026-11-17 17:19
+E07,2026-11-16,working,7.2,7.2,6.2,drafted,2026-11-16 17:23
+E07,2026-11-17,working,7.2,7.2,5.2,needs_review,2026-11-17 17:01
+E07,2026-11-18,working,7.2,7.2,6.7,needs_review,2026-11-18 17:43
+E07,2026-11-19,working,7.2,7.2,6.7,drafted,2026-11-20 17:49
+E07,2026-11-20,working,7.2,7.2,6.7,drafted,2026-11-25 17:53
+E07,2026-11-23,working,7.2,7.2,5.2,drafted,2026-11-26 18:06
+E07,2026-11-24,working,7.2,7.2,6.2,drafted,2026-11-27 18:04
+E07,2026-11-25,working,7.2,7.2,6.7,needs_review,2026-11-30 17:14
+E07,2026-11-26,working,7.2,7.2,6.7,needs_review,2026-11-26 17:52
+E07,2026-11-27,working,7.2,7.2,6.7,drafted,2026-11-30 18:25
+E07,2026-11-30,working,7.2,7.2,6.2,drafted,2026-11-30 16:49
+E07,2026-12-01,working,7.2,7.2,6.2,drafted,2026-12-02 18:23
+E07,2026-12-02,working,7.2,7.2,6.7,drafted,2026-12-03 17:52
+E07,2026-12-03,working,7.2,7.2,6.7,drafted,2026-12-04 18:05
+E07,2026-12-04,working,7.2,7.2,6.7,drafted,2026-12-04 16:37
+E07,2026-12-07,working,7.2,7.2,6.2,drafted,2026-12-08 18:21
+E07,2026-12-08,working,7.2,7.2,6.2,drafted,2026-12-08 17:24
+E07,2026-12-09,working,7.2,7.2,4.7,drafted,2026-12-10 16:48
+E07,2026-12-10,working,7.2,7.2,6.7,drafted,2026-12-14 17:24
+E07,2026-12-11,working,7.2,7.2,6.7,drafted,2026-12-11 17:37
+E07,2026-12-14,working,7.2,7.2,6.2,drafted,2026-12-15 16:29
+E07,2026-12-15,working,7.2,7.2,6.2,drafted,2026-12-16 17:29
+E07,2026-12-16,working,7.2,7.2,5.7,drafted,2026-12-17 18:15
+E07,2026-12-17,working,7.2,7.2,6.7,drafted,2026-12-21 16:08
+E07,2026-12-18,sick,0.0,0.0,0.0,drafted,
+E07,2026-12-21,sick,0.0,0.0,0.0,drafted,
+E07,2026-12-22,working,7.2,7.2,6.2,drafted,2026-12-22 17:51
+E07,2026-12-23,working,7.2,7.2,6.7,drafted,2026-12-29 18:04
+E07,2026-12-24,working,7.2,7.2,6.7,drafted,2026-12-24 16:52
+E07,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E07,2026-12-28,working,7.2,7.2,6.2,drafted,2026-12-28 18:11
+E07,2026-12-29,working,7.2,7.2,6.2,drafted,2026-12-29 17:47
+E07,2026-12-30,working,7.2,7.2,5.7,drafted,2027-01-04 16:55
+E07,2026-12-31,working,7.2,7.2,6.7,needs_review,2026-12-31 16:53
+E08,2026-07-01,working,8.0,8.0,7.0,drafted,2026-07-02 17:02
+E08,2026-07-02,working,8.0,8.0,7.5,drafted,2026-07-03 18:20
+E08,2026-07-03,working,8.0,8.0,6.0,needs_review,2026-07-03 17:07
+E08,2026-07-06,working,8.0,8.0,7.0,drafted,2026-07-09 18:29
+E08,2026-07-07,working,8.0,8.0,7.5,drafted,2026-07-09 17:21
+E08,2026-07-08,working,8.0,8.0,7.0,drafted,2026-07-13 16:35
+E08,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-13 18:07
+E08,2026-07-10,working,8.0,8.0,6.5,drafted,2026-07-13 17:38
+E08,2026-07-13,working,8.0,8.0,7.0,drafted,2026-07-14 18:16
+E08,2026-07-14,working,8.0,8.0,7.5,drafted,2026-07-14 17:15
+E08,2026-07-15,working,8.0,8.0,7.0,drafted,2026-07-17 18:22
+E08,2026-07-16,working,8.0,8.0,7.5,needs_review,2026-07-17 16:53
+E08,2026-07-17,working,8.0,8.0,7.5,drafted,2026-07-22 18:19
+E08,2026-07-19,weekend,0.0,0.0,0.0,needs_review,
+E08,2026-07-20,working,8.0,8.0,7.0,drafted,2026-07-22 16:23
+E08,2026-07-21,working,8.0,8.0,7.5,needs_review,2026-07-21 16:08
+E08,2026-07-22,working,8.0,8.0,6.0,drafted,2026-07-23 16:16
+E08,2026-07-23,working,8.0,8.0,7.5,drafted,2026-07-28 16:08
+E08,2026-07-24,working,8.0,8.0,7.5,drafted,2026-07-24 18:24
+E08,2026-07-27,working,8.0,8.0,5.0,drafted,2026-07-30 18:03
+E08,2026-07-28,working,8.0,8.0,7.5,drafted,2026-07-30 18:21
+E08,2026-07-29,working,8.0,8.0,7.0,drafted,2026-07-30 18:03
+E08,2026-07-30,working,8.0,8.0,7.5,drafted,2026-07-31 17:17
+E08,2026-07-31,working,8.0,8.0,7.5,drafted,2026-08-03 17:13
+E08,2026-08-03,working,8.0,8.0,7.0,drafted,2026-08-03 16:08
+E08,2026-08-04,working,8.0,8.0,7.5,drafted,2026-08-07 16:10
+E08,2026-08-05,working,8.0,8.0,5.5,needs_review,2026-08-05 17:18
+E08,2026-08-06,working,8.0,8.0,7.5,drafted,2026-08-06 16:04
+E08,2026-08-07,working,8.0,8.0,5.0,needs_review,2026-08-12 18:03
+E08,2026-08-10,working,8.0,8.0,7.0,drafted,2026-08-13 16:57
+E08,2026-08-11,working,8.0,8.0,7.5,drafted,2026-08-13 18:30
+E08,2026-08-12,working,8.0,8.0,7.0,drafted,2026-08-12 16:34
+E08,2026-08-13,working,8.0,8.0,7.5,drafted,2026-08-18 16:58
+E08,2026-08-14,working,8.0,8.0,7.5,drafted,2026-08-14 16:59
+E08,2026-08-17,working,8.0,8.0,7.0,needs_review,2026-09-14 17:28
+E08,2026-08-18,working,8.0,8.0,7.5,drafted,2026-08-21 18:20
+E08,2026-08-19,working,8.0,8.0,7.0,drafted,2026-08-19 17:24
+E08,2026-08-20,working,8.0,8.0,7.5,drafted,2026-08-21 16:01
+E08,2026-08-21,working,8.0,8.0,4.5,drafted,2026-08-26 16:19
+E08,2026-08-24,working,8.0,8.0,7.0,drafted,2026-08-24 18:16
+E08,2026-08-25,working,8.0,8.0,7.5,drafted,2026-08-26 17:47
+E08,2026-08-26,working,8.0,8.0,7.0,drafted,2026-08-26 18:02
+E08,2026-08-27,working,8.0,8.0,7.5,drafted,2026-08-31 16:45
+E08,2026-08-28,working,8.0,8.0,6.5,drafted,2026-09-02 16:57
+E08,2026-08-31,working,8.0,8.0,7.0,needs_review,2026-09-01 17:07
+E08,2026-09-01,working,8.0,8.0,7.5,needs_review,2026-09-03 17:10
+E08,2026-09-02,working,8.0,8.0,7.0,drafted,2026-09-03 16:39
+E08,2026-09-03,working,8.0,8.0,7.5,drafted,2026-09-03 16:02
+E08,2026-09-04,working,8.0,8.0,7.5,drafted,2026-09-04 18:17
+E08,2026-09-07,working,8.0,8.0,6.75,needs_review,2026-09-07 16:31
+E08,2026-09-08,working,8.0,8.0,7.5,drafted,2026-09-11 16:29
+E08,2026-09-09,working,8.0,8.0,3.25,needs_review,2026-09-11 16:20
+E08,2026-09-10,working,8.0,8.0,7.5,drafted,2026-09-10 17:46
+E08,2026-09-11,holiday,0.0,0.0,0.0,drafted,
+E08,2026-09-14,working,8.0,8.0,6.0,drafted,2026-09-14 17:37
+E08,2026-09-15,working,8.0,8.0,7.5,drafted,2026-09-18 16:38
+E08,2026-09-16,working,8.0,8.0,7.0,drafted,2026-09-16 18:21
+E08,2026-09-17,working,8.0,8.0,6.5,drafted,2026-09-22 16:40
+E08,2026-09-18,working,8.0,8.0,7.5,drafted,2026-09-21 16:28
+E08,2026-09-21,working,8.0,8.0,6.0,needs_review,2026-09-23 18:27
+E08,2026-09-22,working,8.0,8.0,7.5,drafted,2026-09-23 16:43
+E08,2026-09-23,working,8.0,8.0,7.0,drafted,2026-09-23 17:24
+E08,2026-09-24,working,8.0,8.0,7.5,drafted,2026-09-28 17:18
+E08,2026-09-25,working,8.0,8.0,7.5,needs_review,2026-09-29 16:14
+E08,2026-09-28,working,8.0,8.0,7.0,drafted,2026-09-28 16:51
+E08,2026-09-29,working,8.0,8.0,7.5,drafted,2026-09-30 18:24
+E08,2026-09-30,working,8.0,8.0,7.0,drafted,2026-09-30 16:17
+E08,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-01 18:19
+E08,2026-10-02,working,8.0,8.0,7.5,drafted,2026-10-06 16:41
+E08,2026-10-05,working,8.0,8.0,7.0,drafted,2026-10-08 18:18
+E08,2026-10-06,working,8.0,8.0,7.5,drafted,2026-10-08 18:22
+E08,2026-10-07,working,8.0,8.0,7.0,drafted,2026-10-09 17:37
+E08,2026-10-08,working,8.0,8.0,7.5,needs_review,2026-10-08 17:32
+E08,2026-10-09,working,8.0,8.0,7.5,drafted,2026-10-14 17:30
+E08,2026-10-12,working,8.0,8.0,7.0,drafted,2026-10-14 16:32
+E08,2026-10-13,working,8.0,8.0,6.5,drafted,2026-10-13 16:14
+E08,2026-10-14,working,8.0,8.0,7.0,drafted,2026-10-15 17:12
+E08,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-16 17:46
+E08,2026-10-16,working,8.0,8.0,7.5,drafted,2026-10-16 17:26
+E08,2026-10-19,working,8.0,8.0,7.0,drafted,2026-10-22 16:58
+E08,2026-10-20,working,8.0,8.0,7.5,drafted,2026-10-23 16:27
+E08,2026-10-21,working,8.0,8.0,7.0,drafted,2026-10-26 16:44
+E08,2026-10-22,holiday,0.0,0.0,0.0,drafted,
+E08,2026-10-23,working,8.0,8.0,6.5,drafted,2026-10-23 17:55
+E08,2026-10-26,working,8.0,8.0,7.0,drafted,2026-10-27 16:00
+E08,2026-10-27,working,8.0,8.0,7.5,drafted,2026-10-28 16:54
+E08,2026-10-28,working,8.0,8.0,6.0,drafted,2026-11-02 17:57
+E08,2026-10-29,working,8.0,8.0,7.5,drafted,2026-11-02 16:31
+E08,2026-10-30,working,8.0,8.0,7.5,drafted,2026-10-30 16:26
+E08,2026-11-02,working,8.0,8.0,7.0,drafted,2026-11-02 16:06
+E08,2026-11-03,working,8.0,8.0,7.5,drafted,2026-11-03 16:46
+E08,2026-11-04,working,8.0,8.0,7.0,needs_review,2026-11-09 16:58
+E08,2026-11-05,working,8.0,8.0,7.5,drafted,2026-11-06 17:50
+E08,2026-11-06,working,8.0,8.0,7.5,drafted,2026-11-06 16:03
+E08,2026-11-08,weekend,0.0,0.0,0.0,needs_review,
+E08,2026-11-09,working,8.0,8.0,7.0,drafted,2026-11-09 16:34
+E08,2026-11-10,working,8.0,8.0,6.0,needs_review,2026-11-10 16:57
+E08,2026-11-11,working,8.0,8.0,7.0,needs_review,2026-11-12 17:44
+E08,2026-11-12,working,8.0,8.0,7.5,drafted,2026-11-13 17:59
+E08,2026-11-13,working,8.0,8.0,7.5,needs_review,2026-11-16 16:24
+E08,2026-11-16,working,8.0,8.0,7.0,drafted,2026-11-16 16:26
+E08,2026-11-17,working,8.0,8.0,7.5,drafted,2026-11-17 17:24
+E08,2026-11-18,working,8.0,8.0,7.0,drafted,2026-11-19 16:45
+E08,2026-11-19,working,8.0,8.0,3.25,needs_review,2026-11-23 16:05
+E08,2026-11-20,working,8.0,8.0,7.5,drafted,2026-11-20 17:33
+E08,2026-11-23,working,8.0,8.0,7.0,drafted,2026-11-26 16:02
+E08,2026-11-24,working,8.0,8.0,7.5,needs_review,2026-11-24 17:04
+E08,2026-11-25,working,8.0,8.0,7.0,drafted,2026-11-25 17:38
+E08,2026-11-26,working,8.0,8.0,7.5,drafted,2026-11-27 16:20
+E08,2026-11-27,working,8.0,8.0,7.5,drafted,2026-12-01 16:00
+E08,2026-11-30,working,8.0,8.0,7.0,drafted,2026-12-02 17:51
+E08,2026-12-01,working,8.0,8.0,7.25,needs_review,2026-12-01 17:33
+E08,2026-12-02,working,8.0,8.0,7.0,drafted,2026-12-03 17:14
+E08,2026-12-03,working,8.0,8.0,7.5,drafted,2026-12-04 16:04
+E08,2026-12-04,working,8.0,8.0,7.5,drafted,2026-12-07 16:36
+E08,2026-12-07,working,8.0,8.0,7.0,drafted,2026-12-09 18:01
+E08,2026-12-08,working,8.0,8.0,7.5,drafted,2026-12-08 16:08
+E08,2026-12-09,working,8.0,8.0,7.0,drafted,2026-12-10 17:43
+E08,2026-12-10,working,8.0,8.0,7.5,drafted,2026-12-14 16:45
+E08,2026-12-11,working,8.0,8.0,7.5,drafted,2026-12-15 17:33
+E08,2026-12-14,working,8.0,8.0,7.0,drafted,2026-12-17 18:10
+E08,2026-12-15,working,8.0,8.0,7.5,drafted,2026-12-18 18:11
+E08,2026-12-16,working,8.0,8.0,7.0,drafted,2026-12-17 18:25
+E08,2026-12-17,working,8.0,8.0,7.5,drafted,2026-12-17 16:07
+E08,2026-12-18,working,8.0,8.0,7.5,drafted,2026-12-21 16:59
+E08,2026-12-21,working,8.0,8.0,7.0,drafted,2026-12-23 18:12
+E08,2026-12-22,holiday,0.0,0.0,0.0,needs_review,
+E08,2026-12-23,working,8.0,8.0,7.0,drafted,2026-12-23 17:35
+E08,2026-12-24,working,8.0,8.0,7.5,drafted,2026-12-28 18:16
+E08,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E08,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E08,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E08,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E08,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E09,2026-07-01,working,6.4,6.4,5.9,drafted,2026-07-02 17:28
+E09,2026-07-02,working,6.4,6.4,5.4,drafted,2026-07-03 18:23
+E09,2026-07-03,working,6.4,6.4,6.0,drafted,2026-07-06 17:55
+E09,2026-07-06,working,6.4,6.4,5.4,drafted,2026-07-08 16:15
+E09,2026-07-07,working,6.4,6.4,5.9,drafted,2026-07-09 17:31
+E09,2026-07-08,working,6.4,6.4,5.9,drafted,2026-07-09 18:18
+E09,2026-07-09,working,6.4,6.4,5.4,drafted,2026-07-09 17:22
+E09,2026-07-10,working,6.4,6.4,5.9,drafted,2026-07-13 17:25
+E09,2026-07-13,working,6.4,6.4,5.4,drafted,2026-07-13 16:12
+E09,2026-07-14,working,6.4,6.4,5.9,drafted,2026-07-14 16:49
+E09,2026-07-15,working,6.4,6.4,4.9,drafted,2026-07-15 16:02
+E09,2026-07-16,working,6.4,6.4,4.4,drafted,2026-07-16 18:02
+E09,2026-07-17,working,6.4,6.4,5.9,drafted,2026-07-20 17:49
+E09,2026-07-20,working,6.4,6.4,4.4,needs_review,2026-07-23 17:46
+E09,2026-07-21,working,6.4,6.4,5.9,drafted,2026-07-21 17:51
+E09,2026-07-22,working,6.4,6.4,5.9,drafted,2026-07-22 16:19
+E09,2026-07-23,holiday,0.0,0.0,0.0,drafted,
+E09,2026-07-24,working,6.4,6.4,3.0,needs_review,2026-07-28 17:42
+E09,2026-07-27,holiday,0.0,0.0,0.0,drafted,
+E09,2026-07-28,holiday,0.0,0.0,0.0,drafted,
+E09,2026-07-29,holiday,0.0,0.0,0.0,drafted,
+E09,2026-07-30,holiday,0.0,0.0,0.0,drafted,
+E09,2026-07-31,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-03,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-04,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-05,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-06,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-07,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-10,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-11,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-12,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-13,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-14,holiday,0.0,0.0,0.0,drafted,
+E09,2026-08-17,working,6.4,6.4,5.0,needs_review,2026-08-17 18:23
+E09,2026-08-18,working,6.4,6.4,5.9,drafted,2026-08-20 17:56
+E09,2026-08-19,working,6.4,6.4,5.9,drafted,2026-08-19 18:25
+E09,2026-08-20,working,6.4,6.4,5.4,drafted,2026-08-21 17:58
+E09,2026-08-21,working,6.4,6.4,5.5,needs_review,2026-08-26 16:15
+E09,2026-08-24,working,6.4,6.4,5.4,drafted,2026-08-25 17:12
+E09,2026-08-25,working,6.4,6.4,5.9,drafted,2026-08-26 16:02
+E09,2026-08-26,working,6.4,6.4,4.9,drafted,2026-08-31 17:29
+E09,2026-08-27,working,6.4,6.4,5.4,drafted,2026-08-28 16:35
+E09,2026-08-28,working,6.4,6.4,5.9,drafted,2026-08-31 16:22
+E09,2026-08-31,working,6.4,6.4,5.4,drafted,2026-09-01 18:23
+E09,2026-09-01,working,6.4,6.4,5.9,drafted,2026-09-02 16:16
+E09,2026-09-02,working,6.4,6.4,5.9,drafted,2026-09-07 17:46
+E09,2026-09-03,working,6.4,6.4,5.4,drafted,2026-09-04 17:57
+E09,2026-09-04,working,6.4,6.4,5.9,drafted,2026-09-04 16:25
+E09,2026-09-05,weekend,0.0,0.0,0.0,needs_review,
+E09,2026-09-07,working,6.4,6.4,5.4,drafted,2026-09-07 16:40
+E09,2026-09-08,working,6.4,6.4,5.9,drafted,2026-09-10 18:26
+E09,2026-09-09,working,6.4,6.4,5.9,drafted,2026-09-11 17:32
+E09,2026-09-10,sick,0.0,0.0,0.0,drafted,
+E09,2026-09-11,working,6.4,6.4,5.9,drafted,2026-09-11 16:25
+E09,2026-09-14,working,6.4,6.4,5.4,drafted,2026-09-14 16:09
+E09,2026-09-15,working,6.4,6.4,5.9,drafted,2026-09-18 17:40
+E09,2026-09-16,working,6.4,6.4,5.9,drafted,2026-09-17 17:12
+E09,2026-09-17,working,6.4,6.4,5.4,drafted,2026-09-22 17:27
+E09,2026-09-18,working,6.4,6.4,5.9,drafted,2026-09-21 18:10
+E09,2026-09-21,working,6.4,6.4,4.4,drafted,2026-09-22 16:39
+E09,2026-09-22,working,6.4,6.4,5.9,drafted,2026-09-24 16:47
+E09,2026-09-23,working,6.4,6.4,5.9,drafted,2026-09-28 16:39
+E09,2026-09-24,working,6.4,6.4,5.4,drafted,2026-09-25 16:31
+E09,2026-09-25,working,6.4,6.4,5.9,drafted,2026-09-25 16:32
+E09,2026-09-28,working,6.4,6.4,5.4,drafted,2026-09-29 17:02
+E09,2026-09-29,working,6.4,6.4,5.9,drafted,2026-10-01 16:48
+E09,2026-09-30,working,6.4,6.4,5.9,drafted,2026-10-01 17:17
+E09,2026-10-01,working,6.4,6.4,5.0,needs_review,2026-10-05 16:06
+E09,2026-10-02,holiday,0.0,0.0,0.0,drafted,
+E09,2026-10-05,working,6.4,6.4,5.4,drafted,2026-10-06 16:59
+E09,2026-10-06,working,6.4,6.4,5.9,drafted,2026-10-06 16:18
+E09,2026-10-07,working,6.4,6.4,5.9,drafted,2026-10-09 16:26
+E09,2026-10-08,working,6.4,6.4,5.4,drafted,2026-10-08 16:21
+E09,2026-10-09,working,6.4,6.4,5.9,drafted,2026-10-12 18:10
+E09,2026-10-12,working,6.4,6.4,5.25,needs_review,2026-10-30 16:48
+E09,2026-10-13,working,6.4,6.4,5.9,drafted,2026-10-14 17:33
+E09,2026-10-14,working,6.4,6.4,5.9,drafted,2026-10-19 17:24
+E09,2026-10-15,working,6.4,6.4,5.4,drafted,2026-10-20 16:09
+E09,2026-10-16,working,6.4,6.4,5.9,drafted,2026-10-19 17:26
+E09,2026-10-19,working,6.4,6.4,3.25,needs_review,2026-10-21 17:52
+E09,2026-10-20,working,6.4,6.4,5.9,drafted,2026-10-23 18:19
+E09,2026-10-21,working,6.4,6.4,3.9,drafted,2026-10-21 18:10
+E09,2026-10-22,working,6.4,6.4,5.4,drafted,2026-10-22 16:27
+E09,2026-10-23,working,6.4,6.4,5.9,drafted,2026-10-23 16:19
+E09,2026-10-26,working,6.4,6.4,5.4,drafted,2026-10-28 17:50
+E09,2026-10-27,working,6.4,6.4,5.9,drafted,2026-10-28 18:19
+E09,2026-10-28,working,6.4,6.4,5.9,drafted,2026-10-28 17:33
+E09,2026-10-29,working,6.4,6.4,5.4,drafted,2026-10-29 16:11
+E09,2026-10-30,working,6.4,6.4,5.9,drafted,2026-11-02 16:38
+E09,2026-11-02,working,6.4,6.4,5.0,needs_review,2026-11-04 17:10
+E09,2026-11-03,working,6.4,6.4,5.9,drafted,2026-11-06 18:08
+E09,2026-11-04,working,6.4,6.4,5.9,drafted,2026-11-05 17:13
+E09,2026-11-05,working,6.4,6.4,5.4,needs_review,2026-11-05 18:17
+E09,2026-11-06,working,6.4,6.4,5.9,drafted,2026-11-06 17:41
+E09,2026-11-09,working,6.4,6.4,3.4,needs_review,2026-11-12 16:02
+E09,2026-11-10,working,6.4,6.4,4.9,drafted,2026-11-13 18:05
+E09,2026-11-11,working,6.4,6.4,5.9,drafted,2026-11-13 16:06
+E09,2026-11-12,working,6.4,6.4,5.4,drafted,2026-11-12 18:21
+E09,2026-11-13,working,6.4,6.4,5.9,drafted,2026-11-17 17:19
+E09,2026-11-16,working,6.4,6.4,5.4,needs_review,2026-11-16 16:02
+E09,2026-11-17,working,6.4,6.4,5.9,drafted,2026-11-17 17:35
+E09,2026-11-18,working,6.4,6.4,5.9,drafted,2026-11-18 16:34
+E09,2026-11-19,working,6.4,6.4,4.4,drafted,2026-11-20 17:40
+E09,2026-11-20,working,6.4,6.4,5.9,drafted,2026-11-24 16:01
+E09,2026-11-23,working,6.4,6.4,5.25,needs_review,2026-11-24 17:14
+E09,2026-11-24,working,6.4,6.4,5.9,drafted,2026-11-26 17:30
+E09,2026-11-25,working,6.4,6.4,5.9,drafted,2026-11-25 16:37
+E09,2026-11-26,working,6.4,6.4,5.4,drafted,2026-12-01 17:39
+E09,2026-11-27,working,6.4,6.4,5.9,drafted,2026-12-02 17:50
+E09,2026-11-30,working,6.4,6.4,5.4,drafted,2026-12-01 16:00
+E09,2026-12-01,working,6.4,6.4,5.9,drafted,2026-12-04 18:12
+E09,2026-12-02,working,6.4,6.4,5.9,drafted,2026-12-02 16:30
+E09,2026-12-03,working,6.4,6.4,4.0,needs_review,2026-12-03 16:34
+E09,2026-12-04,working,6.4,6.4,5.5,needs_review,2026-12-07 17:02
+E09,2026-12-07,working,6.4,6.4,5.4,drafted,2026-12-08 18:00
+E09,2026-12-08,working,6.4,6.4,5.9,drafted,2026-12-09 17:25
+E09,2026-12-09,working,6.4,6.4,5.9,drafted,2026-12-10 16:02
+E09,2026-12-10,working,6.4,6.4,4.4,drafted,2026-12-10 16:10
+E09,2026-12-11,holiday,0.0,0.0,0.0,drafted,
+E09,2026-12-14,sick,0.0,0.0,0.0,drafted,
+E09,2026-12-15,sick,0.0,0.0,0.0,drafted,
+E09,2026-12-16,sick,0.0,0.0,0.0,drafted,
+E09,2026-12-17,working,6.4,6.4,5.4,drafted,2026-12-18 16:34
+E09,2026-12-18,working,6.4,6.4,5.9,drafted,2026-12-21 16:33
+E09,2026-12-21,working,6.4,6.4,5.4,needs_review,2026-12-24 18:22
+E09,2026-12-22,working,6.4,6.4,5.9,needs_review,2026-12-24 16:43
+E09,2026-12-23,working,6.4,6.4,5.9,drafted,2026-12-29 18:18
+E09,2026-12-24,working,6.4,6.4,5.4,drafted,2026-12-30 16:54
+E09,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E09,2026-12-28,working,6.4,6.4,5.4,drafted,2026-12-28 16:32
+E09,2026-12-29,working,6.4,6.4,4.75,needs_review,2026-12-30 16:22
+E09,2026-12-30,working,6.4,6.4,5.9,drafted,2026-12-30 16:10
+E09,2026-12-31,working,6.4,6.4,5.4,drafted,2027-01-05 16:39
+E10,2026-07-01,working,8.0,8.0,7.5,drafted,2026-07-01 16:41
+E10,2026-07-02,working,8.0,8.0,6.5,drafted,2026-07-03 16:54
+E10,2026-07-03,working,8.0,8.0,7.0,drafted,2026-07-08 16:16
+E10,2026-07-06,working,8.0,8.0,7.0,drafted,2026-07-09 17:08
+E10,2026-07-07,working,8.0,8.0,7.5,drafted,2026-07-07 18:09
+E10,2026-07-08,working,8.0,8.0,7.5,drafted,2026-07-09 16:14
+E10,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-13 17:53
+E10,2026-07-10,working,8.0,8.0,7.0,drafted,2026-07-15 16:03
+E10,2026-07-13,working,8.0,8.0,7.0,drafted,2026-07-14 18:03
+E10,2026-07-14,working,8.0,8.0,7.5,drafted,2026-07-15 16:49
+E10,2026-07-15,working,8.0,8.0,7.5,drafted,2026-07-20 16:35
+E10,2026-07-16,working,8.0,8.0,7.5,drafted,2026-07-17 16:39
+E10,2026-07-17,working,8.0,8.0,7.0,drafted,2026-07-17 18:08
+E10,2026-07-20,working,8.0,8.0,6.0,needs_review,2026-07-20 18:27
+E10,2026-07-21,working,8.0,8.0,7.5,drafted,2026-07-21 17:42
+E10,2026-07-22,working,8.0,8.0,7.5,drafted,2026-07-27 16:52
+E10,2026-07-23,working,8.0,8.0,7.5,drafted,2026-07-23 17:31
+E10,2026-07-24,working,8.0,8.0,7.0,drafted,2026-07-27 18:28
+E10,2026-07-27,working,8.0,8.0,7.0,drafted,2026-07-28 16:09
+E10,2026-07-28,working,8.0,8.0,7.5,drafted,2026-07-28 18:28
+E10,2026-07-29,working,8.0,8.0,7.5,drafted,2026-07-29 17:46
+E10,2026-07-30,working,8.0,8.0,7.5,needs_review,2026-07-31 17:06
+E10,2026-07-31,working,8.0,8.0,7.0,drafted,2026-08-05 17:16
+E10,2026-08-02,weekend,0.0,0.0,0.0,needs_review,
+E10,2026-08-03,working,8.0,8.0,7.0,needs_review,2026-08-05 16:05
+E10,2026-08-04,working,8.0,8.0,7.5,drafted,2026-08-07 18:25
+E10,2026-08-05,holiday,0.0,0.0,0.0,drafted,
+E10,2026-08-06,working,8.0,8.0,7.5,drafted,2026-08-10 17:59
+E10,2026-08-07,working,8.0,8.0,7.0,drafted,2026-08-11 18:07
+E10,2026-08-10,working,8.0,8.0,7.0,drafted,2026-08-11 17:53
+E10,2026-08-11,working,8.0,8.0,7.5,drafted,2026-08-12 16:44
+E10,2026-08-12,working,8.0,8.0,6.5,drafted,2026-08-13 18:01
+E10,2026-08-13,working,8.0,8.0,6.5,drafted,2026-08-18 17:03
+E10,2026-08-14,working,8.0,8.0,7.0,drafted,2026-08-14 18:18
+E10,2026-08-17,holiday,0.0,0.0,0.0,drafted,
+E10,2026-08-18,holiday,0.0,0.0,0.0,drafted,
+E10,2026-08-19,holiday,0.0,0.0,0.0,drafted,
+E10,2026-08-20,holiday,0.0,0.0,0.0,drafted,
+E10,2026-08-21,holiday,0.0,0.0,0.0,needs_review,
+E10,2026-08-24,holiday,0.0,0.0,0.0,drafted,
+E10,2026-08-25,holiday,0.0,0.0,0.0,drafted,
+E10,2026-08-26,holiday,0.0,0.0,0.0,drafted,
+E10,2026-08-27,holiday,0.0,0.0,0.0,drafted,
+E10,2026-08-28,holiday,0.0,0.0,0.0,needs_review,
+E10,2026-08-31,working,8.0,8.0,7.0,drafted,2026-09-01 16:44
+E10,2026-09-01,working,8.0,8.0,7.5,drafted,2026-09-03 16:39
+E10,2026-09-02,working,8.0,8.0,7.5,drafted,2026-09-04 17:44
+E10,2026-09-03,working,8.0,8.0,7.5,drafted,2026-09-04 17:53
+E10,2026-09-04,working,8.0,8.0,5.25,drafted,2026-09-09 18:01
+E10,2026-09-07,working,8.0,8.0,7.0,drafted,2026-09-07 18:23
+E10,2026-09-08,working,8.0,8.0,5.5,drafted,2026-09-09 17:16
+E10,2026-09-09,working,8.0,8.0,7.5,drafted,2026-09-14 17:50
+E10,2026-09-10,working,8.0,8.0,7.5,drafted,2026-09-15 16:09
+E10,2026-09-11,working,8.0,8.0,7.0,drafted,2026-09-16 16:50
+E10,2026-09-14,working,8.0,8.0,7.0,drafted,2026-09-15 17:39
+E10,2026-09-15,working,8.0,8.0,7.5,drafted,2026-09-16 16:35
+E10,2026-09-16,working,8.0,8.0,6.5,drafted,2026-09-17 17:09
+E10,2026-09-17,sick,0.0,0.0,0.0,needs_review,
+E10,2026-09-18,working,8.0,8.0,6.0,drafted,2026-09-21 16:50
+E10,2026-09-21,working,8.0,8.0,7.0,drafted,2026-09-22 17:37
+E10,2026-09-22,working,8.0,8.0,7.5,drafted,2026-09-24 18:16
+E10,2026-09-23,working,8.0,8.0,7.5,drafted,2026-09-25 17:13
+E10,2026-09-24,working,8.0,8.0,7.5,drafted,2026-09-24 16:04
+E10,2026-09-25,working,8.0,8.0,7.0,drafted,2026-09-29 17:05
+E10,2026-09-28,working,8.0,8.0,7.0,drafted,2026-09-29 16:37
+E10,2026-09-29,working,8.0,8.0,7.5,drafted,2026-09-29 16:03
+E10,2026-09-30,working,8.0,8.0,7.5,drafted,2026-10-01 17:05
+E10,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-06 17:46
+E10,2026-10-02,working,8.0,8.0,7.0,drafted,2026-10-06 17:13
+E10,2026-10-05,working,8.0,8.0,6.0,drafted,2026-10-05 16:06
+E10,2026-10-06,working,8.0,8.0,5.5,drafted,2026-10-06 16:32
+E10,2026-10-07,working,8.0,8.0,7.5,drafted,2026-10-07 18:23
+E10,2026-10-08,working,8.0,8.0,7.5,drafted,2026-10-13 16:25
+E10,2026-10-09,working,8.0,8.0,7.0,drafted,2026-10-09 16:56
+E10,2026-10-12,working,8.0,8.0,7.0,needs_review,2026-10-15 16:11
+E10,2026-10-13,working,8.0,8.0,7.5,drafted,2026-10-16 17:26
+E10,2026-10-14,working,8.0,8.0,7.5,drafted,2026-10-19 17:13
+E10,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-19 16:56
+E10,2026-10-16,working,8.0,8.0,7.0,needs_review,2026-10-19 18:09
+E10,2026-10-19,working,8.0,8.0,7.0,drafted,2026-10-19 17:43
+E10,2026-10-20,working,8.0,8.0,7.5,needs_review,2026-10-20 17:21
+E10,2026-10-21,working,8.0,8.0,7.5,drafted,2026-10-26 16:39
+E10,2026-10-22,working,8.0,8.0,7.75,drafted,2026-10-22 17:27
+E10,2026-10-23,working,8.0,8.0,7.0,drafted,2026-10-26 17:30
+E10,2026-10-26,working,8.0,8.0,7.0,drafted,2026-10-29 16:37
+E10,2026-10-27,working,8.0,8.0,7.5,drafted,2026-10-29 16:35
+E10,2026-10-28,working,8.0,8.0,7.5,drafted,2026-10-29 16:22
+E10,2026-10-29,working,8.0,8.0,7.5,drafted,2026-10-29 17:17
+E10,2026-10-30,working,8.0,8.0,6.25,needs_review,2026-10-30 17:42
+E10,2026-11-02,working,8.0,8.0,7.0,drafted,2026-11-02 18:28
+E10,2026-11-03,working,8.0,8.0,7.5,drafted,2026-11-03 16:04
+E10,2026-11-04,working,8.0,8.0,7.5,drafted,2026-11-06 16:43
+E10,2026-11-05,working,8.0,8.0,7.5,drafted,2026-11-10 16:34
+E10,2026-11-06,working,8.0,8.0,5.0,needs_review,2026-11-06 18:06
+E10,2026-11-09,working,8.0,8.0,7.0,drafted,2026-11-09 17:46
+E10,2026-11-10,working,8.0,8.0,7.5,drafted,2026-11-13 16:05
+E10,2026-11-11,working,8.0,8.0,7.5,drafted,2026-11-16 18:21
+E10,2026-11-12,working,8.0,8.0,7.5,drafted,2026-11-16 17:32
+E10,2026-11-13,working,8.0,8.0,7.0,drafted,2026-11-16 17:07
+E10,2026-11-16,working,8.0,8.0,7.0,drafted,2026-11-19 17:35
+E10,2026-11-17,working,8.0,8.0,7.5,drafted,2026-11-18 16:35
+E10,2026-11-18,working,8.0,8.0,7.5,drafted,2026-11-18 18:12
+E10,2026-11-19,working,8.0,8.0,7.5,drafted,2026-11-19 16:31
+E10,2026-11-20,working,8.0,8.0,7.0,drafted,2026-11-23 17:41
+E10,2026-11-23,working,8.0,8.0,7.0,drafted,2026-11-26 16:21
+E10,2026-11-24,working,8.0,8.0,7.5,drafted,2026-11-26 16:15
+E10,2026-11-25,working,8.0,8.0,6.5,drafted,2026-11-26 16:53
+E10,2026-11-26,working,8.0,8.0,7.5,drafted,2026-12-01 18:07
+E10,2026-11-27,working,8.0,8.0,7.0,drafted,2026-12-02 17:05
+E10,2026-11-30,working,8.0,8.0,7.0,drafted,2026-12-01 16:42
+E10,2026-12-01,working,8.0,8.0,4.5,drafted,2026-12-03 17:51
+E10,2026-12-02,working,8.0,8.0,7.5,drafted,2026-12-07 16:59
+E10,2026-12-03,working,8.0,8.0,7.5,drafted,2026-12-08 17:48
+E10,2026-12-04,working,8.0,8.0,7.0,drafted,2026-12-04 16:58
+E10,2026-12-05,weekend,0.0,0.0,0.0,needs_review,
+E10,2026-12-07,working,8.0,8.0,7.0,drafted,2026-12-07 16:46
+E10,2026-12-08,working,8.0,8.0,7.5,drafted,2026-12-10 16:38
+E10,2026-12-09,working,8.0,8.0,7.5,needs_review,2026-12-14 18:07
+E10,2026-12-10,working,8.0,8.0,5.75,needs_review,2026-12-10 17:25
+E10,2026-12-11,working,8.0,8.0,7.0,drafted,2026-12-14 16:54
+E10,2026-12-14,working,8.0,8.0,7.0,drafted,2026-12-14 16:36
+E10,2026-12-15,working,8.0,8.0,7.5,drafted,2026-12-17 17:02
+E10,2026-12-16,working,8.0,8.0,7.5,drafted,2026-12-21 17:20
+E10,2026-12-17,working,8.0,8.0,7.5,drafted,2026-12-17 16:05
+E10,2026-12-18,working,8.0,8.0,7.0,drafted,2026-12-21 17:31
+E10,2026-12-21,working,8.0,8.0,7.0,drafted,2026-12-21 18:08
+E10,2026-12-22,working,8.0,8.0,6.0,needs_review,2026-12-28 16:32
+E10,2026-12-23,working,8.0,8.0,7.5,drafted,2026-12-28 18:23
+E10,2026-12-24,working,8.0,8.0,5.5,drafted,2026-12-28 16:18
+E10,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E10,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E10,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E10,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E10,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E11,2026-07-01,working,8.0,8.0,7.5,needs_review,2026-07-01 18:21
+E11,2026-07-02,working,8.0,8.0,6.5,drafted,2026-07-03 16:49
+E11,2026-07-03,working,8.0,8.0,7.5,needs_review,2026-07-03 17:23
+E11,2026-07-06,working,8.0,8.0,3.5,needs_review,2026-07-06 16:07
+E11,2026-07-07,working,8.0,8.0,5.5,drafted,2026-07-07 16:04
+E11,2026-07-08,working,8.0,8.0,7.5,needs_review,
+E11,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-09 16:46
+E11,2026-07-10,working,8.0,8.0,6.5,drafted,2026-07-14 17:41
+E11,2026-07-13,working,8.0,8.0,3.5,drafted,2026-07-16 17:33
+E11,2026-07-14,working,8.0,8.0,7.5,drafted,2026-07-14 17:39
+E11,2026-07-15,working,8.0,8.0,5.5,drafted,2026-07-16 17:42
+E11,2026-07-16,working,8.0,8.0,7.5,drafted,2026-07-17 16:31
+E11,2026-07-17,working,8.0,8.0,6.5,drafted,2026-07-17 16:03
+E11,2026-07-20,working,8.0,8.0,4.5,drafted,2026-07-23 17:08
+E11,2026-07-21,working,8.0,8.0,7.5,drafted,2026-07-23 16:43
+E11,2026-07-22,working,8.0,8.0,6.5,drafted,2026-07-27 16:43
+E11,2026-07-23,working,8.0,8.0,7.5,drafted,2026-07-23 16:46
+E11,2026-07-24,working,8.0,8.0,6.5,drafted,2026-07-28 17:47
+E11,2026-07-27,working,8.0,8.0,4.5,drafted,2026-07-30 17:37
+E11,2026-07-28,working,8.0,8.0,6.5,drafted,2026-07-28 16:39
+E11,2026-07-29,working,8.0,8.0,6.5,drafted,2026-08-03 17:47
+E11,2026-07-30,working,8.0,8.0,7.5,drafted,2026-07-30 17:26
+E11,2026-07-31,working,8.0,8.0,6.5,drafted,2026-07-31 17:44
+E11,2026-08-03,working,8.0,8.0,4.5,drafted,2026-08-04 18:30
+E11,2026-08-04,working,8.0,8.0,6.5,drafted,2026-08-04 17:59
+E11,2026-08-05,working,8.0,8.0,7.5,drafted,2026-08-06 16:24
+E11,2026-08-06,working,8.0,8.0,6.5,drafted,2026-08-07 16:53
+E11,2026-08-07,working,8.0,8.0,7.5,drafted,2026-08-10 18:29
+E11,2026-08-10,working,8.0,8.0,5.5,drafted,2026-08-10 18:26
+E11,2026-08-11,working,8.0,8.0,3.75,needs_review,2026-08-12 17:22
+E11,2026-08-12,working,8.0,8.0,7.5,drafted,2026-08-17 18:22
+E11,2026-08-13,working,8.0,8.0,7.5,needs_review,2026-08-13 16:35
+E11,2026-08-14,working,8.0,8.0,7.5,drafted,2026-08-19 17:10
+E11,2026-08-17,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-18,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-19,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-20,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-21,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-24,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-25,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-26,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-27,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-28,holiday,0.0,0.0,0.0,drafted,
+E11,2026-08-31,working,8.0,8.0,5.5,drafted,2026-09-01 16:30
+E11,2026-09-01,working,8.0,8.0,6.5,drafted,2026-09-01 18:12
+E11,2026-09-02,working,8.0,8.0,5.5,drafted,2026-09-03 17:10
+E11,2026-09-03,working,8.0,8.0,6.5,drafted,2026-09-08 17:27
+E11,2026-09-04,working,8.0,8.0,5.5,needs_review,2026-09-08 17:03
+E11,2026-09-07,working,8.0,8.0,5.5,drafted,2026-09-08 17:40
+E11,2026-09-08,working,8.0,8.0,6.5,drafted,2026-09-08 17:30
+E11,2026-09-09,working,8.0,8.0,6.5,drafted,2026-09-09 17:31
+E11,2026-09-10,working,8.0,8.0,6.5,drafted,2026-09-10 17:33
+E11,2026-09-11,working,8.0,8.0,5.5,drafted,2026-09-14 17:36
+E11,2026-09-14,working,8.0,8.0,6.5,drafted,2026-09-16 16:00
+E11,2026-09-15,working,8.0,8.0,7.5,drafted,2026-09-15 17:49
+E11,2026-09-16,working,8.0,8.0,7.5,drafted,2026-09-16 16:16
+E11,2026-09-17,working,8.0,8.0,7.5,drafted,2026-09-17 18:19
+E11,2026-09-18,working,8.0,8.0,6.5,drafted,2026-09-18 18:24
+E11,2026-09-21,working,8.0,8.0,6.5,drafted,2026-09-23 16:53
+E11,2026-09-22,working,8.0,8.0,6.5,drafted,2026-09-23 18:20
+E11,2026-09-23,working,8.0,8.0,6.5,drafted,2026-09-23 16:56
+E11,2026-09-24,working,8.0,8.0,6.5,drafted,2026-09-29 17:25
+E11,2026-09-25,working,8.0,8.0,6.5,drafted,2026-09-25 16:39
+E11,2026-09-28,working,8.0,8.0,5.5,drafted,2026-09-28 17:26
+E11,2026-09-29,working,8.0,8.0,6.5,needs_review,2026-09-30 16:28
+E11,2026-09-30,working,8.0,8.0,5.25,needs_review,2026-10-05 16:10
+E11,2026-10-01,working,8.0,8.0,6.5,drafted,2026-10-01 16:30
+E11,2026-10-02,working,8.0,8.0,5.5,drafted,2026-10-02 17:17
+E11,2026-10-04,weekend,0.0,0.0,0.0,needs_review,
+E11,2026-10-05,working,8.0,8.0,4.5,drafted,2026-10-06 16:32
+E11,2026-10-06,working,8.0,8.0,6.5,drafted,2026-10-07 17:24
+E11,2026-10-07,working,8.0,8.0,7.5,drafted,2026-10-07 16:54
+E11,2026-10-08,working,8.0,8.0,5.5,drafted,2026-10-08 16:01
+E11,2026-10-09,working,8.0,8.0,6.5,drafted,2026-10-14 17:21
+E11,2026-10-12,working,8.0,8.0,6.25,needs_review,2026-10-13 16:26
+E11,2026-10-13,working,8.0,8.0,6.5,drafted,2026-10-13 17:32
+E11,2026-10-14,working,8.0,8.0,6.5,drafted,2026-10-15 18:30
+E11,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-19 17:40
+E11,2026-10-16,working,8.0,8.0,7.5,drafted,2026-10-21 16:32
+E11,2026-10-19,working,8.0,8.0,5.5,drafted,2026-10-21 18:16
+E11,2026-10-20,working,8.0,8.0,6.5,drafted,2026-10-23 16:45
+E11,2026-10-21,holiday,0.0,0.0,0.0,drafted,
+E11,2026-10-22,working,8.0,8.0,7.5,needs_review,2026-10-23 16:05
+E11,2026-10-23,working,8.0,8.0,6.5,drafted,2026-10-27 16:49
+E11,2026-10-26,working,8.0,8.0,6.5,drafted,2026-10-29 17:44
+E11,2026-10-27,working,8.0,8.0,7.5,drafted,2026-10-28 16:42
+E11,2026-10-28,working,8.0,8.0,6.5,drafted,2026-10-29 17:50
+E11,2026-10-29,working,8.0,8.0,6.25,needs_review,2026-10-30 18:06
+E11,2026-10-30,working,8.0,8.0,6.5,drafted,2026-11-02 17:22
+E11,2026-11-02,working,8.0,8.0,6.5,drafted,2026-11-03 18:11
+E11,2026-11-03,working,8.0,8.0,7.5,drafted,2026-11-04 18:10
+E11,2026-11-04,working,8.0,8.0,6.5,drafted,2026-11-04 17:32
+E11,2026-11-05,working,8.0,8.0,6.5,drafted,2026-11-09 16:18
+E11,2026-11-06,working,8.0,8.0,7.5,drafted,2026-11-10 16:41
+E11,2026-11-09,working,8.0,8.0,5.5,drafted,2026-11-11 16:56
+E11,2026-11-10,working,8.0,8.0,7.5,drafted,2026-11-12 17:00
+E11,2026-11-11,working,8.0,8.0,6.5,needs_review,2026-11-13 16:33
+E11,2026-11-12,working,8.0,8.0,5.5,needs_review,2026-11-13 16:44
+E11,2026-11-13,working,8.0,8.0,4.5,drafted,2026-11-18 16:12
+E11,2026-11-16,working,8.0,8.0,6.5,drafted,2026-11-17 16:23
+E11,2026-11-17,working,8.0,8.0,7.5,drafted,2026-11-19 16:59
+E11,2026-11-18,working,8.0,8.0,5.5,needs_review,2026-11-18 17:26
+E11,2026-11-19,working,8.0,8.0,7.5,drafted,2026-11-20 16:30
+E11,2026-11-20,working,8.0,8.0,6.5,drafted,2026-11-25 17:29
+E11,2026-11-23,working,8.0,8.0,5.5,drafted,2026-11-23 17:15
+E11,2026-11-24,working,8.0,8.0,7.5,drafted,2026-11-26 16:55
+E11,2026-11-25,working,8.0,8.0,7.5,drafted,2026-11-30 17:11
+E11,2026-11-26,working,8.0,8.0,7.5,drafted,2026-11-27 16:52
+E11,2026-11-27,working,8.0,8.0,6.5,drafted,2026-11-27 17:48
+E11,2026-11-30,working,8.0,8.0,5.5,drafted,2026-12-03 17:12
+E11,2026-12-01,working,8.0,8.0,6.5,drafted,2026-12-02 17:37
+E11,2026-12-02,working,8.0,8.0,7.5,drafted,2026-12-07 16:37
+E11,2026-12-03,working,8.0,8.0,6.5,drafted,2026-12-07 16:36
+E11,2026-12-04,working,8.0,8.0,6.5,drafted,2026-12-04 16:00
+E11,2026-12-07,working,8.0,8.0,6.25,needs_review,2026-12-10 17:51
+E11,2026-12-08,working,8.0,8.0,6.5,drafted,2026-12-11 16:06
+E11,2026-12-09,working,8.0,8.0,6.5,drafted,2026-12-10 17:06
+E11,2026-12-10,working,8.0,8.0,7.5,drafted,2026-12-11 17:18
+E11,2026-12-11,working,8.0,8.0,4.75,needs_review,2026-12-11 18:27
+E11,2026-12-14,working,8.0,8.0,5.5,drafted,2026-12-15 17:19
+E11,2026-12-15,working,8.0,8.0,7.5,drafted,2026-12-15 17:38
+E11,2026-12-16,working,8.0,8.0,6.5,drafted,2026-12-17 18:26
+E11,2026-12-17,holiday,0.0,0.0,0.0,drafted,
+E11,2026-12-18,working,8.0,8.0,5.0,needs_review,2026-12-21 17:45
+E11,2026-12-21,working,8.0,8.0,6.5,drafted,2026-12-21 17:36
+E11,2026-12-22,working,8.0,8.0,7.5,drafted,2026-12-22 17:14
+E11,2026-12-23,working,8.0,8.0,7.5,drafted,2026-12-29 17:01
+E11,2026-12-24,working,8.0,8.0,6.5,drafted,2026-12-24 17:44
+E11,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E11,2026-12-28,holiday,0.0,0.0,0.0,needs_review,
+E11,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E11,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E11,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E12,2026-07-01,working,8.0,8.0,7.5,drafted,2026-07-01 17:14
+E12,2026-07-02,working,8.0,8.0,7.5,drafted,2026-07-06 17:38
+E12,2026-07-03,working,8.0,8.0,7.5,drafted,2026-07-03 16:42
+E12,2026-07-06,working,8.0,8.0,7.0,drafted,2026-07-07 17:56
+E12,2026-07-07,working,8.0,8.0,7.0,drafted,2026-07-07 17:09
+E12,2026-07-08,working,8.0,8.0,7.5,drafted,2026-07-10 16:54
+E12,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-13 17:00
+E12,2026-07-10,working,8.0,8.0,6.5,drafted,2026-07-15 17:25
+E12,2026-07-13,working,8.0,8.0,7.0,drafted,2026-07-13 17:37
+E12,2026-07-14,working,8.0,8.0,6.0,drafted,2026-07-15 17:54
+E12,2026-07-15,working,8.0,8.0,7.5,needs_review,2026-07-16 16:57
+E12,2026-07-16,holiday,0.0,0.0,0.0,drafted,
+E12,2026-07-17,working,8.0,8.0,7.5,drafted,2026-07-20 17:45
+E12,2026-07-20,working,8.0,8.0,7.0,drafted,2026-07-23 16:34
+E12,2026-07-21,working,8.0,8.0,7.0,drafted,2026-07-24 17:27
+E12,2026-07-22,working,8.0,8.0,5.5,drafted,2026-07-23 16:54
+E12,2026-07-23,working,8.0,8.0,7.5,drafted,2026-07-23 17:20
+E12,2026-07-24,working,8.0,8.0,7.5,drafted,2026-07-24 17:32
+E12,2026-07-27,working,8.0,8.0,5.75,needs_review,2026-07-30 17:09
+E12,2026-07-28,working,8.0,8.0,7.0,drafted,2026-07-30 17:10
+E12,2026-07-29,working,8.0,8.0,5.5,drafted,2026-07-29 17:09
+E12,2026-07-30,holiday,0.0,0.0,0.0,drafted,
+E12,2026-07-31,working,8.0,8.0,7.5,drafted,2026-07-31 17:30
+E12,2026-08-03,holiday,0.0,0.0,0.0,drafted,
+E12,2026-08-04,working,8.0,8.0,7.0,drafted,2026-08-05 16:49
+E12,2026-08-05,working,8.0,8.0,7.5,drafted,2026-08-05 18:01
+E12,2026-08-06,working,8.0,8.0,7.5,needs_review,2026-08-07 16:58
+E12,2026-08-07,working,8.0,8.0,7.5,drafted,2026-08-10 16:21
+E12,2026-08-08,weekend,0.0,0.0,0.0,needs_review,
+E12,2026-08-10,holiday,0.0,0.0,0.0,drafted,
+E12,2026-08-11,holiday,0.0,0.0,0.0,drafted,
+E12,2026-08-12,holiday,0.0,0.0,0.0,drafted,
+E12,2026-08-13,holiday,0.0,0.0,0.0,drafted,
+E12,2026-08-14,holiday,0.0,0.0,0.0,drafted,
+E12,2026-08-17,working,8.0,8.0,7.0,drafted,2026-08-20 16:00
+E12,2026-08-18,working,8.0,8.0,7.0,drafted,2026-08-19 16:45
+E12,2026-08-19,working,8.0,8.0,6.5,drafted,2026-08-20 16:06
+E12,2026-08-20,working,8.0,8.0,7.5,drafted,2026-08-25 16:23
+E12,2026-08-21,working,8.0,8.0,6.5,drafted,2026-08-24 16:33
+E12,2026-08-24,working,8.0,8.0,7.0,drafted,2026-08-24 17:13
+E12,2026-08-25,working,8.0,8.0,7.0,drafted,2026-08-26 17:32
+E12,2026-08-26,working,8.0,8.0,6.5,drafted,2026-08-27 16:38
+E12,2026-08-27,working,8.0,8.0,7.5,drafted,2026-08-28 17:29
+E12,2026-08-28,working,8.0,8.0,7.5,drafted,2026-08-28 17:45
+E12,2026-08-31,working,8.0,8.0,7.0,drafted,2026-09-01 17:38
+E12,2026-09-01,working,8.0,8.0,7.0,needs_review,2026-09-03 18:30
+E12,2026-09-02,working,8.0,8.0,7.5,drafted,2026-09-03 18:24
+E12,2026-09-03,working,8.0,8.0,7.5,drafted,2026-09-04 18:04
+E12,2026-09-04,working,8.0,8.0,7.5,needs_review,2026-09-07 16:12
+E12,2026-09-07,working,8.0,8.0,7.0,drafted,2026-09-08 16:16
+E12,2026-09-08,working,8.0,8.0,7.0,drafted,2026-09-09 18:07
+E12,2026-09-09,working,8.0,8.0,7.5,drafted,2026-09-14 18:30
+E12,2026-09-10,working,8.0,8.0,7.5,drafted,2026-09-11 16:48
+E12,2026-09-11,working,8.0,8.0,3.0,needs_review,2026-09-14 18:20
+E12,2026-09-14,working,8.0,8.0,7.0,drafted,2026-09-15 16:05
+E12,2026-09-15,working,8.0,8.0,7.0,needs_review,2026-09-16 17:55
+E12,2026-09-16,working,8.0,8.0,7.5,needs_review,2026-09-18 16:26
+E12,2026-09-17,working,8.0,8.0,7.5,drafted,2026-09-18 18:01
+E12,2026-09-18,working,8.0,8.0,6.5,drafted,2026-09-22 16:17
+E12,2026-09-21,working,8.0,8.0,7.0,drafted,2026-09-22 16:41
+E12,2026-09-22,working,8.0,8.0,7.0,drafted,2026-09-22 16:41
+E12,2026-09-23,working,8.0,8.0,7.5,drafted,2026-09-23 16:54
+E12,2026-09-24,working,8.0,8.0,7.5,drafted,2026-09-28 17:15
+E12,2026-09-25,working,8.0,8.0,7.5,drafted,2026-09-28 18:28
+E12,2026-09-28,working,8.0,8.0,7.0,needs_review,2026-09-30 17:07
+E12,2026-09-29,working,8.0,8.0,7.0,drafted,2026-09-30 18:06
+E12,2026-09-30,working,8.0,8.0,7.5,drafted,2026-10-01 18:30
+E12,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-01 18:19
+E12,2026-10-02,working,8.0,8.0,7.5,drafted,2026-10-05 17:28
+E12,2026-10-05,working,8.0,8.0,7.0,drafted,2026-10-06 16:35
+E12,2026-10-06,working,8.0,8.0,7.0,drafted,2026-10-09 18:29
+E12,2026-10-07,working,8.0,8.0,7.5,drafted,2026-10-12 16:44
+E12,2026-10-08,working,8.0,8.0,7.5,drafted,2026-10-09 16:53
+E12,2026-10-09,working,8.0,8.0,7.5,needs_review,2026-10-14 18:07
+E12,2026-10-12,working,8.0,8.0,7.0,needs_review,2026-10-12 17:27
+E12,2026-10-13,working,8.0,8.0,7.0,drafted,2026-10-13 18:05
+E12,2026-10-14,working,8.0,8.0,7.5,drafted,2026-10-16 18:29
+E12,2026-10-15,working,8.0,8.0,5.5,needs_review,2026-10-16 16:56
+E12,2026-10-16,working,8.0,8.0,7.5,drafted,2026-10-16 18:05
+E12,2026-10-19,working,8.0,8.0,7.0,drafted,2026-10-22 17:03
+E12,2026-10-20,working,8.0,8.0,7.0,drafted,2026-10-21 16:39
+E12,2026-10-21,working,8.0,8.0,5.5,drafted,2026-10-23 16:44
+E12,2026-10-22,sick,0.0,0.0,0.0,drafted,
+E12,2026-10-23,working,8.0,8.0,7.5,drafted,2026-10-23 16:10
+E12,2026-10-26,working,8.0,8.0,7.0,drafted,2026-10-28 17:52
+E12,2026-10-27,working,8.0,8.0,7.0,drafted,2026-10-28 16:55
+E12,2026-10-28,working,8.0,8.0,7.5,drafted,2026-10-28 18:00
+E12,2026-10-29,working,8.0,8.0,7.5,drafted,2026-11-02 17:09
+E12,2026-10-30,working,8.0,8.0,7.5,drafted,2026-11-02 16:13
+E12,2026-11-02,working,8.0,8.0,7.0,drafted,2026-11-03 17:55
+E12,2026-11-03,working,8.0,8.0,7.0,drafted,2026-11-03 17:08
+E12,2026-11-04,working,8.0,8.0,7.5,needs_review,2026-11-05 17:48
+E12,2026-11-05,working,8.0,8.0,6.5,needs_review,
+E12,2026-11-06,working,8.0,8.0,7.5,drafted,2026-11-11 16:30
+E12,2026-11-09,working,8.0,8.0,7.0,drafted,2026-11-09 17:43
+E12,2026-11-10,working,8.0,8.0,7.0,drafted,2026-11-11 17:20
+E12,2026-11-11,working,8.0,8.0,7.5,drafted,2026-11-12 17:01
+E12,2026-11-12,working,8.0,8.0,7.5,drafted,2026-11-16 17:58
+E12,2026-11-13,working,8.0,8.0,6.5,drafted,2026-11-17 17:38
+E12,2026-11-16,working,8.0,8.0,7.0,drafted,2026-11-18 18:08
+E12,2026-11-17,working,8.0,8.0,7.0,drafted,2026-11-20 16:35
+E12,2026-11-18,working,8.0,8.0,7.5,needs_review,2026-11-20 16:39
+E12,2026-11-19,working,8.0,8.0,5.5,drafted,2026-11-19 17:09
+E12,2026-11-20,working,8.0,8.0,7.5,drafted,2026-11-24 18:11
+E12,2026-11-23,working,8.0,8.0,7.0,drafted,2026-11-23 18:05
+E12,2026-11-24,working,8.0,8.0,5.0,drafted,2026-11-25 16:03
+E12,2026-11-25,working,8.0,8.0,7.5,drafted,2026-11-27 16:27
+E12,2026-11-26,working,8.0,8.0,7.5,drafted,2026-11-30 18:28
+E12,2026-11-27,working,8.0,8.0,5.5,needs_review,2026-11-27 18:04
+E12,2026-11-30,working,8.0,8.0,7.0,drafted,2026-11-30 16:59
+E12,2026-12-01,working,8.0,8.0,7.0,drafted,2026-12-01 17:36
+E12,2026-12-02,working,8.0,8.0,7.5,drafted,2026-12-02 16:21
+E12,2026-12-03,working,8.0,8.0,7.5,drafted,2026-12-04 18:29
+E12,2026-12-04,working,8.0,8.0,7.5,drafted,2026-12-07 16:47
+E12,2026-12-07,holiday,0.0,0.0,0.0,drafted,
+E12,2026-12-08,working,8.0,8.0,7.0,drafted,2026-12-11 16:18
+E12,2026-12-09,working,8.0,8.0,7.5,drafted,2026-12-10 16:22
+E12,2026-12-10,working,8.0,8.0,7.5,drafted,2026-12-14 16:27
+E12,2026-12-11,working,8.0,8.0,6.5,drafted,2026-12-16 17:57
+E12,2026-12-14,working,8.0,8.0,7.0,drafted,2026-12-14 17:33
+E12,2026-12-15,working,8.0,8.0,7.0,needs_review,2026-12-18 17:45
+E12,2026-12-16,working,8.0,8.0,7.5,drafted,2026-12-17 16:14
+E12,2026-12-17,working,8.0,8.0,2.25,needs_review,2026-12-18 16:38
+E12,2026-12-18,working,8.0,8.0,7.5,drafted,2026-12-21 17:48
+E12,2026-12-21,working,8.0,8.0,7.0,drafted,2026-12-21 17:25
+E12,2026-12-22,working,8.0,8.0,0.25,needs_review,2026-12-23 17:51
+E12,2026-12-23,working,8.0,8.0,7.5,drafted,2026-12-24 18:10
+E12,2026-12-24,working,8.0,8.0,6.0,drafted,2026-12-30 16:59
+E12,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E12,2026-12-28,working,8.0,8.0,7.0,drafted,2026-12-30 17:24
+E12,2026-12-29,working,8.0,8.0,7.0,drafted,2026-12-29 16:38
+E12,2026-12-30,working,8.0,8.0,7.5,drafted,2027-01-05 16:18
+E12,2026-12-31,working,8.0,8.0,7.5,drafted,2027-01-04 16:01
+E13,2026-07-01,working,6.4,6.4,5.4,drafted,2026-07-03 18:03
+E13,2026-07-02,working,6.4,6.4,5.9,drafted,2026-07-03 16:32
+E13,2026-07-03,working,6.4,6.4,5.9,drafted,2026-07-03 18:01
+E13,2026-07-06,working,6.4,6.4,5.4,drafted,2026-07-07 17:29
+E13,2026-07-07,working,6.4,6.4,4.9,needs_review,2026-07-10 18:27
+E13,2026-07-08,working,6.4,6.4,5.4,drafted,2026-07-09 18:28
+E13,2026-07-09,working,6.4,6.4,5.9,drafted,2026-07-13 16:07
+E13,2026-07-10,working,6.4,6.4,5.9,drafted,2026-07-13 16:51
+E13,2026-07-13,working,6.4,6.4,5.4,drafted,2026-07-13 17:27
+E13,2026-07-14,working,6.4,6.4,5.9,drafted,2026-07-15 17:29
+E13,2026-07-15,working,6.4,6.4,5.4,drafted,2026-07-17 16:47
+E13,2026-07-16,working,6.4,6.4,5.9,drafted,2026-07-16 16:19
+E13,2026-07-17,working,6.4,6.4,5.9,drafted,2026-07-22 18:09
+E13,2026-07-20,working,6.4,6.4,5.4,drafted,2026-07-20 17:53
+E13,2026-07-21,working,6.4,6.4,5.9,drafted,2026-07-24 17:06
+E13,2026-07-22,working,6.4,6.4,5.4,drafted,2026-07-27 16:32
+E13,2026-07-23,working,6.4,6.4,5.9,drafted,2026-07-23 16:18
+E13,2026-07-24,working,6.4,6.4,5.9,drafted,2026-07-28 17:32
+E13,2026-07-27,holiday,0.0,0.0,0.0,drafted,
+E13,2026-07-28,holiday,0.0,0.0,0.0,drafted,
+E13,2026-07-29,holiday,0.0,0.0,0.0,drafted,
+E13,2026-07-30,holiday,0.0,0.0,0.0,drafted,
+E13,2026-07-31,holiday,0.0,0.0,0.0,drafted,
+E13,2026-08-03,holiday,0.0,0.0,0.0,drafted,
+E13,2026-08-04,holiday,0.0,0.0,0.0,drafted,
+E13,2026-08-05,holiday,0.0,0.0,0.0,drafted,
+E13,2026-08-06,holiday,0.0,0.0,0.0,drafted,
+E13,2026-08-07,holiday,0.0,0.0,0.0,needs_review,
+E13,2026-08-10,holiday,0.0,0.0,0.0,needs_review,
+E13,2026-08-11,holiday,0.0,0.0,0.0,drafted,
+E13,2026-08-12,holiday,0.0,0.0,0.0,drafted,
+E13,2026-08-13,holiday,0.0,0.0,0.0,drafted,
+E13,2026-08-14,holiday,0.0,0.0,0.0,drafted,
+E13,2026-08-17,working,6.4,6.4,5.4,drafted,2026-08-20 16:24
+E13,2026-08-18,working,6.4,6.4,6.0,drafted,2026-08-20 18:06
+E13,2026-08-19,working,6.4,6.4,4.25,needs_review,2026-08-21 18:28
+E13,2026-08-20,working,6.4,6.4,5.9,drafted,2026-08-24 18:06
+E13,2026-08-21,working,6.4,6.4,5.9,drafted,2026-08-21 16:53
+E13,2026-08-24,working,6.4,6.4,5.4,drafted,2026-08-25 16:23
+E13,2026-08-25,working,6.4,6.4,5.9,drafted,2026-08-28 16:53
+E13,2026-08-26,working,6.4,6.4,5.4,drafted,2026-08-27 17:24
+E13,2026-08-27,working,6.4,6.4,5.9,drafted,2026-08-31 17:17
+E13,2026-08-28,working,6.4,6.4,5.9,drafted,2026-08-31 17:42
+E13,2026-08-31,working,6.4,6.4,5.5,needs_review,2026-09-01 16:50
+E13,2026-09-01,working,6.4,6.4,5.9,drafted,2026-09-04 17:59
+E13,2026-09-02,working,6.4,6.4,5.4,drafted,2026-09-02 16:16
+E13,2026-09-03,working,6.4,6.4,5.9,drafted,2026-09-07 17:26
+E13,2026-09-04,working,6.4,6.4,5.9,drafted,2026-09-07 16:12
+E13,2026-09-07,working,6.4,6.4,5.4,drafted,2026-09-08 16:03
+E13,2026-09-08,working,6.4,6.4,5.9,drafted,2026-09-11 16:32
+E13,2026-09-09,working,6.4,6.4,5.4,drafted,2026-09-11 16:41
+E13,2026-09-10,holiday,0.0,0.0,0.0,drafted,
+E13,2026-09-11,working,6.4,6.4,4.4,needs_review,2026-09-11 16:19
+E13,2026-09-14,holiday,0.0,0.0,0.0,drafted,
+E13,2026-09-15,working,6.4,6.4,5.9,drafted,2026-09-15 17:32
+E13,2026-09-16,working,6.4,6.4,3.4,drafted,2026-09-21 16:21
+E13,2026-09-17,working,6.4,6.4,5.9,drafted,2026-09-22 17:11
+E13,2026-09-18,working,6.4,6.4,5.9,drafted,2026-09-23 16:09
+E13,2026-09-20,weekend,0.0,0.0,0.0,needs_review,
+E13,2026-09-21,holiday,0.0,0.0,0.0,drafted,
+E13,2026-09-22,working,6.4,6.4,5.9,drafted,2026-09-24 17:05
+E13,2026-09-23,working,6.4,6.4,3.4,needs_review,2026-09-24 17:51
+E13,2026-09-24,working,6.4,6.4,5.9,drafted,2026-09-24 16:51
+E13,2026-09-25,working,6.4,6.4,4.9,drafted,2026-09-28 17:46
+E13,2026-09-28,working,6.4,6.4,5.4,drafted,2026-09-28 16:37
+E13,2026-09-29,working,6.4,6.4,5.9,needs_review,
+E13,2026-09-30,working,6.4,6.4,2.25,needs_review,2026-10-01 16:19
+E13,2026-10-01,working,6.4,6.4,5.9,needs_review,2026-10-01 17:00
+E13,2026-10-02,working,6.4,6.4,5.9,drafted,2026-10-02 18:30
+E13,2026-10-05,working,6.4,6.4,5.25,needs_review,2026-10-05 17:17
+E13,2026-10-06,working,6.4,6.4,5.9,drafted,2026-10-09 17:58
+E13,2026-10-07,working,6.4,6.4,5.4,drafted,2026-10-09 16:32
+E13,2026-10-08,working,6.4,6.4,5.9,drafted,2026-10-09 18:06
+E13,2026-10-09,working,6.4,6.4,5.9,drafted,2026-10-09 17:37
+E13,2026-10-12,working,6.4,6.4,5.4,drafted,2026-10-13 17:35
+E13,2026-10-13,working,6.4,6.4,5.9,drafted,2026-10-13 18:09
+E13,2026-10-14,working,6.4,6.4,5.4,drafted,2026-10-14 17:11
+E13,2026-10-15,working,6.4,6.4,5.9,drafted,2026-10-16 16:27
+E13,2026-10-16,working,6.4,6.4,5.9,drafted,2026-10-16 16:23
+E13,2026-10-19,working,6.4,6.4,3.5,drafted,2026-10-20 17:11
+E13,2026-10-20,holiday,0.0,0.0,0.0,drafted,
+E13,2026-10-21,working,6.4,6.4,5.25,needs_review,2026-10-26 17:29
+E13,2026-10-22,working,6.4,6.4,5.9,drafted,2026-10-26 17:39
+E13,2026-10-23,working,6.4,6.4,5.9,drafted,2026-10-23 16:32
+E13,2026-10-25,weekend,0.0,0.0,0.0,needs_review,
+E13,2026-10-26,working,6.4,6.4,5.5,drafted,2026-10-27 17:50
+E13,2026-10-27,working,6.4,6.4,5.9,drafted,2026-10-28 16:25
+E13,2026-10-28,working,6.4,6.4,5.4,drafted,2026-10-29 18:05
+E13,2026-10-29,working,6.4,6.4,5.9,drafted,2026-10-30 16:06
+E13,2026-10-30,working,6.4,6.4,5.9,drafted,2026-10-30 16:06
+E13,2026-11-02,working,6.4,6.4,5.4,drafted,2026-11-03 18:27
+E13,2026-11-03,working,6.4,6.4,5.9,drafted,2026-11-04 17:49
+E13,2026-11-04,working,6.4,6.4,5.4,drafted,2026-11-04 18:29
+E13,2026-11-05,working,6.4,6.4,5.9,drafted,2026-11-10 16:21
+E13,2026-11-06,working,6.4,6.4,6.0,drafted,2026-11-09 18:11
+E13,2026-11-09,working,6.4,6.4,5.4,drafted,2026-11-10 16:13
+E13,2026-11-10,working,6.4,6.4,5.9,drafted,2026-11-11 18:02
+E13,2026-11-11,working,6.4,6.4,5.4,drafted,2026-11-12 18:11
+E13,2026-11-12,working,6.4,6.4,5.9,drafted,2026-11-13 16:03
+E13,2026-11-13,working,6.4,6.4,6.0,drafted,2026-11-13 16:25
+E13,2026-11-16,working,6.4,6.4,5.5,drafted,2026-11-17 17:11
+E13,2026-11-17,working,6.4,6.4,5.9,drafted,2026-11-17 18:19
+E13,2026-11-18,working,6.4,6.4,5.4,needs_review,2026-11-19 17:16
+E13,2026-11-19,working,6.4,6.4,5.9,drafted,2026-11-19 17:21
+E13,2026-11-20,working,6.4,6.4,5.9,drafted,2026-11-23 16:09
+E13,2026-11-23,working,6.4,6.4,4.4,needs_review,2026-11-26 17:36
+E13,2026-11-24,working,6.4,6.4,5.9,drafted,2026-11-27 18:15
+E13,2026-11-25,working,6.4,6.4,5.4,drafted,2026-11-27 17:33
+E13,2026-11-26,working,6.4,6.4,5.9,drafted,2026-11-30 16:03
+E13,2026-11-27,working,6.4,6.4,5.9,drafted,2026-11-27 16:34
+E13,2026-11-30,working,6.4,6.4,5.4,needs_review,2026-11-30 18:12
+E13,2026-12-01,working,6.4,6.4,5.9,drafted,2026-12-02 18:02
+E13,2026-12-02,working,6.4,6.4,5.4,drafted,2026-12-02 17:17
+E13,2026-12-03,working,6.4,6.4,5.9,drafted,2026-12-03 17:57
+E13,2026-12-04,working,6.4,6.4,5.9,drafted,2026-12-09 17:26
+E13,2026-12-07,working,6.4,6.4,5.4,drafted,2026-12-09 18:20
+E13,2026-12-08,working,6.4,6.4,5.9,needs_review,2026-12-09 16:38
+E13,2026-12-09,working,6.4,6.4,5.4,drafted,2026-12-09 17:56
+E13,2026-12-10,working,6.4,6.4,5.9,drafted,2026-12-11 16:32
+E13,2026-12-11,working,6.4,6.4,5.9,drafted,2026-12-11 17:08
+E13,2026-12-14,working,6.4,6.4,5.25,needs_review,2026-12-15 16:18
+E13,2026-12-15,working,6.4,6.4,4.75,needs_review,2026-12-15 17:44
+E13,2026-12-16,working,6.4,6.4,5.4,drafted,2026-12-16 17:10
+E13,2026-12-17,working,6.4,6.4,5.9,drafted,2026-12-22 16:42
+E13,2026-12-18,working,6.4,6.4,5.9,drafted,2026-12-21 16:54
+E13,2026-12-21,working,6.4,6.4,5.4,drafted,2026-12-21 17:51
+E13,2026-12-22,working,6.4,6.4,5.75,needs_review,2026-12-23 18:01
+E13,2026-12-23,working,6.4,6.4,5.4,drafted,2026-12-29 16:11
+E13,2026-12-24,working,6.4,6.4,5.9,drafted,2026-12-28 16:11
+E13,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E13,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E13,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E13,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E13,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E14,2026-07-01,working,7.2,7.2,6.25,needs_review,2026-07-03 18:25
+E14,2026-07-02,working,7.2,7.2,5.2,drafted,2026-07-03 18:01
+E14,2026-07-03,working,7.2,7.2,6.7,drafted,2026-07-06 17:39
+E14,2026-07-06,working,7.2,7.2,5.2,drafted,2026-07-07 16:15
+E14,2026-07-07,working,7.2,7.2,6.7,drafted,2026-07-07 16:49
+E14,2026-07-08,working,7.2,7.2,6.7,drafted,2026-07-08 17:58
+E14,2026-07-09,working,7.2,7.2,6.2,needs_review,2026-07-13 16:05
+E14,2026-07-10,working,7.2,7.2,6.7,drafted,2026-07-10 16:01
+E14,2026-07-13,working,7.2,7.2,6.2,drafted,2026-07-14 17:58
+E14,2026-07-14,working,7.2,7.2,6.25,needs_review,2026-07-15 18:27
+E14,2026-07-15,working,7.2,7.2,6.25,needs_review,2026-07-16 17:47
+E14,2026-07-16,working,7.2,7.2,6.2,drafted,2026-07-21 17:15
+E14,2026-07-17,working,7.2,7.2,6.7,drafted,2026-07-20 18:25
+E14,2026-07-20,working,7.2,7.2,6.2,drafted,2026-07-20 18:01
+E14,2026-07-21,working,7.2,7.2,6.7,drafted,2026-07-23 17:45
+E14,2026-07-22,working,7.2,7.2,6.7,drafted,2026-07-27 16:03
+E14,2026-07-23,working,7.2,7.2,5.2,drafted,2026-07-23 18:11
+E14,2026-07-24,working,7.2,7.2,5.7,drafted,2026-07-24 16:31
+E14,2026-07-27,working,7.2,7.2,6.2,drafted,2026-07-29 17:42
+E14,2026-07-28,working,7.2,7.2,6.7,drafted,2026-07-29 16:49
+E14,2026-07-29,sick,0.0,0.0,0.0,drafted,
+E14,2026-07-30,sick,0.0,0.0,0.0,drafted,
+E14,2026-07-31,sick,0.0,0.0,0.0,drafted,
+E14,2026-08-03,working,7.2,7.2,6.2,drafted,2026-08-04 16:01
+E14,2026-08-04,working,7.2,7.2,6.7,drafted,2026-08-06 17:10
+E14,2026-08-05,working,7.2,7.2,6.7,needs_review,2026-08-06 16:08
+E14,2026-08-06,working,7.2,7.2,6.2,drafted,2026-08-07 17:38
+E14,2026-08-07,working,7.2,7.2,4.25,needs_review,2026-08-10 16:48
+E14,2026-08-10,holiday,0.0,0.0,0.0,drafted,
+E14,2026-08-11,holiday,0.0,0.0,0.0,drafted,
+E14,2026-08-12,holiday,0.0,0.0,0.0,drafted,
+E14,2026-08-13,holiday,0.0,0.0,0.0,drafted,
+E14,2026-08-14,holiday,0.0,0.0,0.0,drafted,
+E14,2026-08-17,working,7.2,7.2,6.2,drafted,2026-08-18 16:18
+E14,2026-08-18,working,7.2,7.2,6.7,drafted,2026-08-21 17:37
+E14,2026-08-19,working,7.2,7.2,6.7,drafted,2026-08-19 16:16
+E14,2026-08-20,working,7.2,7.2,6.2,drafted,2026-08-21 16:53
+E14,2026-08-21,working,7.2,7.2,5.7,needs_review,
+E14,2026-08-24,working,7.2,7.2,6.2,drafted,2026-08-26 17:59
+E14,2026-08-25,working,7.2,7.2,6.7,drafted,2026-08-26 17:59
+E14,2026-08-26,working,7.2,7.2,6.7,drafted,2026-08-28 17:36
+E14,2026-08-27,working,7.2,7.2,6.2,drafted,2026-08-27 17:44
+E14,2026-08-28,working,7.2,7.2,6.7,drafted,2026-08-28 18:16
+E14,2026-08-31,working,7.2,7.2,6.2,needs_review,2026-09-01 18:12
+E14,2026-09-01,working,7.2,7.2,6.7,drafted,2026-09-01 17:36
+E14,2026-09-02,working,7.2,7.2,6.7,drafted,2026-09-04 18:07
+E14,2026-09-03,working,7.2,7.2,6.2,drafted,2026-09-03 16:35
+E14,2026-09-04,working,7.2,7.2,6.7,drafted,2026-09-08 17:48
+E14,2026-09-07,working,7.2,7.2,6.2,drafted,2026-09-09 17:23
+E14,2026-09-08,working,7.2,7.2,6.7,drafted,2026-09-08 17:35
+E14,2026-09-09,working,7.2,7.2,6.5,needs_review,2026-09-11 16:02
+E14,2026-09-10,working,7.2,7.2,6.2,drafted,2026-09-15 16:39
+E14,2026-09-11,working,7.2,7.2,6.7,drafted,2026-09-15 18:14
+E14,2026-09-14,working,7.2,7.2,5.2,drafted,2026-09-14 17:14
+E14,2026-09-15,working,7.2,7.2,6.7,needs_review,2026-09-16 16:14
+E14,2026-09-16,working,7.2,7.2,5.5,needs_review,2026-09-16 18:13
+E14,2026-09-17,working,7.2,7.2,5.2,drafted,2026-09-18 18:00
+E14,2026-09-18,working,7.2,7.2,6.7,drafted,2026-09-23 16:43
+E14,2026-09-21,working,7.2,7.2,6.0,needs_review,2026-09-24 17:12
+E14,2026-09-22,working,7.2,7.2,6.25,needs_review,2026-09-25 16:16
+E14,2026-09-23,working,7.2,7.2,5.7,drafted,2026-09-24 16:55
+E14,2026-09-24,working,7.2,7.2,6.2,drafted,2026-09-25 17:25
+E14,2026-09-25,working,7.2,7.2,6.7,drafted,2026-09-28 16:58
+E14,2026-09-28,working,7.2,7.2,6.2,drafted,2026-09-28 16:12
+E14,2026-09-29,working,7.2,7.2,6.7,drafted,2026-09-30 17:29
+E14,2026-09-30,working,7.2,7.2,6.7,drafted,2026-09-30 17:18
+E14,2026-10-01,working,7.2,7.2,6.2,drafted,2026-10-01 16:42
+E14,2026-10-02,working,7.2,7.2,6.7,drafted,2026-10-02 16:52
+E14,2026-10-05,working,7.2,7.2,6.2,drafted,2026-10-08 18:30
+E14,2026-10-06,working,7.2,7.2,6.7,drafted,2026-10-08 17:23
+E14,2026-10-07,working,7.2,7.2,6.7,drafted,2026-10-07 18:19
+E14,2026-10-08,working,7.2,7.2,6.2,drafted,2026-10-13 17:20
+E14,2026-10-09,working,7.2,7.2,6.7,drafted,2026-10-14 17:00
+E14,2026-10-12,working,7.2,7.2,6.2,drafted,2026-10-12 16:06
+E14,2026-10-13,working,7.2,7.2,6.7,needs_review,2026-10-16 18:26
+E14,2026-10-14,holiday,0.0,0.0,0.0,drafted,
+E14,2026-10-15,working,7.2,7.2,6.2,drafted,2026-10-19 18:26
+E14,2026-10-16,working,7.2,7.2,6.7,drafted,2026-10-21 17:24
+E14,2026-10-19,working,7.2,7.2,6.2,drafted,2026-10-20 16:31
+E14,2026-10-20,working,7.2,7.2,6.7,drafted,2026-10-21 16:11
+E14,2026-10-21,working,7.2,7.2,6.7,drafted,2026-10-22 18:23
+E14,2026-10-22,sick,0.0,0.0,0.0,drafted,
+E14,2026-10-23,working,7.2,7.2,6.7,drafted,2026-10-28 16:07
+E14,2026-10-26,working,7.2,7.2,6.2,drafted,2026-10-26 16:50
+E14,2026-10-27,working,7.2,7.2,6.7,drafted,2026-10-29 16:33
+E14,2026-10-28,working,7.2,7.2,6.7,drafted,2026-10-30 16:37
+E14,2026-10-29,working,7.2,7.2,5.2,drafted,2026-11-03 16:28
+E14,2026-10-30,working,7.2,7.2,4.7,drafted,2026-11-04 18:12
+E14,2026-11-02,working,7.2,7.2,6.2,drafted,2026-11-04 16:45
+E14,2026-11-03,working,7.2,7.2,6.7,drafted,2026-11-06 16:07
+E14,2026-11-04,working,7.2,7.2,6.7,drafted,2026-11-05 16:50
+E14,2026-11-05,working,7.2,7.2,5.2,drafted,2026-11-10 16:22
+E14,2026-11-06,working,7.2,7.2,6.7,drafted,2026-11-09 16:33
+E14,2026-11-09,working,7.2,7.2,6.2,drafted,2026-11-12 16:42
+E14,2026-11-10,holiday,0.0,0.0,0.0,drafted,
+E14,2026-11-11,working,7.2,7.2,6.7,drafted,2026-11-13 17:54
+E14,2026-11-12,working,7.2,7.2,6.2,drafted,2026-11-16 17:59
+E14,2026-11-13,working,7.2,7.2,6.7,drafted,2026-11-17 17:52
+E14,2026-11-16,working,7.2,7.2,6.2,drafted,2026-11-17 16:44
+E14,2026-11-17,working,7.2,7.2,6.7,drafted,2026-11-17 17:18
+E14,2026-11-18,working,7.2,7.2,6.25,needs_review,2026-11-19 17:21
+E14,2026-11-19,working,7.2,7.2,6.2,drafted,2026-11-24 17:33
+E14,2026-11-20,working,7.2,7.2,6.7,drafted,2026-11-20 17:32
+E14,2026-11-23,working,7.2,7.2,6.2,drafted,2026-11-23 17:48
+E14,2026-11-24,working,7.2,7.2,6.7,drafted,2026-11-24 16:36
+E14,2026-11-25,working,7.2,7.2,3.75,needs_review,2026-11-25 17:08
+E14,2026-11-26,working,7.2,7.2,6.2,drafted,2026-11-27 17:21
+E14,2026-11-27,working,7.2,7.2,6.7,drafted,2026-11-27 17:11
+E14,2026-11-30,working,7.2,7.2,6.2,drafted,2026-12-03 18:03
+E14,2026-12-01,working,7.2,7.2,6.7,drafted,2026-12-01 16:15
+E14,2026-12-02,holiday,0.0,0.0,0.0,drafted,
+E14,2026-12-03,working,7.2,7.2,6.2,drafted,2026-12-07 17:42
+E14,2026-12-04,working,7.2,7.2,6.7,needs_review,2026-12-04 16:48
+E14,2026-12-07,working,7.2,7.2,6.2,drafted,2026-12-08 16:33
+E14,2026-12-08,working,7.2,7.2,6.7,drafted,2026-12-09 17:31
+E14,2026-12-09,working,7.2,7.2,6.7,drafted,2026-12-09 17:56
+E14,2026-12-10,holiday,0.0,0.0,0.0,drafted,
+E14,2026-12-11,working,7.2,7.2,6.7,needs_review,2026-12-15 16:53
+E14,2026-12-14,working,7.2,7.2,6.2,drafted,2026-12-16 17:30
+E14,2026-12-15,working,7.2,7.2,6.7,drafted,2026-12-16 16:56
+E14,2026-12-16,working,7.2,7.2,6.7,drafted,2026-12-16 17:32
+E14,2026-12-17,working,7.2,7.2,5.2,needs_review,2026-12-17 18:30
+E14,2026-12-18,working,7.2,7.2,6.7,drafted,2026-12-18 18:26
+E14,2026-12-21,working,7.2,7.2,6.2,drafted,2026-12-24 17:13
+E14,2026-12-22,working,7.2,7.2,6.7,drafted,2026-12-24 17:42
+E14,2026-12-23,working,7.2,7.2,6.7,drafted,2026-12-23 16:31
+E14,2026-12-24,working,7.2,7.2,6.2,drafted,2026-12-30 18:24
+E14,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E14,2026-12-28,working,7.2,7.2,6.2,drafted,2026-12-31 18:03
+E14,2026-12-29,working,7.2,7.2,6.7,drafted,2026-12-31 18:00
+E14,2026-12-30,working,7.2,7.2,6.7,drafted,2026-12-31 16:51
+E14,2026-12-31,working,7.2,7.2,6.2,drafted,2027-01-04 16:00
+E15,2026-07-01,working,8.0,8.0,7.5,drafted,2026-07-06 16:07
+E15,2026-07-02,working,8.0,8.0,7.5,drafted,2026-07-06 18:16
+E15,2026-07-03,working,8.0,8.0,7.0,drafted,2026-07-06 18:01
+E15,2026-07-06,working,8.0,8.0,7.0,drafted,2026-07-07 18:04
+E15,2026-07-07,working,8.0,8.0,7.5,drafted,2026-07-08 17:31
+E15,2026-07-08,working,8.0,8.0,7.5,drafted,2026-07-13 18:14
+E15,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-14 16:13
+E15,2026-07-10,working,8.0,8.0,7.0,drafted,2026-07-13 16:52
+E15,2026-07-13,working,8.0,8.0,7.0,drafted,2026-07-14 16:09
+E15,2026-07-14,working,8.0,8.0,7.5,drafted,2026-07-14 17:34
+E15,2026-07-15,working,8.0,8.0,7.5,drafted,2026-07-16 17:23
+E15,2026-07-16,working,8.0,8.0,7.5,drafted,2026-07-20 17:24
+E15,2026-07-17,working,8.0,8.0,7.0,drafted,2026-07-17 17:52
+E15,2026-07-20,working,8.0,8.0,7.0,drafted,2026-07-20 17:01
+E15,2026-07-21,working,8.0,8.0,6.5,drafted,2026-07-22 16:41
+E15,2026-07-22,working,8.0,8.0,7.5,drafted,2026-07-23 16:32
+E15,2026-07-23,working,8.0,8.0,7.5,drafted,2026-07-24 16:51
+E15,2026-07-24,working,8.0,8.0,7.0,drafted,2026-07-27 17:01
+E15,2026-07-27,working,8.0,8.0,7.0,drafted,2026-07-29 16:09
+E15,2026-07-28,working,8.0,8.0,6.5,drafted,2026-07-29 16:56
+E15,2026-07-29,working,8.0,8.0,7.5,drafted,2026-07-30 17:55
+E15,2026-07-30,working,8.0,8.0,7.5,drafted,2026-08-04 17:45
+E15,2026-07-31,working,8.0,8.0,7.0,drafted,2026-07-31 17:33
+E15,2026-08-03,working,8.0,8.0,7.0,drafted,2026-08-03 18:28
+E15,2026-08-04,working,8.0,8.0,7.5,drafted,2026-08-04 16:46
+E15,2026-08-05,working,8.0,8.0,7.5,drafted,2026-08-06 16:40
+E15,2026-08-06,working,8.0,8.0,7.25,needs_review,2026-08-11 18:06
+E15,2026-08-07,working,8.0,8.0,7.0,drafted,2026-08-07 17:12
+E15,2026-08-10,working,8.0,8.0,7.0,drafted,2026-08-12 17:49
+E15,2026-08-11,working,8.0,8.0,7.5,drafted,2026-08-11 18:03
+E15,2026-08-12,working,8.0,8.0,7.5,drafted,2026-08-12 18:09
+E15,2026-08-13,working,8.0,8.0,7.5,drafted,2026-08-18 17:20
+E15,2026-08-14,working,8.0,8.0,7.0,drafted,2026-08-17 18:02
+E15,2026-08-17,working,8.0,8.0,6.0,drafted,2026-08-20 18:28
+E15,2026-08-18,working,8.0,8.0,7.5,drafted,2026-08-19 17:26
+E15,2026-08-19,working,8.0,8.0,6.5,drafted,2026-08-24 16:16
+E15,2026-08-20,working,8.0,8.0,7.5,drafted,2026-08-20 17:38
+E15,2026-08-21,working,8.0,8.0,7.0,drafted,2026-08-21 18:26
+E15,2026-08-24,working,8.0,8.0,7.0,drafted,2026-08-27 18:25
+E15,2026-08-25,working,8.0,8.0,7.5,drafted,2026-08-25 17:35
+E15,2026-08-26,working,8.0,8.0,7.5,drafted,2026-08-26 16:05
+E15,2026-08-27,working,8.0,8.0,7.5,drafted,2026-08-27 16:13
+E15,2026-08-28,working,8.0,8.0,6.0,needs_review,2026-09-02 17:43
+E15,2026-08-31,working,8.0,8.0,7.0,drafted,2026-08-31 16:10
+E15,2026-09-01,working,8.0,8.0,7.5,drafted,2026-09-02 18:28
+E15,2026-09-02,working,8.0,8.0,7.5,drafted,2026-09-03 16:22
+E15,2026-09-03,working,8.0,8.0,7.5,drafted,2026-09-03 17:33
+E15,2026-09-04,working,8.0,8.0,7.0,drafted,2026-09-04 16:47
+E15,2026-09-07,sick,0.0,0.0,0.0,drafted,
+E15,2026-09-08,sick,0.0,0.0,0.0,drafted,
+E15,2026-09-09,sick,0.0,0.0,0.0,drafted,
+E15,2026-09-10,working,8.0,8.0,7.5,drafted,2026-09-10 16:14
+E15,2026-09-11,working,8.0,8.0,7.0,needs_review,2026-10-05 17:06
+E15,2026-09-14,working,8.0,8.0,7.0,drafted,2026-09-15 17:17
+E15,2026-09-15,working,8.0,8.0,7.5,drafted,2026-09-15 17:11
+E15,2026-09-16,sick,0.0,0.0,0.0,drafted,
+E15,2026-09-17,sick,0.0,0.0,0.0,drafted,
+E15,2026-09-18,sick,0.0,0.0,0.0,drafted,
+E15,2026-09-21,working,8.0,8.0,7.0,drafted,2026-09-21 18:05
+E15,2026-09-22,working,8.0,8.0,7.5,drafted,2026-09-22 18:07
+E15,2026-09-23,working,8.0,8.0,7.5,drafted,2026-09-23 16:20
+E15,2026-09-24,holiday,0.0,0.0,0.0,drafted,
+E15,2026-09-25,working,8.0,8.0,7.0,needs_review,2026-09-28 16:22
+E15,2026-09-28,working,8.0,8.0,7.0,drafted,2026-09-29 17:59
+E15,2026-09-29,working,8.0,8.0,7.5,needs_review,2026-09-29 16:38
+E15,2026-09-30,working,8.0,8.0,6.5,drafted,2026-10-05 17:26
+E15,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-06 18:05
+E15,2026-10-02,working,8.0,8.0,7.0,needs_review,2026-10-05 16:55
+E15,2026-10-05,working,8.0,8.0,7.0,drafted,2026-10-05 17:02
+E15,2026-10-06,working,8.0,8.0,7.5,drafted,2026-10-07 17:03
+E15,2026-10-07,working,8.0,8.0,7.5,drafted,2026-10-07 17:35
+E15,2026-10-08,working,8.0,8.0,7.5,drafted,2026-10-12 16:10
+E15,2026-10-09,working,8.0,8.0,7.0,drafted,2026-10-14 16:57
+E15,2026-10-12,working,8.0,8.0,7.0,drafted,2026-10-13 17:18
+E15,2026-10-13,working,8.0,8.0,7.5,drafted,2026-10-14 17:54
+E15,2026-10-14,working,8.0,8.0,6.5,drafted,2026-10-15 16:19
+E15,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-19 16:25
+E15,2026-10-16,working,8.0,8.0,7.0,drafted,2026-10-19 16:07
+E15,2026-10-19,working,8.0,8.0,7.0,drafted,2026-10-19 17:21
+E15,2026-10-20,working,8.0,8.0,7.5,drafted,2026-10-20 17:34
+E15,2026-10-21,working,8.0,8.0,7.5,needs_review,2026-10-22 17:03
+E15,2026-10-22,working,8.0,8.0,7.5,drafted,2026-10-23 18:17
+E15,2026-10-23,working,8.0,8.0,7.0,drafted,2026-10-27 18:16
+E15,2026-10-26,working,8.0,8.0,7.0,drafted,2026-10-26 17:44
+E15,2026-10-27,working,8.0,8.0,5.5,drafted,2026-10-27 16:53
+E15,2026-10-28,working,8.0,8.0,7.5,drafted,2026-10-28 18:00
+E15,2026-10-29,holiday,0.0,0.0,0.0,drafted,
+E15,2026-10-30,working,8.0,8.0,7.0,drafted,2026-10-30 16:06
+E15,2026-11-02,working,8.0,8.0,7.0,drafted,2026-11-03 16:52
+E15,2026-11-03,working,8.0,8.0,7.5,drafted,2026-11-03 16:14
+E15,2026-11-04,working,8.0,8.0,6.0,needs_review,2026-11-04 16:15
+E15,2026-11-05,working,8.0,8.0,7.5,drafted,2026-11-06 18:24
+E15,2026-11-06,working,8.0,8.0,7.0,drafted,2026-11-09 17:52
+E15,2026-11-09,working,8.0,8.0,7.0,drafted,2026-11-11 18:02
+E15,2026-11-10,working,8.0,8.0,7.5,drafted,2026-11-10 16:22
+E15,2026-11-11,working,8.0,8.0,7.5,drafted,2026-11-11 16:36
+E15,2026-11-12,working,8.0,8.0,7.5,drafted,2026-11-17 17:31
+E15,2026-11-13,working,8.0,8.0,7.0,drafted,2026-11-17 16:36
+E15,2026-11-16,working,8.0,8.0,7.0,drafted,2026-11-17 17:47
+E15,2026-11-17,working,8.0,8.0,7.5,drafted,2026-11-19 17:00
+E15,2026-11-18,working,8.0,8.0,7.5,drafted,2026-11-19 16:56
+E15,2026-11-19,working,8.0,8.0,7.5,drafted,2026-11-20 17:43
+E15,2026-11-20,working,8.0,8.0,3.75,needs_review,2026-11-23 18:11
+E15,2026-11-23,working,8.0,8.0,7.0,drafted,2026-11-24 17:19
+E15,2026-11-24,working,8.0,8.0,7.5,drafted,2026-11-24 17:17
+E15,2026-11-25,working,8.0,8.0,7.5,drafted,2026-11-25 17:41
+E15,2026-11-26,working,8.0,8.0,7.5,drafted,2026-11-26 18:12
+E15,2026-11-27,working,8.0,8.0,7.0,drafted,2026-11-27 17:20
+E15,2026-11-30,working,8.0,8.0,7.0,drafted,2026-11-30 16:03
+E15,2026-12-01,working,8.0,8.0,7.5,needs_review,2026-12-16 17:19
+E15,2026-12-02,working,8.0,8.0,7.5,drafted,2026-12-07 18:07
+E15,2026-12-03,working,8.0,8.0,7.5,drafted,2026-12-03 17:02
+E15,2026-12-04,working,8.0,8.0,7.0,drafted,2026-12-04 16:06
+E15,2026-12-07,working,8.0,8.0,7.0,drafted,2026-12-08 17:18
+E15,2026-12-08,working,8.0,8.0,6.5,drafted,2026-12-09 16:06
+E15,2026-12-09,working,8.0,8.0,7.5,drafted,2026-12-14 17:16
+E15,2026-12-10,working,8.0,8.0,7.5,drafted,2026-12-10 16:13
+E15,2026-12-11,working,8.0,8.0,7.0,needs_review,2026-12-15 17:40
+E15,2026-12-14,working,8.0,8.0,7.0,drafted,2026-12-14 18:01
+E15,2026-12-15,working,8.0,8.0,7.5,drafted,2026-12-17 17:59
+E15,2026-12-16,working,8.0,8.0,7.5,drafted,2026-12-21 17:14
+E15,2026-12-17,working,8.0,8.0,7.5,drafted,2026-12-21 17:12
+E15,2026-12-18,working,8.0,8.0,7.0,drafted,2026-12-18 18:15
+E15,2026-12-21,working,8.0,8.0,7.0,drafted,2026-12-21 17:30
+E15,2026-12-22,working,8.0,8.0,7.5,drafted,2026-12-22 17:36
+E15,2026-12-23,working,8.0,8.0,7.5,drafted,2026-12-23 17:04
+E15,2026-12-24,working,8.0,8.0,7.5,drafted,2026-12-28 17:59
+E15,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E15,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E15,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E15,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E15,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E16,2026-07-01,working,8.0,8.0,7.5,drafted,2026-07-02 17:29
+E16,2026-07-02,working,8.0,8.0,7.5,drafted,2026-07-03 17:30
+E16,2026-07-03,working,8.0,8.0,5.5,drafted,2026-07-03 17:52
+E16,2026-07-06,working,8.0,8.0,4.5,drafted,2026-07-09 16:02
+E16,2026-07-07,working,8.0,8.0,6.5,drafted,2026-07-08 18:19
+E16,2026-07-08,working,8.0,8.0,7.5,drafted,2026-07-10 18:28
+E16,2026-07-09,holiday,0.0,0.0,0.0,drafted,
+E16,2026-07-10,working,8.0,8.0,6.5,drafted,2026-07-14 16:51
+E16,2026-07-13,working,8.0,8.0,4.5,drafted,2026-07-13 17:18
+E16,2026-07-14,working,8.0,8.0,6.5,drafted,2026-07-15 16:50
+E16,2026-07-15,working,8.0,8.0,6.5,drafted,2026-07-15 16:40
+E16,2026-07-16,working,8.0,8.0,6.5,drafted,2026-07-17 18:02
+E16,2026-07-17,working,8.0,8.0,6.5,drafted,2026-07-21 17:18
+E16,2026-07-20,working,8.0,8.0,5.5,drafted,2026-07-20 17:41
+E16,2026-07-21,working,8.0,8.0,7.5,drafted,2026-07-23 16:21
+E16,2026-07-22,working,8.0,8.0,6.5,drafted,2026-07-23 16:34
+E16,2026-07-23,working,8.0,8.0,7.5,drafted,2026-07-23 16:16
+E16,2026-07-24,working,8.0,8.0,6.5,drafted,2026-07-24 18:25
+E16,2026-07-27,working,8.0,8.0,5.5,drafted,2026-07-27 17:49
+E16,2026-07-28,working,8.0,8.0,6.5,drafted,2026-07-28 17:59
+E16,2026-07-29,working,8.0,8.0,6.5,drafted,2026-07-29 17:33
+E16,2026-07-30,working,8.0,8.0,7.5,drafted,2026-07-31 18:03
+E16,2026-07-31,working,8.0,8.0,7.5,drafted,2026-08-03 16:36
+E16,2026-08-03,working,8.0,8.0,5.5,drafted,2026-08-04 18:03
+E16,2026-08-04,working,8.0,8.0,6.5,drafted,2026-08-05 17:36
+E16,2026-08-05,working,8.0,8.0,6.5,drafted,2026-08-07 16:07
+E16,2026-08-06,working,8.0,8.0,5.5,drafted,2026-08-11 16:59
+E16,2026-08-07,working,8.0,8.0,6.5,drafted,2026-08-10 17:15
+E16,2026-08-10,working,8.0,8.0,4.5,drafted,2026-08-10 18:10
+E16,2026-08-11,working,8.0,8.0,6.5,drafted,2026-08-12 17:26
+E16,2026-08-12,working,8.0,8.0,7.5,drafted,2026-08-14 17:57
+E16,2026-08-13,working,8.0,8.0,7.5,drafted,2026-08-17 17:37
+E16,2026-08-14,working,8.0,8.0,6.5,drafted,2026-08-17 18:08
+E16,2026-08-17,working,8.0,8.0,6.5,drafted,2026-08-17 16:57
+E16,2026-08-18,working,8.0,8.0,7.5,drafted,2026-08-18 17:57
+E16,2026-08-19,working,8.0,8.0,6.5,drafted,2026-08-24 17:45
+E16,2026-08-20,working,8.0,8.0,6.5,drafted,2026-08-25 18:24
+E16,2026-08-21,working,8.0,8.0,5.5,drafted,2026-08-24 17:51
+E16,2026-08-24,holiday,0.0,0.0,0.0,drafted,
+E16,2026-08-25,working,8.0,8.0,6.5,drafted,2026-08-26 18:24
+E16,2026-08-26,working,8.0,8.0,6.5,drafted,2026-08-31 16:55
+E16,2026-08-27,working,8.0,8.0,6.5,drafted,2026-08-27 17:12
+E16,2026-08-28,working,8.0,8.0,6.5,drafted,2026-08-28 16:09
+E16,2026-08-31,working,8.0,8.0,6.5,drafted,2026-09-03 16:40
+E16,2026-09-01,working,8.0,8.0,7.5,drafted,2026-09-04 16:12
+E16,2026-09-02,working,8.0,8.0,7.5,drafted,2026-09-02 17:40
+E16,2026-09-03,working,8.0,8.0,7.5,drafted,2026-09-03 17:31
+E16,2026-09-04,working,8.0,8.0,6.5,drafted,2026-09-08 16:10
+E16,2026-09-07,working,8.0,8.0,5.5,drafted,2026-09-08 18:30
+E16,2026-09-08,working,8.0,8.0,7.5,drafted,2026-09-08 17:00
+E16,2026-09-09,working,8.0,8.0,7.5,drafted,2026-09-09 17:17
+E16,2026-09-10,working,8.0,8.0,7.5,drafted,2026-09-10 16:06
+E16,2026-09-11,working,8.0,8.0,5.5,drafted,2026-09-15 16:10
+E16,2026-09-14,working,8.0,8.0,5.5,drafted,2026-09-17 18:17
+E16,2026-09-15,working,8.0,8.0,5.5,drafted,2026-09-16 17:02
+E16,2026-09-16,working,8.0,8.0,6.5,drafted,2026-09-21 17:03
+E16,2026-09-17,working,8.0,8.0,6.5,drafted,2026-09-18 17:33
+E16,2026-09-18,working,8.0,8.0,5.5,drafted,2026-09-18 16:16
+E16,2026-09-21,working,8.0,8.0,5.5,drafted,2026-09-24 17:49
+E16,2026-09-22,working,8.0,8.0,7.5,drafted,2026-09-22 16:54
+E16,2026-09-23,working,8.0,8.0,7.5,drafted,2026-09-28 16:04
+E16,2026-09-24,working,8.0,8.0,7.5,drafted,2026-09-25 16:56
+E16,2026-09-25,working,8.0,8.0,7.5,drafted,2026-09-29 17:57
+E16,2026-09-28,working,8.0,8.0,6.5,drafted,2026-10-01 18:15
+E16,2026-09-29,working,8.0,8.0,5.5,drafted,2026-09-29 16:50
+E16,2026-09-30,working,8.0,8.0,7.5,drafted,2026-09-30 18:24
+E16,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-06 16:41
+E16,2026-10-02,working,8.0,8.0,6.0,needs_review,2026-10-05 16:49
+E16,2026-10-05,working,8.0,8.0,6.5,drafted,2026-10-05 18:08
+E16,2026-10-06,working,8.0,8.0,6.5,drafted,2026-10-06 18:28
+E16,2026-10-07,working,8.0,8.0,5.5,drafted,2026-10-09 16:04
+E16,2026-10-08,working,8.0,8.0,6.5,drafted,2026-10-12 16:15
+E16,2026-10-09,working,8.0,8.0,7.5,needs_review,
+E16,2026-10-12,working,8.0,8.0,5.5,drafted,2026-10-13 17:28
+E16,2026-10-13,working,8.0,8.0,6.5,drafted,2026-10-16 18:09
+E16,2026-10-14,working,8.0,8.0,6.5,drafted,2026-10-16 18:29
+E16,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-15 16:29
+E16,2026-10-16,working,8.0,8.0,7.5,drafted,2026-10-19 17:27
+E16,2026-10-19,working,8.0,8.0,6.5,drafted,2026-10-20 16:06
+E16,2026-10-20,working,8.0,8.0,7.5,drafted,2026-10-20 17:02
+E16,2026-10-21,working,8.0,8.0,7.5,drafted,2026-10-26 17:01
+E16,2026-10-22,working,8.0,8.0,5.5,drafted,2026-10-23 16:53
+E16,2026-10-23,working,8.0,8.0,6.5,drafted,2026-10-26 17:43
+E16,2026-10-26,working,8.0,8.0,6.5,drafted,2026-10-27 16:37
+E16,2026-10-27,working,8.0,8.0,7.5,drafted,2026-10-28 18:24
+E16,2026-10-28,working,8.0,8.0,7.5,drafted,2026-10-29 16:45
+E16,2026-10-29,working,8.0,8.0,6.5,drafted,2026-11-03 17:24
+E16,2026-10-30,working,8.0,8.0,7.5,drafted,2026-11-04 16:11
+E16,2026-11-02,working,8.0,8.0,5.5,drafted,2026-11-03 18:08
+E16,2026-11-03,working,8.0,8.0,6.5,drafted,2026-11-04 16:45
+E16,2026-11-04,working,8.0,8.0,7.5,drafted,2026-11-04 18:02
+E16,2026-11-05,working,8.0,8.0,6.5,drafted,2026-11-06 16:31
+E16,2026-11-06,working,8.0,8.0,6.5,drafted,2026-11-06 16:25
+E16,2026-11-09,working,8.0,8.0,5.5,drafted,2026-11-12 16:17
+E16,2026-11-10,working,8.0,8.0,6.5,drafted,2026-11-10 17:54
+E16,2026-11-11,working,8.0,8.0,6.5,drafted,2026-11-16 17:25
+E16,2026-11-12,working,8.0,8.0,6.5,drafted,2026-11-12 16:41
+E16,2026-11-13,working,8.0,8.0,7.5,drafted,2026-11-13 17:33
+E16,2026-11-16,working,8.0,8.0,5.5,drafted,2026-11-19 18:19
+E16,2026-11-17,working,8.0,8.0,6.5,needs_review,2026-11-17 16:13
+E16,2026-11-18,working,8.0,8.0,6.5,drafted,2026-11-19 16:14
+E16,2026-11-19,working,8.0,8.0,6.5,needs_review,2026-11-20 16:07
+E16,2026-11-20,working,8.0,8.0,7.5,drafted,2026-11-23 17:06
+E16,2026-11-23,working,8.0,8.0,4.5,drafted,2026-11-24 17:26
+E16,2026-11-24,working,8.0,8.0,7.5,drafted,2026-11-25 16:37
+E16,2026-11-25,working,8.0,8.0,6.5,needs_review,2026-11-26 17:54
+E16,2026-11-26,working,8.0,8.0,7.5,drafted,2026-12-01 18:30
+E16,2026-11-27,working,8.0,8.0,6.75,drafted,2026-11-30 16:33
+E16,2026-11-30,working,8.0,8.0,6.5,drafted,2026-12-01 17:30
+E16,2026-12-01,working,8.0,8.0,6.5,drafted,2026-12-04 16:35
+E16,2026-12-02,working,8.0,8.0,5.5,drafted,2026-12-03 16:19
+E16,2026-12-03,working,8.0,8.0,7.5,drafted,2026-12-08 16:21
+E16,2026-12-04,working,8.0,8.0,6.5,drafted,2026-12-07 18:03
+E16,2026-12-07,working,8.0,8.0,5.5,drafted,2026-12-08 16:13
+E16,2026-12-08,working,8.0,8.0,7.5,drafted,2026-12-08 17:19
+E16,2026-12-09,working,8.0,8.0,7.5,drafted,2026-12-09 17:18
+E16,2026-12-10,working,8.0,8.0,6.5,drafted,2026-12-11 17:44
+E16,2026-12-11,working,8.0,8.0,7.5,needs_review,2027-01-08 16:44
+E16,2026-12-14,working,8.0,8.0,4.5,drafted,2026-12-14 16:34
+E16,2026-12-15,working,8.0,8.0,6.5,drafted,2026-12-16 17:40
+E16,2026-12-16,holiday,0.0,0.0,0.0,drafted,
+E16,2026-12-17,working,8.0,8.0,6.5,drafted,2026-12-18 16:02
+E16,2026-12-18,working,8.0,8.0,6.5,drafted,2026-12-23 18:07
+E16,2026-12-21,working,8.0,8.0,6.5,drafted,2026-12-21 16:08
+E16,2026-12-22,working,8.0,8.0,6.5,drafted,2026-12-24 16:48
+E16,2026-12-23,working,8.0,8.0,7.5,drafted,2026-12-24 17:58
+E16,2026-12-24,working,8.0,8.0,6.5,drafted,2026-12-24 17:12
+E16,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E16,2026-12-28,working,8.0,8.0,5.5,drafted,2026-12-29 17:59
+E16,2026-12-29,working,8.0,8.0,4.5,drafted,2026-12-31 17:31
+E16,2026-12-30,working,8.0,8.0,7.5,drafted,2027-01-05 16:50
+E16,2026-12-31,working,8.0,8.0,7.5,drafted,2027-01-04 17:02
+E17,2026-07-01,working,8.0,8.0,7.5,drafted,2026-07-06 18:09
+E17,2026-07-02,working,8.0,8.0,5.5,drafted,2026-07-03 16:40
+E17,2026-07-03,working,8.0,8.0,6.0,needs_review,2026-07-06 17:35
+E17,2026-07-06,working,8.0,8.0,4.75,needs_review,2026-07-07 16:04
+E17,2026-07-07,working,8.0,8.0,7.0,drafted,2026-07-09 16:32
+E17,2026-07-08,working,8.0,8.0,5.5,drafted,2026-07-08 17:39
+E17,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-14 17:29
+E17,2026-07-10,working,8.0,8.0,7.5,drafted,2026-07-10 16:06
+E17,2026-07-13,working,8.0,8.0,7.0,drafted,2026-07-13 17:12
+E17,2026-07-14,working,8.0,8.0,7.0,drafted,2026-07-15 18:10
+E17,2026-07-15,sick,0.0,0.0,0.0,drafted,
+E17,2026-07-16,working,8.0,8.0,6.5,drafted,2026-07-16 17:37
+E17,2026-07-17,working,8.0,8.0,7.5,needs_review,2026-07-20 16:03
+E17,2026-07-20,holiday,0.0,0.0,0.0,drafted,
+E17,2026-07-21,holiday,0.0,0.0,0.0,drafted,
+E17,2026-07-22,holiday,0.0,0.0,0.0,drafted,
+E17,2026-07-23,holiday,0.0,0.0,0.0,drafted,
+E17,2026-07-24,holiday,0.0,0.0,0.0,drafted,
+E17,2026-07-27,holiday,0.0,0.0,0.0,drafted,
+E17,2026-07-28,holiday,0.0,0.0,0.0,drafted,
+E17,2026-07-29,holiday,0.0,0.0,0.0,drafted,
+E17,2026-07-30,holiday,0.0,0.0,0.0,drafted,
+E17,2026-07-31,holiday,0.0,0.0,0.0,drafted,
+E17,2026-08-03,holiday,0.0,0.0,0.0,drafted,
+E17,2026-08-04,holiday,0.0,0.0,0.0,drafted,
+E17,2026-08-05,holiday,0.0,0.0,0.0,drafted,
+E17,2026-08-06,holiday,0.0,0.0,0.0,drafted,
+E17,2026-08-07,holiday,0.0,0.0,0.0,drafted,
+E17,2026-08-10,working,8.0,8.0,7.0,drafted,2026-08-11 17:32
+E17,2026-08-11,holiday,0.0,0.0,0.0,needs_review,
+E17,2026-08-12,working,8.0,8.0,7.5,drafted,2026-08-14 16:45
+E17,2026-08-13,working,8.0,8.0,7.5,drafted,2026-08-13 17:22
+E17,2026-08-14,working,8.0,8.0,7.5,drafted,2026-08-17 16:42
+E17,2026-08-17,working,8.0,8.0,7.0,drafted,2026-08-19 17:44
+E17,2026-08-18,working,8.0,8.0,6.0,needs_review,
+E17,2026-08-19,working,8.0,8.0,7.5,drafted,2026-08-24 16:50
+E17,2026-08-20,working,8.0,8.0,7.5,drafted,2026-08-25 17:27
+E17,2026-08-21,working,8.0,8.0,7.5,drafted,2026-08-21 16:53
+E17,2026-08-24,working,8.0,8.0,7.0,drafted,2026-08-24 17:54
+E17,2026-08-25,working,8.0,8.0,6.0,drafted,2026-08-25 17:43
+E17,2026-08-26,working,8.0,8.0,6.0,needs_review,2026-09-18 17:07
+E17,2026-08-27,working,8.0,8.0,7.5,drafted,2026-08-27 16:05
+E17,2026-08-28,holiday,0.0,0.0,0.0,drafted,
+E17,2026-08-31,holiday,0.0,0.0,0.0,drafted,
+E17,2026-09-01,working,8.0,8.0,7.0,needs_review,2026-09-01 17:59
+E17,2026-09-02,working,8.0,8.0,7.5,drafted,2026-09-04 17:58
+E17,2026-09-03,working,8.0,8.0,7.5,drafted,2026-09-03 17:51
+E17,2026-09-04,working,8.0,8.0,7.5,drafted,2026-09-04 17:07
+E17,2026-09-07,working,8.0,8.0,7.0,drafted,2026-09-07 17:15
+E17,2026-09-08,working,8.0,8.0,7.0,drafted,2026-09-08 17:39
+E17,2026-09-09,working,8.0,8.0,5.5,drafted,2026-09-10 16:27
+E17,2026-09-10,working,8.0,8.0,7.5,drafted,2026-09-11 16:06
+E17,2026-09-11,working,8.0,8.0,7.5,needs_review,2026-09-15 16:10
+E17,2026-09-14,working,8.0,8.0,7.0,drafted,2026-09-14 18:22
+E17,2026-09-15,holiday,0.0,0.0,0.0,needs_review,
+E17,2026-09-16,working,8.0,8.0,7.5,drafted,2026-09-16 18:05
+E17,2026-09-17,working,8.0,8.0,7.5,drafted,2026-09-21 17:51
+E17,2026-09-18,working,8.0,8.0,7.5,drafted,2026-09-22 17:58
+E17,2026-09-21,working,8.0,8.0,7.0,drafted,2026-09-22 16:50
+E17,2026-09-22,working,8.0,8.0,7.0,drafted,2026-09-22 16:23
+E17,2026-09-23,working,8.0,8.0,5.5,drafted,2026-09-24 17:09
+E17,2026-09-24,working,8.0,8.0,7.5,drafted,2026-09-24 16:30
+E17,2026-09-25,working,8.0,8.0,7.5,drafted,2026-09-25 16:13
+E17,2026-09-28,working,8.0,8.0,7.0,drafted,2026-09-29 16:36
+E17,2026-09-29,working,8.0,8.0,7.0,drafted,2026-09-29 17:37
+E17,2026-09-30,working,8.0,8.0,7.5,drafted,2026-10-01 17:24
+E17,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-02 18:12
+E17,2026-10-02,working,8.0,8.0,7.5,drafted,2026-10-07 16:38
+E17,2026-10-05,working,8.0,8.0,7.0,drafted,2026-10-05 17:05
+E17,2026-10-06,working,8.0,8.0,5.0,drafted,2026-10-07 17:55
+E17,2026-10-07,working,8.0,8.0,5.5,drafted,2026-10-08 17:09
+E17,2026-10-08,working,8.0,8.0,7.5,drafted,2026-10-08 18:18
+E17,2026-10-09,working,8.0,8.0,7.5,needs_review,
+E17,2026-10-12,working,8.0,8.0,7.0,drafted,2026-10-14 16:30
+E17,2026-10-13,working,8.0,8.0,7.0,drafted,2026-10-14 17:00
+E17,2026-10-14,working,8.0,8.0,6.5,drafted,2026-10-15 16:31
+E17,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-16 17:48
+E17,2026-10-16,working,8.0,8.0,7.25,needs_review,2026-10-20 17:21
+E17,2026-10-19,working,8.0,8.0,7.0,drafted,2026-10-22 16:03
+E17,2026-10-20,working,8.0,8.0,7.0,drafted,2026-10-20 17:29
+E17,2026-10-21,working,8.0,8.0,6.0,needs_review,2026-10-21 16:42
+E17,2026-10-22,working,8.0,8.0,7.5,drafted,2026-10-22 16:04
+E17,2026-10-23,working,8.0,8.0,7.5,drafted,2026-10-23 18:20
+E17,2026-10-26,working,8.0,8.0,7.0,drafted,2026-10-27 17:49
+E17,2026-10-27,working,8.0,8.0,7.0,drafted,2026-10-27 17:52
+E17,2026-10-28,working,8.0,8.0,7.5,drafted,2026-11-02 17:06
+E17,2026-10-29,working,8.0,8.0,7.5,drafted,2026-10-29 16:41
+E17,2026-10-30,working,8.0,8.0,5.0,needs_review,2026-11-02 17:03
+E17,2026-11-02,working,8.0,8.0,7.0,drafted,2026-11-02 17:15
+E17,2026-11-03,working,8.0,8.0,7.0,drafted,2026-11-06 18:18
+E17,2026-11-04,working,8.0,8.0,7.5,drafted,2026-11-09 16:11
+E17,2026-11-05,working,8.0,8.0,7.5,drafted,2026-11-06 18:07
+E17,2026-11-06,working,8.0,8.0,5.5,drafted,2026-11-06 16:49
+E17,2026-11-09,working,8.0,8.0,7.0,drafted,2026-11-09 16:52
+E17,2026-11-10,working,8.0,8.0,7.0,drafted,2026-11-12 17:56
+E17,2026-11-11,working,8.0,8.0,7.5,drafted,2026-11-16 16:18
+E17,2026-11-12,working,8.0,8.0,6.0,drafted,2026-11-13 17:10
+E17,2026-11-13,working,8.0,8.0,7.5,drafted,2026-11-17 17:56
+E17,2026-11-16,working,8.0,8.0,7.0,drafted,2026-11-16 17:05
+E17,2026-11-17,working,8.0,8.0,6.0,drafted,2026-11-18 17:52
+E17,2026-11-18,working,8.0,8.0,7.5,drafted,2026-11-23 17:14
+E17,2026-11-19,working,8.0,8.0,7.5,drafted,2026-11-20 16:29
+E17,2026-11-20,working,8.0,8.0,7.5,drafted,2026-11-24 17:09
+E17,2026-11-23,working,8.0,8.0,7.0,drafted,2026-11-25 17:01
+E17,2026-11-24,working,8.0,8.0,7.0,drafted,2026-11-24 18:02
+E17,2026-11-25,working,8.0,8.0,7.5,drafted,2026-11-26 16:09
+E17,2026-11-26,working,8.0,8.0,7.5,drafted,2026-11-30 16:01
+E17,2026-11-27,working,8.0,8.0,7.5,needs_review,2026-12-01 16:28
+E17,2026-11-30,working,8.0,8.0,7.0,drafted,2026-12-03 18:11
+E17,2026-12-01,working,8.0,8.0,7.0,drafted,2026-12-04 17:26
+E17,2026-12-02,working,8.0,8.0,7.5,drafted,2026-12-07 18:17
+E17,2026-12-03,working,8.0,8.0,7.5,drafted,2026-12-03 18:27
+E17,2026-12-04,working,8.0,8.0,7.5,drafted,2026-12-04 17:27
+E17,2026-12-07,working,8.0,8.0,7.0,drafted,2026-12-08 16:16
+E17,2026-12-08,working,8.0,8.0,7.0,drafted,2026-12-08 17:38
+E17,2026-12-09,working,8.0,8.0,7.5,drafted,2026-12-11 16:54
+E17,2026-12-10,working,8.0,8.0,7.5,drafted,2026-12-11 16:25
+E17,2026-12-11,working,8.0,8.0,7.5,drafted,2026-12-14 16:58
+E17,2026-12-14,working,8.0,8.0,7.0,drafted,2026-12-16 16:19
+E17,2026-12-15,working,8.0,8.0,5.0,drafted,2026-12-18 17:29
+E17,2026-12-16,working,8.0,8.0,6.5,needs_review,2026-12-17 17:46
+E17,2026-12-17,working,8.0,8.0,7.25,needs_review,2026-12-18 17:11
+E17,2026-12-18,working,8.0,8.0,7.5,drafted,2026-12-21 16:13
+E17,2026-12-21,working,8.0,8.0,7.0,drafted,2026-12-21 17:33
+E17,2026-12-22,working,8.0,8.0,7.0,drafted,2026-12-22 17:02
+E17,2026-12-23,working,8.0,8.0,7.5,drafted,2026-12-29 16:46
+E17,2026-12-24,working,8.0,8.0,7.5,drafted,2026-12-24 17:42
+E17,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E17,2026-12-28,working,8.0,8.0,5.5,needs_review,2026-12-28 16:41
+E17,2026-12-29,working,8.0,8.0,7.0,drafted,2026-12-29 16:14
+E17,2026-12-30,working,8.0,8.0,7.5,drafted,2026-12-30 18:05
+E17,2026-12-31,working,8.0,8.0,7.5,drafted,2026-12-31 17:12
+E18,2026-07-01,working,6.4,6.4,5.4,drafted,2026-07-02 16:47
+E18,2026-07-02,working,6.4,6.4,5.9,drafted,2026-07-02 17:31
+E18,2026-07-03,working,6.4,6.4,5.9,drafted,2026-07-03 17:07
+E18,2026-07-06,working,6.4,6.4,5.4,drafted,2026-07-06 16:18
+E18,2026-07-07,working,6.4,6.4,5.9,drafted,2026-07-08 18:05
+E18,2026-07-08,working,6.4,6.4,5.4,drafted,2026-07-08 18:02
+E18,2026-07-09,working,6.4,6.4,4.9,drafted,2026-07-09 18:08
+E18,2026-07-10,working,6.4,6.4,5.9,drafted,2026-07-13 17:28
+E18,2026-07-13,working,6.4,6.4,5.4,drafted,2026-07-14 16:42
+E18,2026-07-14,working,6.4,6.4,5.9,drafted,2026-07-15 17:09
+E18,2026-07-15,working,6.4,6.4,5.0,needs_review,2026-07-20 17:31
+E18,2026-07-16,working,6.4,6.4,5.9,drafted,2026-07-21 18:12
+E18,2026-07-17,working,6.4,6.4,5.9,drafted,2026-07-17 17:49
+E18,2026-07-20,working,6.4,6.4,5.4,drafted,2026-07-20 16:21
+E18,2026-07-21,working,6.4,6.4,5.9,drafted,2026-07-23 17:14
+E18,2026-07-22,working,6.4,6.4,4.4,drafted,2026-07-27 17:52
+E18,2026-07-23,working,6.4,6.4,5.9,drafted,2026-07-24 16:40
+E18,2026-07-24,working,6.4,6.4,5.9,drafted,2026-07-28 17:48
+E18,2026-07-27,working,6.4,6.4,5.4,drafted,2026-07-28 16:03
+E18,2026-07-28,working,6.4,6.4,5.9,drafted,2026-07-28 18:00
+E18,2026-07-29,working,6.4,6.4,5.4,drafted,2026-08-03 18:28
+E18,2026-07-30,working,6.4,6.4,3.9,drafted,2026-07-31 16:18
+E18,2026-07-31,working,6.4,6.4,5.9,drafted,2026-08-05 18:26
+E18,2026-08-03,working,6.4,6.4,5.4,drafted,2026-08-03 17:41
+E18,2026-08-04,working,6.4,6.4,5.9,drafted,2026-08-05 18:03
+E18,2026-08-05,working,6.4,6.4,4.4,drafted,2026-08-06 16:46
+E18,2026-08-06,working,6.4,6.4,5.9,drafted,2026-08-06 17:34
+E18,2026-08-07,working,6.4,6.4,5.9,drafted,2026-08-12 17:31
+E18,2026-08-10,holiday,0.0,0.0,0.0,drafted,
+E18,2026-08-11,holiday,0.0,0.0,0.0,drafted,
+E18,2026-08-12,holiday,0.0,0.0,0.0,needs_review,
+E18,2026-08-13,holiday,0.0,0.0,0.0,drafted,
+E18,2026-08-14,holiday,0.0,0.0,0.0,drafted,
+E18,2026-08-17,holiday,0.0,0.0,0.0,drafted,
+E18,2026-08-18,holiday,0.0,0.0,0.0,drafted,
+E18,2026-08-19,holiday,0.0,0.0,0.0,drafted,
+E18,2026-08-20,holiday,0.0,0.0,0.0,drafted,
+E18,2026-08-21,holiday,0.0,0.0,0.0,drafted,
+E18,2026-08-24,working,6.4,6.4,5.4,needs_review,2026-08-27 16:29
+E18,2026-08-25,working,6.4,6.4,5.9,drafted,2026-08-26 17:07
+E18,2026-08-26,working,6.4,6.4,5.4,drafted,2026-08-28 16:46
+E18,2026-08-27,working,6.4,6.4,5.9,drafted,2026-08-27 16:17
+E18,2026-08-28,working,6.4,6.4,5.9,needs_review,2026-08-31 16:45
+E18,2026-08-31,working,6.4,6.4,5.4,drafted,2026-08-31 17:37
+E18,2026-09-01,working,6.4,6.4,4.9,drafted,2026-09-02 18:07
+E18,2026-09-02,working,6.4,6.4,5.4,drafted,2026-09-04 16:26
+E18,2026-09-03,working,6.4,6.4,5.9,needs_review,2026-09-04 16:31
+E18,2026-09-04,working,6.4,6.4,5.9,drafted,2026-09-07 18:30
+E18,2026-09-07,working,6.4,6.4,5.4,drafted,2026-09-08 17:10
+E18,2026-09-08,working,6.4,6.4,3.9,drafted,2026-09-10 18:28
+E18,2026-09-09,working,6.4,6.4,5.4,drafted,2026-09-10 16:36
+E18,2026-09-10,working,6.4,6.4,5.9,drafted,2026-09-10 17:13
+E18,2026-09-11,working,6.4,6.4,5.9,drafted,2026-09-15 18:30
+E18,2026-09-14,working,6.4,6.4,5.4,drafted,2026-09-14 17:51
+E18,2026-09-15,working,6.4,6.4,4.9,needs_review,2026-09-16 16:24
+E18,2026-09-16,working,6.4,6.4,3.4,drafted,2026-09-16 17:05
+E18,2026-09-17,working,6.4,6.4,5.9,drafted,2026-09-17 16:24
+E18,2026-09-18,working,6.4,6.4,5.9,drafted,2026-09-18 17:37
+E18,2026-09-21,working,6.4,6.4,5.4,drafted,2026-09-23 16:44
+E18,2026-09-22,working,6.4,6.4,5.9,drafted,2026-09-24 16:17
+E18,2026-09-23,sick,0.0,0.0,0.0,drafted,
+E18,2026-09-24,working,6.4,6.4,5.75,needs_review,2026-09-29 18:15
+E18,2026-09-25,working,6.4,6.4,6.0,drafted,2026-09-29 17:25
+E18,2026-09-28,working,6.4,6.4,5.4,drafted,2026-09-29 16:59
+E18,2026-09-29,working,6.4,6.4,4.9,drafted,2026-09-30 16:09
+E18,2026-09-30,working,6.4,6.4,5.4,drafted,2026-09-30 17:09
+E18,2026-10-01,working,6.4,6.4,5.9,drafted,2026-10-02 18:25
+E18,2026-10-02,working,6.4,6.4,3.5,needs_review,2026-10-07 17:48
+E18,2026-10-05,working,6.4,6.4,5.4,drafted,2026-10-05 17:15
+E18,2026-10-06,working,6.4,6.4,5.5,needs_review,2026-10-06 16:36
+E18,2026-10-07,working,6.4,6.4,5.4,drafted,2026-10-08 16:39
+E18,2026-10-08,working,6.4,6.4,5.9,drafted,2026-10-08 16:38
+E18,2026-10-09,working,6.4,6.4,5.9,drafted,2026-10-12 18:24
+E18,2026-10-12,working,6.4,6.4,5.4,drafted,2026-10-13 17:59
+E18,2026-10-13,working,6.4,6.4,5.9,drafted,2026-10-14 16:16
+E18,2026-10-14,working,6.4,6.4,4.4,needs_review,2026-10-15 16:04
+E18,2026-10-15,working,6.4,6.4,4.9,drafted,2026-10-15 17:33
+E18,2026-10-16,working,6.4,6.4,3.9,drafted,2026-10-19 18:15
+E18,2026-10-19,working,6.4,6.4,5.4,needs_review,2026-10-19 16:36
+E18,2026-10-20,working,6.4,6.4,4.9,drafted,2026-10-21 17:06
+E18,2026-10-21,working,6.4,6.4,5.4,drafted,2026-10-22 16:18
+E18,2026-10-22,working,6.4,6.4,5.9,drafted,2026-10-22 17:31
+E18,2026-10-23,working,6.4,6.4,5.9,drafted,2026-10-23 16:02
+E18,2026-10-24,weekend,0.0,0.0,0.0,needs_review,
+E18,2026-10-26,working,6.4,6.4,5.4,drafted,2026-10-27 16:46
+E18,2026-10-27,working,6.4,6.4,5.9,drafted,2026-10-27 17:02
+E18,2026-10-28,working,6.4,6.4,5.4,drafted,2026-10-28 17:30
+E18,2026-10-29,working,6.4,6.4,5.9,drafted,2026-10-30 16:30
+E18,2026-10-30,working,6.4,6.4,3.9,needs_review,2026-10-30 18:02
+E18,2026-11-02,working,6.4,6.4,5.4,drafted,2026-11-03 16:09
+E18,2026-11-03,sick,0.0,0.0,0.0,drafted,
+E18,2026-11-04,sick,0.0,0.0,0.0,drafted,
+E18,2026-11-05,sick,0.0,0.0,0.0,drafted,
+E18,2026-11-06,working,6.4,6.4,5.9,drafted,2026-11-10 17:21
+E18,2026-11-09,working,6.4,6.4,4.4,drafted,2026-11-10 16:20
+E18,2026-11-10,working,6.4,6.4,5.9,drafted,2026-11-10 17:08
+E18,2026-11-11,working,6.4,6.4,5.4,drafted,2026-11-11 17:39
+E18,2026-11-12,working,6.4,6.4,5.9,drafted,2026-11-12 16:34
+E18,2026-11-13,working,6.4,6.4,5.9,drafted,2026-11-13 18:21
+E18,2026-11-16,working,6.4,6.4,5.4,drafted,2026-11-16 16:51
+E18,2026-11-17,working,6.4,6.4,5.9,drafted,2026-11-19 17:34
+E18,2026-11-18,working,6.4,6.4,5.4,drafted,2026-11-23 17:06
+E18,2026-11-19,working,6.4,6.4,4.9,drafted,2026-11-19 17:02
+E18,2026-11-20,working,6.4,6.4,5.9,drafted,2026-11-25 16:58
+E18,2026-11-23,working,6.4,6.4,5.4,drafted,2026-11-23 16:07
+E18,2026-11-24,working,6.4,6.4,5.9,drafted,2026-11-27 18:05
+E18,2026-11-25,working,6.4,6.4,5.4,drafted,2026-11-30 17:27
+E18,2026-11-26,working,6.4,6.4,5.9,drafted,2026-11-27 17:26
+E18,2026-11-27,working,6.4,6.4,4.4,needs_review,2026-11-30 17:09
+E18,2026-11-30,working,6.4,6.4,5.4,drafted,2026-12-01 16:01
+E18,2026-12-01,working,6.4,6.4,5.9,drafted,2026-12-02 17:58
+E18,2026-12-02,working,6.4,6.4,5.4,needs_review,2026-12-07 17:48
+E18,2026-12-03,working,6.4,6.4,5.9,drafted,2026-12-03 17:46
+E18,2026-12-04,working,6.4,6.4,5.9,drafted,2026-12-07 17:31
+E18,2026-12-07,working,6.4,6.4,5.4,drafted,2026-12-08 18:23
+E18,2026-12-08,working,6.4,6.4,4.9,drafted,2026-12-10 17:01
+E18,2026-12-09,working,6.4,6.4,5.4,needs_review,2026-12-09 18:18
+E18,2026-12-10,working,6.4,6.4,5.9,drafted,2026-12-11 17:52
+E18,2026-12-11,working,6.4,6.4,5.9,drafted,2026-12-11 16:12
+E18,2026-12-14,working,6.4,6.4,5.4,drafted,2026-12-14 17:17
+E18,2026-12-15,working,6.4,6.4,5.9,drafted,2026-12-17 17:43
+E18,2026-12-16,working,6.4,6.4,5.4,drafted,2026-12-16 16:22
+E18,2026-12-17,holiday,0.0,0.0,0.0,drafted,
+E18,2026-12-18,working,6.4,6.4,5.9,drafted,2026-12-22 16:02
+E18,2026-12-21,working,6.4,6.4,5.4,drafted,2026-12-23 17:26
+E18,2026-12-22,working,6.4,6.4,6.0,needs_review,2026-12-24 17:44
+E18,2026-12-23,working,6.4,6.4,5.4,drafted,2026-12-28 17:28
+E18,2026-12-24,working,6.4,6.4,5.9,drafted,2026-12-24 16:52
+E18,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E18,2026-12-28,working,6.4,6.4,5.4,drafted,2026-12-30 16:22
+E18,2026-12-29,working,6.4,6.4,6.0,drafted,2027-01-04 16:25
+E18,2026-12-30,working,6.4,6.4,5.4,drafted,2026-12-30 17:45
+E18,2026-12-31,working,6.4,6.4,4.9,drafted,2027-01-06 17:01
+E19,2026-07-01,working,7.2,7.2,6.7,drafted,2026-07-02 17:25
+E19,2026-07-02,sick,0.0,0.0,0.0,drafted,
+E19,2026-07-03,sick,0.0,0.0,0.0,drafted,
+E19,2026-07-05,weekend,0.0,0.0,0.0,needs_review,
+E19,2026-07-06,working,7.2,7.2,6.2,drafted,2026-07-09 17:10
+E19,2026-07-07,working,7.2,7.2,4.75,drafted,2026-07-07 17:54
+E19,2026-07-08,working,7.2,7.2,6.7,needs_review,2026-07-08 16:19
+E19,2026-07-09,working,7.2,7.2,6.2,drafted,2026-07-10 16:52
+E19,2026-07-10,working,7.2,7.2,6.7,drafted,2026-07-10 16:44
+E19,2026-07-13,holiday,0.0,0.0,0.0,drafted,
+E19,2026-07-14,working,7.2,7.2,6.7,drafted,2026-07-16 18:05
+E19,2026-07-15,working,7.2,7.2,6.7,drafted,2026-07-15 16:02
+E19,2026-07-16,working,7.2,7.2,6.2,drafted,2026-07-17 18:07
+E19,2026-07-17,working,7.2,7.2,6.7,drafted,2026-07-17 16:03
+E19,2026-07-20,working,7.2,7.2,6.2,drafted,2026-07-20 17:14
+E19,2026-07-21,working,7.2,7.2,6.7,drafted,2026-07-22 18:19
+E19,2026-07-22,working,7.2,7.2,6.7,drafted,2026-07-24 18:28
+E19,2026-07-23,working,7.2,7.2,6.2,needs_review,2026-07-27 18:01
+E19,2026-07-24,working,7.2,7.2,5.7,drafted,2026-07-27 16:37
+E19,2026-07-25,weekend,0.0,0.0,0.0,needs_review,
+E19,2026-07-27,working,7.2,7.2,6.0,needs_review,2026-07-27 18:28
+E19,2026-07-28,working,7.2,7.2,6.7,drafted,2026-07-30 16:33
+E19,2026-07-29,working,7.2,7.2,6.7,drafted,2026-07-29 16:00
+E19,2026-07-30,working,7.2,7.2,6.2,drafted,2026-07-31 17:15
+E19,2026-07-31,working,7.2,7.2,6.7,drafted,2026-08-03 17:24
+E19,2026-08-03,working,7.2,7.2,6.2,drafted,2026-08-03 17:24
+E19,2026-08-04,working,7.2,7.2,6.7,drafted,2026-08-04 18:10
+E19,2026-08-05,working,7.2,7.2,6.7,drafted,2026-08-10 16:49
+E19,2026-08-06,working,7.2,7.2,6.2,drafted,2026-08-07 17:47
+E19,2026-08-07,working,7.2,7.2,6.5,needs_review,2026-08-11 18:11
+E19,2026-08-10,working,7.2,7.2,6.2,drafted,2026-08-11 17:15
+E19,2026-08-11,working,7.2,7.2,6.7,drafted,2026-08-11 18:01
+E19,2026-08-12,working,7.2,7.2,6.7,drafted,2026-08-13 16:18
+E19,2026-08-13,working,7.2,7.2,6.2,drafted,2026-08-13 17:21
+E19,2026-08-14,working,7.2,7.2,6.7,drafted,2026-08-19 18:18
+E19,2026-08-17,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-18,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-19,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-20,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-21,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-24,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-25,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-26,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-27,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-28,holiday,0.0,0.0,0.0,drafted,
+E19,2026-08-31,working,7.2,7.2,4.2,drafted,2026-09-02 17:46
+E19,2026-09-01,working,7.2,7.2,4.7,drafted,2026-09-01 16:07
+E19,2026-09-02,working,7.2,7.2,6.7,drafted,2026-09-03 17:08
+E19,2026-09-03,working,7.2,7.2,6.2,drafted,2026-09-08 18:20
+E19,2026-09-04,working,7.2,7.2,6.7,drafted,2026-09-04 18:06
+E19,2026-09-07,working,7.2,7.2,4.7,needs_review,2026-09-10 17:00
+E19,2026-09-08,working,7.2,7.2,5.75,drafted,2026-09-08 18:12
+E19,2026-09-09,working,7.2,7.2,6.7,drafted,2026-09-14 17:23
+E19,2026-09-10,working,7.2,7.2,6.2,drafted,2026-09-10 16:15
+E19,2026-09-11,sick,0.0,0.0,0.0,drafted,
+E19,2026-09-14,sick,0.0,0.0,0.0,drafted,
+E19,2026-09-15,working,7.2,7.2,6.7,drafted,2026-09-17 17:38
+E19,2026-09-16,working,7.2,7.2,6.7,drafted,2026-09-17 17:19
+E19,2026-09-17,working,7.2,7.2,6.2,drafted,2026-09-22 17:06
+E19,2026-09-18,working,7.2,7.2,6.7,drafted,2026-09-23 17:50
+E19,2026-09-21,working,7.2,7.2,6.2,drafted,2026-09-22 18:00
+E19,2026-09-22,working,7.2,7.2,6.7,drafted,2026-09-22 16:47
+E19,2026-09-23,working,7.2,7.2,6.7,drafted,2026-09-23 18:11
+E19,2026-09-24,working,7.2,7.2,6.2,drafted,2026-09-29 16:21
+E19,2026-09-25,working,7.2,7.2,6.5,needs_review,2026-09-25 18:23
+E19,2026-09-28,working,7.2,7.2,4.2,drafted,2026-09-28 16:13
+E19,2026-09-29,working,7.2,7.2,6.7,drafted,2026-09-30 16:50
+E19,2026-09-30,working,7.2,7.2,6.7,drafted,2026-09-30 18:09
+E19,2026-10-01,working,7.2,7.2,6.2,drafted,2026-10-06 17:30
+E19,2026-10-02,working,7.2,7.2,4.7,drafted,2026-10-07 17:44
+E19,2026-10-05,sick,0.0,0.0,0.0,needs_review,
+E19,2026-10-06,sick,0.0,0.0,0.0,drafted,
+E19,2026-10-07,sick,0.0,0.0,0.0,drafted,
+E19,2026-10-08,working,7.2,7.2,6.2,drafted,2026-10-08 17:23
+E19,2026-10-09,holiday,0.0,0.0,0.0,drafted,
+E19,2026-10-12,working,7.2,7.2,6.2,drafted,2026-10-12 18:29
+E19,2026-10-13,working,7.2,7.2,6.7,drafted,2026-10-13 17:12
+E19,2026-10-14,working,7.2,7.2,6.7,drafted,2026-10-16 16:08
+E19,2026-10-15,working,7.2,7.2,5.2,drafted,2026-10-19 17:04
+E19,2026-10-16,working,7.2,7.2,6.7,drafted,2026-10-16 17:43
+E19,2026-10-19,working,7.2,7.2,5.2,drafted,2026-10-19 17:35
+E19,2026-10-20,working,7.2,7.2,6.7,drafted,2026-10-23 17:54
+E19,2026-10-21,working,7.2,7.2,6.7,drafted,2026-10-21 16:27
+E19,2026-10-22,working,7.2,7.2,6.2,drafted,2026-10-27 16:33
+E19,2026-10-23,working,7.2,7.2,6.7,drafted,2026-10-28 18:19
+E19,2026-10-26,working,7.2,7.2,6.2,drafted,2026-10-26 17:40
+E19,2026-10-27,working,7.2,7.2,6.7,drafted,2026-10-27 18:15
+E19,2026-10-28,working,7.2,7.2,5.7,drafted,2026-10-29 16:34
+E19,2026-10-29,working,7.2,7.2,6.2,drafted,2026-11-02 18:19
+E19,2026-10-30,sick,0.0,0.0,0.0,drafted,
+E19,2026-11-02,sick,0.0,0.0,0.0,drafted,
+E19,2026-11-03,working,7.2,7.2,6.7,drafted,2026-11-04 16:45
+E19,2026-11-04,working,7.2,7.2,6.7,drafted,2026-11-04 16:23
+E19,2026-11-05,working,7.2,7.2,6.2,drafted,2026-11-06 17:30
+E19,2026-11-06,sick,0.0,0.0,0.0,drafted,
+E19,2026-11-09,working,7.2,7.2,6.2,drafted,2026-11-10 17:37
+E19,2026-11-10,working,7.2,7.2,6.7,drafted,2026-11-10 16:23
+E19,2026-11-11,working,7.2,7.2,6.7,drafted,2026-11-13 18:06
+E19,2026-11-12,working,7.2,7.2,6.2,drafted,2026-11-17 18:05
+E19,2026-11-13,holiday,0.0,0.0,0.0,drafted,
+E19,2026-11-16,working,7.2,7.2,6.2,drafted,2026-11-18 18:01
+E19,2026-11-17,working,7.2,7.2,6.7,drafted,2026-11-17 17:33
+E19,2026-11-18,working,7.2,7.2,6.7,needs_review,2026-11-19 16:28
+E19,2026-11-19,working,7.2,7.2,6.2,drafted,2026-11-19 17:56
+E19,2026-11-20,working,7.2,7.2,6.7,drafted,2026-11-20 16:52
+E19,2026-11-23,working,7.2,7.2,6.2,drafted,2026-11-26 16:12
+E19,2026-11-24,working,7.2,7.2,6.7,drafted,2026-11-24 16:54
+E19,2026-11-25,working,7.2,7.2,6.7,needs_review,2026-11-30 18:11
+E19,2026-11-26,working,7.2,7.2,6.2,drafted,2026-11-26 18:12
+E19,2026-11-27,working,7.2,7.2,6.7,drafted,2026-11-27 16:24
+E19,2026-11-30,working,7.2,7.2,6.2,drafted,2026-12-03 18:25
+E19,2026-12-01,working,7.2,7.2,6.7,needs_review,2026-12-22 16:57
+E19,2026-12-02,working,7.2,7.2,6.7,drafted,2026-12-02 17:53
+E19,2026-12-03,working,7.2,7.2,4.2,needs_review,2026-12-08 18:16
+E19,2026-12-04,working,7.2,7.2,6.75,drafted,2026-12-07 16:07
+E19,2026-12-07,working,7.2,7.2,5.2,needs_review,2026-12-10 17:09
+E19,2026-12-08,working,7.2,7.2,6.7,drafted,2026-12-09 17:35
+E19,2026-12-09,working,7.2,7.2,6.7,needs_review,2026-12-10 16:31
+E19,2026-12-10,working,7.2,7.2,6.2,drafted,2026-12-10 18:08
+E19,2026-12-11,working,7.2,7.2,6.7,needs_review,2026-12-11 17:31
+E19,2026-12-14,working,7.2,7.2,6.2,drafted,2026-12-15 17:38
+E19,2026-12-15,working,7.2,7.2,6.75,drafted,2026-12-17 17:47
+E19,2026-12-16,working,7.2,7.2,6.7,drafted,2026-12-17 16:37
+E19,2026-12-17,working,7.2,7.2,6.2,drafted,2026-12-18 17:20
+E19,2026-12-18,working,7.2,7.2,6.7,drafted,2026-12-21 16:22
+E19,2026-12-21,working,7.2,7.2,6.2,needs_review,
+E19,2026-12-22,working,7.2,7.2,6.7,drafted,2026-12-22 17:41
+E19,2026-12-23,working,7.2,7.2,6.7,drafted,2026-12-24 16:13
+E19,2026-12-24,working,7.2,7.2,6.2,drafted,2026-12-24 16:27
+E19,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E19,2026-12-28,working,7.2,7.2,6.2,drafted,2026-12-31 16:30
+E19,2026-12-29,working,7.2,7.2,6.7,drafted,2026-12-31 16:35
+E19,2026-12-30,working,7.2,7.2,6.7,drafted,2027-01-05 17:21
+E19,2026-12-31,working,7.2,7.2,6.2,drafted,2027-01-06 16:58
+E20,2026-07-01,working,8.0,8.0,6.5,drafted,2026-07-03 18:10
+E20,2026-07-02,working,8.0,8.0,7.5,drafted,2026-07-07 17:33
+E20,2026-07-03,working,8.0,8.0,7.0,drafted,2026-07-07 16:38
+E20,2026-07-06,working,8.0,8.0,6.0,drafted,2026-07-07 16:34
+E20,2026-07-07,working,8.0,8.0,7.5,drafted,2026-07-09 16:53
+E20,2026-07-08,working,8.0,8.0,7.5,drafted,2026-07-09 17:28
+E20,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-13 17:29
+E20,2026-07-10,working,8.0,8.0,7.0,drafted,2026-07-15 16:46
+E20,2026-07-13,working,8.0,8.0,5.75,needs_review,2026-07-15 16:59
+E20,2026-07-14,working,8.0,8.0,7.5,drafted,2026-07-14 16:36
+E20,2026-07-15,working,8.0,8.0,7.5,drafted,2026-07-17 17:54
+E20,2026-07-16,working,8.0,8.0,7.5,drafted,2026-07-17 16:46
+E20,2026-07-17,working,8.0,8.0,7.0,drafted,2026-07-20 16:36
+E20,2026-07-20,working,8.0,8.0,7.0,drafted,2026-07-22 16:09
+E20,2026-07-21,working,8.0,8.0,6.5,drafted,2026-07-21 18:09
+E20,2026-07-22,holiday,0.0,0.0,0.0,drafted,
+E20,2026-07-23,sick,0.0,0.0,0.0,drafted,
+E20,2026-07-24,sick,0.0,0.0,0.0,drafted,
+E20,2026-07-27,working,8.0,8.0,7.0,drafted,2026-07-28 16:17
+E20,2026-07-28,working,8.0,8.0,7.5,drafted,2026-07-28 17:25
+E20,2026-07-29,working,8.0,8.0,7.5,drafted,2026-08-03 18:19
+E20,2026-07-30,working,8.0,8.0,7.5,drafted,2026-08-03 17:51
+E20,2026-07-31,working,8.0,8.0,7.0,drafted,2026-07-31 18:24
+E20,2026-08-03,working,8.0,8.0,6.0,drafted,2026-08-04 16:37
+E20,2026-08-04,working,8.0,8.0,7.5,drafted,2026-08-05 16:22
+E20,2026-08-05,working,8.0,8.0,7.5,drafted,2026-08-06 18:04
+E20,2026-08-06,working,8.0,8.0,7.5,drafted,2026-08-11 17:18
+E20,2026-08-07,working,8.0,8.0,7.0,drafted,2026-08-07 17:33
+E20,2026-08-10,working,8.0,8.0,7.0,drafted,2026-08-12 16:59
+E20,2026-08-11,working,8.0,8.0,7.5,drafted,2026-08-13 16:32
+E20,2026-08-12,working,8.0,8.0,7.5,drafted,2026-08-12 17:18
+E20,2026-08-13,working,8.0,8.0,7.5,drafted,2026-08-13 17:47
+E20,2026-08-14,working,8.0,8.0,7.0,drafted,2026-08-18 16:07
+E20,2026-08-17,working,8.0,8.0,7.0,drafted,2026-08-17 16:56
+E20,2026-08-18,working,8.0,8.0,6.5,drafted,2026-08-21 18:00
+E20,2026-08-19,working,8.0,8.0,7.5,drafted,2026-08-19 16:25
+E20,2026-08-20,working,8.0,8.0,7.5,drafted,2026-08-21 17:17
+E20,2026-08-21,working,8.0,8.0,7.0,drafted,2026-08-26 17:14
+E20,2026-08-24,sick,0.0,0.0,0.0,drafted,
+E20,2026-08-25,working,8.0,8.0,7.5,drafted,2026-08-25 16:44
+E20,2026-08-26,working,8.0,8.0,7.5,drafted,2026-08-26 17:10
+E20,2026-08-27,working,8.0,8.0,7.5,drafted,2026-08-28 17:18
+E20,2026-08-28,working,8.0,8.0,7.0,drafted,2026-09-02 17:54
+E20,2026-08-31,working,8.0,8.0,4.5,needs_review,2026-09-01 16:27
+E20,2026-09-01,working,8.0,8.0,7.5,drafted,2026-09-04 16:34
+E20,2026-09-02,working,8.0,8.0,6.5,needs_review,2026-09-02 17:19
+E20,2026-09-03,working,8.0,8.0,7.5,drafted,2026-09-03 17:50
+E20,2026-09-04,working,8.0,8.0,7.0,drafted,2026-09-09 16:15
+E20,2026-09-07,working,8.0,8.0,7.0,drafted,2026-09-08 16:55
+E20,2026-09-08,working,8.0,8.0,7.5,drafted,2026-09-10 16:36
+E20,2026-09-09,working,8.0,8.0,7.5,drafted,2026-09-09 16:35
+E20,2026-09-10,working,8.0,8.0,7.5,drafted,2026-09-14 17:48
+E20,2026-09-11,working,8.0,8.0,7.0,drafted,2026-09-11 16:09
+E20,2026-09-14,working,8.0,8.0,7.0,drafted,2026-09-14 16:53
+E20,2026-09-15,working,8.0,8.0,7.5,drafted,2026-09-15 16:59
+E20,2026-09-16,working,8.0,8.0,7.5,needs_review,2026-10-06 16:13
+E20,2026-09-17,working,8.0,8.0,7.5,drafted,2026-09-22 18:12
+E20,2026-09-18,working,8.0,8.0,7.0,drafted,2026-09-18 16:22
+E20,2026-09-21,working,8.0,8.0,7.0,drafted,2026-09-21 16:43
+E20,2026-09-22,working,8.0,8.0,6.5,drafted,2026-09-22 18:10
+E20,2026-09-23,working,8.0,8.0,7.5,drafted,2026-09-25 18:29
+E20,2026-09-24,working,8.0,8.0,7.5,drafted,2026-09-25 17:49
+E20,2026-09-25,working,8.0,8.0,7.0,drafted,2026-09-28 18:13
+E20,2026-09-28,working,8.0,8.0,7.0,drafted,2026-09-29 17:58
+E20,2026-09-29,working,8.0,8.0,7.5,drafted,2026-10-02 16:38
+E20,2026-09-30,working,8.0,8.0,7.5,drafted,2026-10-01 17:35
+E20,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-06 16:06
+E20,2026-10-02,working,8.0,8.0,7.0,drafted,2026-10-07 17:19
+E20,2026-10-05,working,8.0,8.0,7.0,drafted,2026-10-06 17:13
+E20,2026-10-06,working,8.0,8.0,7.5,drafted,2026-10-07 16:34
+E20,2026-10-07,working,8.0,8.0,7.5,drafted,2026-10-07 17:29
+E20,2026-10-08,working,8.0,8.0,7.5,drafted,2026-10-13 17:10
+E20,2026-10-09,working,8.0,8.0,7.0,needs_review,2026-10-09 16:20
+E20,2026-10-12,working,8.0,8.0,7.0,drafted,2026-10-12 17:36
+E20,2026-10-13,working,8.0,8.0,7.5,drafted,2026-10-14 18:17
+E20,2026-10-14,working,8.0,8.0,7.5,drafted,2026-10-14 17:02
+E20,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-16 17:10
+E20,2026-10-16,working,8.0,8.0,7.0,drafted,2026-10-16 17:11
+E20,2026-10-19,holiday,0.0,0.0,0.0,needs_review,
+E20,2026-10-20,working,8.0,8.0,7.5,drafted,2026-10-21 16:53
+E20,2026-10-21,working,8.0,8.0,7.5,drafted,2026-10-23 18:06
+E20,2026-10-22,working,8.0,8.0,6.5,drafted,2026-10-22 17:29
+E20,2026-10-23,working,8.0,8.0,7.0,drafted,2026-10-23 16:03
+E20,2026-10-26,working,8.0,8.0,7.0,drafted,2026-10-27 16:20
+E20,2026-10-27,working,8.0,8.0,7.5,drafted,2026-10-27 16:52
+E20,2026-10-28,working,8.0,8.0,7.5,needs_review,2026-10-29 17:54
+E20,2026-10-29,holiday,0.0,0.0,0.0,drafted,
+E20,2026-10-30,working,8.0,8.0,7.0,drafted,2026-11-04 16:55
+E20,2026-11-02,working,8.0,8.0,7.0,needs_review,2026-11-02 16:57
+E20,2026-11-03,working,8.0,8.0,7.5,drafted,2026-11-04 16:51
+E20,2026-11-04,working,8.0,8.0,7.5,drafted,2026-11-04 17:41
+E20,2026-11-05,working,8.0,8.0,7.5,drafted,2026-11-05 16:13
+E20,2026-11-06,working,8.0,8.0,7.0,drafted,2026-11-06 18:23
+E20,2026-11-09,working,8.0,8.0,7.0,drafted,2026-11-09 16:03
+E20,2026-11-10,working,8.0,8.0,7.5,drafted,2026-11-10 16:42
+E20,2026-11-11,working,8.0,8.0,7.5,drafted,2026-11-12 16:58
+E20,2026-11-12,working,8.0,8.0,7.5,drafted,2026-11-16 17:54
+E20,2026-11-13,working,8.0,8.0,7.0,drafted,2026-11-13 17:54
+E20,2026-11-16,working,8.0,8.0,6.0,drafted,2026-11-17 16:10
+E20,2026-11-17,working,8.0,8.0,7.5,drafted,2026-11-18 16:49
+E20,2026-11-18,working,8.0,8.0,7.5,drafted,2026-11-18 16:32
+E20,2026-11-19,working,8.0,8.0,7.5,drafted,2026-11-24 17:35
+E20,2026-11-20,working,8.0,8.0,7.0,drafted,2026-11-24 17:22
+E20,2026-11-23,working,8.0,8.0,7.0,drafted,2026-11-23 17:18
+E20,2026-11-24,working,8.0,8.0,7.5,drafted,2026-11-26 17:45
+E20,2026-11-25,working,8.0,8.0,7.5,drafted,2026-11-25 16:26
+E20,2026-11-26,working,8.0,8.0,7.5,drafted,2026-12-01 17:33
+E20,2026-11-27,working,8.0,8.0,7.0,drafted,2026-11-27 17:12
+E20,2026-11-30,working,8.0,8.0,7.0,drafted,2026-12-03 17:52
+E20,2026-12-01,working,8.0,8.0,7.5,drafted,2026-12-01 18:06
+E20,2026-12-02,working,8.0,8.0,7.5,drafted,2026-12-03 17:11
+E20,2026-12-03,working,8.0,8.0,7.5,drafted,2026-12-04 17:17
+E20,2026-12-04,working,8.0,8.0,6.0,drafted,2026-12-07 16:46
+E20,2026-12-07,working,8.0,8.0,7.0,drafted,2026-12-08 17:42
+E20,2026-12-08,working,8.0,8.0,7.5,drafted,2026-12-09 16:56
+E20,2026-12-09,working,8.0,8.0,7.5,drafted,2026-12-10 16:24
+E20,2026-12-10,working,8.0,8.0,7.5,drafted,2026-12-10 16:11
+E20,2026-12-11,working,8.0,8.0,7.0,drafted,2026-12-15 16:53
+E20,2026-12-14,working,8.0,8.0,7.0,drafted,2026-12-15 18:21
+E20,2026-12-15,working,8.0,8.0,7.5,drafted,2026-12-15 16:17
+E20,2026-12-16,working,8.0,8.0,7.5,drafted,2026-12-16 17:53
+E20,2026-12-17,working,8.0,8.0,6.5,drafted,2026-12-17 18:26
+E20,2026-12-18,working,8.0,8.0,7.0,drafted,2026-12-18 18:07
+E20,2026-12-21,working,8.0,8.0,7.0,drafted,2026-12-21 17:39
+E20,2026-12-22,working,8.0,8.0,7.5,drafted,2026-12-23 16:59
+E20,2026-12-23,working,8.0,8.0,7.5,drafted,2026-12-24 16:48
+E20,2026-12-24,working,8.0,8.0,7.5,drafted,2026-12-29 16:49
+E20,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E20,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E20,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E20,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E20,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E21,2026-07-01,working,8.0,8.0,6.5,drafted,2026-07-03 17:38
+E21,2026-07-02,working,8.0,8.0,7.5,drafted,2026-07-02 16:53
+E21,2026-07-03,working,8.0,8.0,4.25,needs_review,2026-07-07 17:00
+E21,2026-07-06,working,8.0,8.0,6.5,drafted,2026-07-06 17:12
+E21,2026-07-07,working,8.0,8.0,6.5,drafted,2026-07-09 16:29
+E21,2026-07-08,working,8.0,8.0,7.5,drafted,2026-07-08 17:31
+E21,2026-07-09,working,8.0,8.0,7.25,needs_review,2026-07-10 17:02
+E21,2026-07-10,working,8.0,8.0,6.5,drafted,2026-07-13 16:31
+E21,2026-07-13,working,8.0,8.0,5.25,needs_review,2026-07-15 16:10
+E21,2026-07-14,working,8.0,8.0,6.5,drafted,2026-07-15 17:36
+E21,2026-07-15,working,8.0,8.0,3.25,needs_review,2026-07-15 16:53
+E21,2026-07-16,working,8.0,8.0,6.5,drafted,2026-07-16 18:25
+E21,2026-07-17,working,8.0,8.0,7.75,drafted,2026-07-21 16:09
+E21,2026-07-20,working,8.0,8.0,3.75,needs_review,2026-07-21 16:56
+E21,2026-07-21,working,8.0,8.0,6.5,drafted,2026-07-21 17:02
+E21,2026-07-22,working,8.0,8.0,5.5,drafted,2026-07-27 16:10
+E21,2026-07-23,working,8.0,8.0,7.5,drafted,2026-07-24 18:01
+E21,2026-07-24,working,8.0,8.0,7.5,drafted,2026-07-28 16:53
+E21,2026-07-27,working,8.0,8.0,5.25,needs_review,2026-07-28 16:59
+E21,2026-07-28,working,8.0,8.0,2.25,needs_review,2026-07-30 16:59
+E21,2026-07-29,working,8.0,8.0,6.5,drafted,2026-07-29 18:21
+E21,2026-07-30,working,8.0,8.0,7.75,drafted,2026-07-31 16:27
+E21,2026-07-31,working,8.0,8.0,7.5,drafted,2026-07-31 17:05
+E21,2026-08-03,working,8.0,8.0,4.5,drafted,2026-08-06 17:26
+E21,2026-08-04,working,8.0,8.0,7.5,drafted,2026-08-05 18:11
+E21,2026-08-05,working,8.0,8.0,7.5,drafted,2026-08-06 16:48
+E21,2026-08-06,working,8.0,8.0,6.5,drafted,2026-08-07 16:01
+E21,2026-08-07,working,8.0,8.0,4.5,drafted,2026-08-10 17:54
+E21,2026-08-10,working,8.0,8.0,5.5,drafted,2026-08-12 16:56
+E21,2026-08-11,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-12,working,8.0,8.0,7.5,drafted,2026-08-17 18:05
+E21,2026-08-13,working,8.0,8.0,6.5,drafted,2026-08-13 17:59
+E21,2026-08-14,working,8.0,8.0,5.5,drafted,2026-08-17 17:19
+E21,2026-08-17,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-18,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-19,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-20,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-21,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-24,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-25,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-26,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-27,holiday,0.0,0.0,0.0,drafted,
+E21,2026-08-28,holiday,0.0,0.0,0.0,needs_review,
+E21,2026-08-31,holiday,0.0,0.0,0.0,drafted,
+E21,2026-09-01,holiday,0.0,0.0,0.0,drafted,
+E21,2026-09-02,holiday,0.0,0.0,0.0,drafted,
+E21,2026-09-03,holiday,0.0,0.0,0.0,drafted,
+E21,2026-09-04,holiday,0.0,0.0,0.0,drafted,
+E21,2026-09-07,working,8.0,8.0,5.5,drafted,2026-09-07 17:20
+E21,2026-09-08,working,8.0,8.0,7.5,drafted,2026-09-10 18:08
+E21,2026-09-09,working,8.0,8.0,7.25,needs_review,2026-09-10 17:49
+E21,2026-09-10,working,8.0,8.0,7.5,drafted,2026-09-11 16:09
+E21,2026-09-11,working,8.0,8.0,6.5,needs_review,2026-09-14 17:20
+E21,2026-09-14,working,8.0,8.0,5.25,needs_review,2026-09-14 18:21
+E21,2026-09-15,working,8.0,8.0,7.5,drafted,2026-09-15 16:03
+E21,2026-09-16,working,8.0,8.0,6.5,drafted,2026-09-21 17:21
+E21,2026-09-17,working,8.0,8.0,6.5,needs_review,2026-09-21 17:14
+E21,2026-09-18,working,8.0,8.0,7.5,drafted,2026-09-18 17:07
+E21,2026-09-21,working,8.0,8.0,5.5,drafted,2026-09-21 17:22
+E21,2026-09-22,working,8.0,8.0,7.5,drafted,2026-09-25 16:30
+E21,2026-09-23,working,8.0,8.0,6.5,drafted,2026-09-28 17:03
+E21,2026-09-24,working,8.0,8.0,6.25,needs_review,2026-09-29 18:01
+E21,2026-09-25,working,8.0,8.0,6.75,drafted,2026-09-29 17:16
+E21,2026-09-28,working,8.0,8.0,6.5,drafted,2026-09-29 17:13
+E21,2026-09-29,working,8.0,8.0,6.5,drafted,2026-09-29 17:15
+E21,2026-09-30,working,8.0,8.0,6.5,drafted,2026-09-30 16:10
+E21,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-06 17:53
+E21,2026-10-02,working,8.0,8.0,6.5,drafted,2026-10-07 17:36
+E21,2026-10-05,working,8.0,8.0,6.5,drafted,2026-10-08 16:32
+E21,2026-10-06,working,8.0,8.0,7.5,drafted,2026-10-06 18:09
+E21,2026-10-07,working,8.0,8.0,4.5,needs_review,2026-10-07 16:19
+E21,2026-10-08,working,8.0,8.0,7.5,drafted,2026-10-13 18:00
+E21,2026-10-09,working,8.0,8.0,5.5,drafted,2026-10-12 17:43
+E21,2026-10-12,working,8.0,8.0,6.5,drafted,2026-10-13 16:28
+E21,2026-10-13,working,8.0,8.0,6.5,drafted,2026-10-15 17:12
+E21,2026-10-14,working,8.0,8.0,7.5,drafted,2026-10-15 16:48
+E21,2026-10-15,working,8.0,8.0,6.5,drafted,2026-10-15 16:54
+E21,2026-10-16,working,8.0,8.0,6.5,needs_review,2026-10-16 18:00
+E21,2026-10-19,holiday,0.0,0.0,0.0,drafted,
+E21,2026-10-20,working,8.0,8.0,6.5,drafted,2026-10-23 18:21
+E21,2026-10-21,working,8.0,8.0,6.5,drafted,2026-10-23 16:33
+E21,2026-10-22,working,8.0,8.0,6.5,drafted,2026-10-27 17:11
+E21,2026-10-23,working,8.0,8.0,2.75,needs_review,2026-10-27 18:13
+E21,2026-10-26,working,8.0,8.0,6.5,drafted,2026-10-29 18:07
+E21,2026-10-27,working,8.0,8.0,6.5,drafted,2026-10-30 17:26
+E21,2026-10-28,working,8.0,8.0,5.5,drafted,2026-10-28 17:14
+E21,2026-10-29,working,8.0,8.0,7.5,drafted,2026-10-29 17:31
+E21,2026-10-30,working,8.0,8.0,3.75,needs_review,2026-11-03 18:12
+E21,2026-11-02,working,8.0,8.0,6.5,drafted,2026-11-04 17:36
+E21,2026-11-03,working,8.0,8.0,6.5,needs_review,2026-11-03 17:16
+E21,2026-11-04,working,8.0,8.0,7.5,drafted,2026-11-04 18:27
+E21,2026-11-05,working,8.0,8.0,6.5,drafted,2026-11-06 17:25
+E21,2026-11-06,working,8.0,8.0,7.5,drafted,2026-11-10 16:10
+E21,2026-11-09,working,8.0,8.0,5.5,drafted,2026-11-09 17:44
+E21,2026-11-10,working,8.0,8.0,6.5,drafted,2026-11-13 16:33
+E21,2026-11-11,holiday,0.0,0.0,0.0,drafted,
+E21,2026-11-12,working,8.0,8.0,5.5,drafted,2026-11-17 18:16
+E21,2026-11-13,working,8.0,8.0,6.25,needs_review,2026-11-16 18:23
+E21,2026-11-16,working,8.0,8.0,6.5,drafted,2026-11-17 17:01
+E21,2026-11-17,working,8.0,8.0,7.5,drafted,2026-11-18 16:20
+E21,2026-11-18,working,8.0,8.0,7.5,drafted,2026-11-23 17:10
+E21,2026-11-19,working,8.0,8.0,6.5,drafted,2026-11-19 16:50
+E21,2026-11-20,working,8.0,8.0,7.25,needs_review,2026-11-20 17:14
+E21,2026-11-23,working,8.0,8.0,6.25,needs_review,
+E21,2026-11-24,working,8.0,8.0,6.5,drafted,2026-11-24 17:01
+E21,2026-11-25,working,8.0,8.0,6.5,drafted,2026-11-25 16:08
+E21,2026-11-26,working,8.0,8.0,6.5,needs_review,2026-11-26 16:39
+E21,2026-11-27,working,8.0,8.0,6.5,drafted,2026-12-01 17:42
+E21,2026-11-30,holiday,0.0,0.0,0.0,drafted,
+E21,2026-12-01,working,8.0,8.0,6.5,drafted,2026-12-01 16:18
+E21,2026-12-02,working,8.0,8.0,6.5,drafted,2026-12-07 18:24
+E21,2026-12-03,sick,0.0,0.0,0.0,drafted,
+E21,2026-12-04,working,8.0,8.0,6.5,drafted,2026-12-07 16:58
+E21,2026-12-07,working,8.0,8.0,5.5,drafted,2026-12-07 17:39
+E21,2026-12-08,working,8.0,8.0,7.5,drafted,2026-12-10 17:15
+E21,2026-12-09,working,8.0,8.0,4.25,needs_review,2026-12-14 18:02
+E21,2026-12-10,working,8.0,8.0,6.5,drafted,2026-12-10 18:20
+E21,2026-12-11,working,8.0,8.0,7.5,drafted,2026-12-16 16:37
+E21,2026-12-14,working,8.0,8.0,6.5,drafted,2026-12-15 17:05
+E21,2026-12-15,working,8.0,8.0,6.25,needs_review,2026-12-16 17:07
+E21,2026-12-16,working,8.0,8.0,6.5,drafted,2026-12-17 18:05
+E21,2026-12-17,working,8.0,8.0,7.5,drafted,2026-12-18 17:00
+E21,2026-12-18,working,8.0,8.0,7.5,drafted,2026-12-23 16:47
+E21,2026-12-21,working,8.0,8.0,5.5,needs_review,2026-12-21 16:39
+E21,2026-12-22,working,8.0,8.0,6.25,needs_review,2026-12-22 17:20
+E21,2026-12-23,working,8.0,8.0,7.75,drafted,2026-12-24 16:10
+E21,2026-12-24,working,8.0,8.0,6.5,drafted,2026-12-29 17:09
+E21,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E21,2026-12-28,working,8.0,8.0,4.5,needs_review,2026-12-31 16:41
+E21,2026-12-29,working,8.0,8.0,7.5,drafted,2027-01-04 16:46
+E21,2026-12-30,working,8.0,8.0,7.5,drafted,2026-12-31 17:41
+E21,2026-12-31,working,8.0,8.0,7.5,drafted,2027-01-04 16:24
+E22,2026-07-01,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-02,sick,0.0,0.0,0.0,drafted,
+E22,2026-07-03,sick,0.0,0.0,0.0,drafted,
+E22,2026-07-06,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-07,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-08,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-09,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-10,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-13,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-14,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-15,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-16,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-17,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-20,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-21,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-22,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-23,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-24,holiday,0.0,0.0,0.0,drafted,
+E22,2026-07-27,working,7.2,7.2,6.2,drafted,2026-07-27 16:07
+E22,2026-07-28,working,7.2,7.2,6.2,drafted,2026-07-30 18:16
+E22,2026-07-29,working,7.2,7.2,5.0,needs_review,2026-08-03 16:09
+E22,2026-07-30,working,7.2,7.2,6.75,drafted,2026-07-30 18:03
+E22,2026-07-31,working,7.2,7.2,6.75,drafted,2026-08-05 17:40
+E22,2026-08-03,working,7.2,7.2,4.2,drafted,2026-08-04 17:09
+E22,2026-08-04,working,7.2,7.2,6.2,drafted,2026-08-06 16:43
+E22,2026-08-05,working,7.2,7.2,6.7,drafted,2026-08-05 18:08
+E22,2026-08-06,working,7.2,7.2,5.25,needs_review,2026-08-07 17:38
+E22,2026-08-07,working,7.2,7.2,6.5,needs_review,2026-08-10 17:18
+E22,2026-08-10,working,7.2,7.2,6.2,drafted,2026-08-11 16:50
+E22,2026-08-11,working,7.2,7.2,6.0,needs_review,2026-08-11 16:33
+E22,2026-08-12,working,7.2,7.2,6.5,needs_review,2026-08-14 16:35
+E22,2026-08-13,working,7.2,7.2,4.75,drafted,2026-08-13 17:15
+E22,2026-08-14,working,7.2,7.2,6.7,drafted,2026-08-18 16:09
+E22,2026-08-17,working,7.2,7.2,6.25,drafted,2026-08-18 17:24
+E22,2026-08-18,working,7.2,7.2,6.2,drafted,2026-08-18 17:35
+E22,2026-08-19,working,7.2,7.2,6.5,needs_review,2026-08-21 16:06
+E22,2026-08-20,working,7.2,7.2,5.7,drafted,2026-08-25 16:05
+E22,2026-08-21,working,7.2,7.2,5.5,needs_review,2026-08-25 17:42
+E22,2026-08-24,working,7.2,7.2,6.2,drafted,2026-08-26 16:19
+E22,2026-08-25,working,7.2,7.2,4.0,needs_review,2026-08-28 16:01
+E22,2026-08-26,working,7.2,7.2,6.7,drafted,2026-08-31 17:56
+E22,2026-08-27,working,7.2,7.2,6.7,drafted,2026-08-27 16:07
+E22,2026-08-28,working,7.2,7.2,6.7,drafted,2026-09-02 18:15
+E22,2026-08-31,working,7.2,7.2,5.5,needs_review,2026-09-02 17:32
+E22,2026-09-01,working,7.2,7.2,6.25,drafted,2026-09-02 17:34
+E22,2026-09-02,working,7.2,7.2,6.7,drafted,2026-09-03 17:25
+E22,2026-09-03,working,7.2,7.2,6.75,drafted,2026-09-03 16:09
+E22,2026-09-04,working,7.2,7.2,6.7,drafted,2026-09-08 17:13
+E22,2026-09-07,working,7.2,7.2,6.0,needs_review,2026-09-07 17:40
+E22,2026-09-08,holiday,0.0,0.0,0.0,drafted,
+E22,2026-09-09,working,7.2,7.2,1.25,needs_review,2026-09-09 18:26
+E22,2026-09-10,working,7.2,7.2,6.7,drafted,2026-09-10 17:55
+E22,2026-09-11,working,7.2,7.2,6.5,needs_review,2026-09-14 17:44
+E22,2026-09-14,working,7.2,7.2,5.2,drafted,2026-09-15 17:02
+E22,2026-09-15,working,7.2,7.2,6.2,drafted,2026-09-16 16:24
+E22,2026-09-16,working,7.2,7.2,6.7,drafted,2026-09-17 18:16
+E22,2026-09-17,working,7.2,7.2,6.7,drafted,2026-09-21 17:48
+E22,2026-09-18,working,7.2,7.2,6.75,drafted,2026-09-21 16:49
+E22,2026-09-21,working,7.2,7.2,4.75,needs_review,2026-09-22 17:24
+E22,2026-09-22,working,7.2,7.2,6.2,drafted,2026-09-22 18:25
+E22,2026-09-23,working,7.2,7.2,6.5,needs_review,2026-09-28 17:20
+E22,2026-09-24,working,7.2,7.2,6.7,drafted,2026-09-24 16:11
+E22,2026-09-25,working,7.2,7.2,4.7,needs_review,2026-09-30 17:14
+E22,2026-09-28,working,7.2,7.2,6.25,drafted,2026-10-01 17:24
+E22,2026-09-29,working,7.2,7.2,6.2,drafted,2026-09-30 16:56
+E22,2026-09-30,working,7.2,7.2,6.7,drafted,2026-10-05 16:53
+E22,2026-10-01,working,7.2,7.2,6.7,drafted,2026-10-01 17:17
+E22,2026-10-02,working,7.2,7.2,6.75,drafted,2026-10-06 16:48
+E22,2026-10-05,working,7.2,7.2,6.2,drafted,2026-10-08 18:23
+E22,2026-10-06,working,7.2,7.2,6.0,needs_review,2026-10-07 18:11
+E22,2026-10-07,working,7.2,7.2,5.7,needs_review,2026-10-07 17:53
+E22,2026-10-08,working,7.2,7.2,6.7,drafted,2026-10-09 18:17
+E22,2026-10-09,working,7.2,7.2,6.7,needs_review,2026-10-12 18:28
+E22,2026-10-12,working,7.2,7.2,5.2,drafted,2026-10-14 17:16
+E22,2026-10-13,working,7.2,7.2,6.2,drafted,2026-10-13 17:09
+E22,2026-10-14,working,7.2,7.2,5.2,needs_review,2026-10-15 16:22
+E22,2026-10-15,working,7.2,7.2,4.5,needs_review,2026-10-16 16:10
+E22,2026-10-16,working,7.2,7.2,6.75,drafted,2026-10-19 17:48
+E22,2026-10-19,working,7.2,7.2,5.25,drafted,2026-10-20 16:17
+E22,2026-10-20,working,7.2,7.2,6.2,drafted,2026-10-22 17:13
+E22,2026-10-21,working,7.2,7.2,6.7,drafted,2026-10-21 16:52
+E22,2026-10-22,working,7.2,7.2,5.25,needs_review,2026-10-27 18:19
+E22,2026-10-23,working,7.2,7.2,6.7,drafted,2026-10-23 17:26
+E22,2026-10-26,working,7.2,7.2,6.0,needs_review,2026-10-26 18:04
+E22,2026-10-27,working,7.2,7.2,6.2,drafted,2026-10-27 16:52
+E22,2026-10-28,working,7.2,7.2,6.5,needs_review,2026-10-28 16:03
+E22,2026-10-29,working,7.2,7.2,5.75,drafted,2026-10-30 16:46
+E22,2026-10-30,working,7.2,7.2,6.7,drafted,2026-11-02 18:30
+E22,2026-11-02,working,7.2,7.2,6.2,drafted,2026-11-03 17:56
+E22,2026-11-03,working,7.2,7.2,6.2,drafted,2026-11-05 16:00
+E22,2026-11-04,working,7.2,7.2,6.75,drafted,2026-11-05 16:09
+E22,2026-11-05,working,7.2,7.2,6.7,drafted,2026-11-06 17:44
+E22,2026-11-06,working,7.2,7.2,6.7,drafted,2026-11-11 18:27
+E22,2026-11-09,working,7.2,7.2,6.0,needs_review,2026-11-10 18:06
+E22,2026-11-10,working,7.2,7.2,6.0,needs_review,2026-11-11 17:47
+E22,2026-11-11,working,7.2,7.2,6.7,needs_review,2026-11-12 18:07
+E22,2026-11-12,working,7.2,7.2,6.7,drafted,2026-11-13 16:41
+E22,2026-11-13,working,7.2,7.2,6.7,drafted,2026-11-16 16:44
+E22,2026-11-16,working,7.2,7.2,6.2,drafted,2026-11-17 17:17
+E22,2026-11-17,working,7.2,7.2,3.75,needs_review,2026-11-18 17:21
+E22,2026-11-18,working,7.2,7.2,6.75,drafted,2026-11-18 17:42
+E22,2026-11-19,working,7.2,7.2,6.7,drafted,2026-11-20 16:46
+E22,2026-11-20,working,7.2,7.2,6.7,needs_review,2026-11-23 17:50
+E22,2026-11-23,working,7.2,7.2,3.0,needs_review,2026-11-23 16:29
+E22,2026-11-24,working,7.2,7.2,5.25,drafted,2026-11-24 17:53
+E22,2026-11-25,working,7.2,7.2,4.0,needs_review,2026-11-25 17:24
+E22,2026-11-26,working,7.2,7.2,6.7,drafted,2026-11-26 16:02
+E22,2026-11-27,working,7.2,7.2,6.7,drafted,2026-12-02 18:04
+E22,2026-11-30,working,7.2,7.2,6.0,needs_review,2026-12-02 17:28
+E22,2026-12-01,working,7.2,7.2,6.25,drafted,2026-12-01 18:04
+E22,2026-12-02,working,7.2,7.2,6.7,drafted,2026-12-02 18:21
+E22,2026-12-03,working,7.2,7.2,6.7,drafted,2026-12-04 17:41
+E22,2026-12-04,working,7.2,7.2,6.7,drafted,2026-12-08 17:30
+E22,2026-12-07,working,7.2,7.2,6.25,drafted,2026-12-08 18:16
+E22,2026-12-08,working,7.2,7.2,3.75,needs_review,2026-12-11 16:43
+E22,2026-12-09,working,7.2,7.2,6.7,drafted,2026-12-11 18:22
+E22,2026-12-10,working,7.2,7.2,6.7,drafted,2026-12-10 18:30
+E22,2026-12-11,working,7.2,7.2,6.5,needs_review,2026-12-14 17:33
+E22,2026-12-14,working,7.2,7.2,6.2,drafted,2026-12-14 16:50
+E22,2026-12-15,working,7.2,7.2,6.25,drafted,2026-12-15 17:13
+E22,2026-12-16,working,7.2,7.2,5.7,drafted,2026-12-18 16:33
+E22,2026-12-17,working,7.2,7.2,6.75,drafted,2026-12-17 17:26
+E22,2026-12-18,working,7.2,7.2,6.7,drafted,2026-12-18 16:10
+E22,2026-12-21,working,7.2,7.2,6.2,drafted,2026-12-22 17:20
+E22,2026-12-22,working,7.2,7.2,6.0,needs_review,2026-12-23 18:09
+E22,2026-12-23,working,7.2,7.2,6.7,drafted,2026-12-23 17:35
+E22,2026-12-24,working,7.2,7.2,6.7,drafted,2026-12-30 16:40
+E22,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E22,2026-12-28,working,7.2,7.2,6.2,drafted,2026-12-31 16:48
+E22,2026-12-29,working,7.2,7.2,5.2,drafted,2026-12-29 18:14
+E22,2026-12-30,working,7.2,7.2,6.75,drafted,2026-12-30 16:39
+E22,2026-12-31,working,7.2,7.2,4.75,needs_review,2027-01-06 17:14
+E23,2026-07-01,working,8.0,8.0,7.0,drafted,2026-07-01 16:46
+E23,2026-07-02,working,8.0,8.0,7.5,drafted,2026-07-02 18:08
+E23,2026-07-03,working,8.0,8.0,7.5,drafted,2026-07-06 16:25
+E23,2026-07-06,working,8.0,8.0,7.0,drafted,2026-07-07 16:33
+E23,2026-07-07,working,8.0,8.0,7.5,drafted,2026-07-10 17:47
+E23,2026-07-08,working,8.0,8.0,6.0,drafted,2026-07-10 17:57
+E23,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-10 17:44
+E23,2026-07-10,working,8.0,8.0,7.25,needs_review,2026-07-14 16:25
+E23,2026-07-13,working,8.0,8.0,7.0,drafted,2026-07-14 17:55
+E23,2026-07-14,working,8.0,8.0,7.5,drafted,2026-07-15 16:24
+E23,2026-07-15,working,8.0,8.0,7.0,drafted,2026-07-16 16:22
+E23,2026-07-16,working,8.0,8.0,7.25,needs_review,2026-07-20 18:19
+E23,2026-07-17,working,8.0,8.0,7.5,drafted,2026-07-17 17:40
+E23,2026-07-20,working,8.0,8.0,7.0,drafted,2026-07-21 17:04
+E23,2026-07-21,working,8.0,8.0,7.5,drafted,2026-07-23 16:14
+E23,2026-07-22,working,8.0,8.0,7.0,drafted,2026-07-22 18:07
+E23,2026-07-23,working,8.0,8.0,7.25,needs_review,2026-07-24 16:06
+E23,2026-07-24,working,8.0,8.0,5.75,needs_review,2026-07-24 18:26
+E23,2026-07-27,working,8.0,8.0,7.0,drafted,2026-07-27 17:46
+E23,2026-07-28,working,8.0,8.0,7.5,drafted,2026-07-30 17:57
+E23,2026-07-29,working,8.0,8.0,6.0,needs_review,2026-07-29 17:17
+E23,2026-07-30,working,8.0,8.0,7.5,drafted,2026-07-31 17:11
+E23,2026-07-31,working,8.0,8.0,6.5,drafted,2026-08-04 16:59
+E23,2026-08-03,working,8.0,8.0,7.0,drafted,2026-08-06 18:22
+E23,2026-08-04,working,8.0,8.0,3.25,needs_review,2026-08-04 18:04
+E23,2026-08-05,working,8.0,8.0,7.0,drafted,2026-08-07 17:31
+E23,2026-08-06,working,8.0,8.0,7.5,needs_review,2026-08-10 18:00
+E23,2026-08-07,working,8.0,8.0,7.5,drafted,2026-08-10 16:26
+E23,2026-08-10,sick,0.0,0.0,0.0,drafted,
+E23,2026-08-11,sick,0.0,0.0,0.0,drafted,
+E23,2026-08-12,working,8.0,8.0,7.0,drafted,2026-08-12 16:43
+E23,2026-08-13,working,8.0,8.0,7.5,drafted,2026-08-17 17:44
+E23,2026-08-14,working,8.0,8.0,7.5,drafted,2026-08-14 16:50
+E23,2026-08-17,working,8.0,8.0,7.0,drafted,2026-08-18 17:09
+E23,2026-08-18,working,8.0,8.0,7.5,drafted,2026-08-19 17:53
+E23,2026-08-19,working,8.0,8.0,7.0,drafted,2026-08-21 16:12
+E23,2026-08-20,working,8.0,8.0,6.5,drafted,2026-08-21 16:21
+E23,2026-08-21,sick,0.0,0.0,0.0,drafted,
+E23,2026-08-24,working,8.0,8.0,7.0,drafted,2026-08-27 17:26
+E23,2026-08-25,working,8.0,8.0,7.5,drafted,2026-08-25 17:30
+E23,2026-08-26,working,8.0,8.0,6.75,needs_review,2026-08-26 18:27
+E23,2026-08-27,working,8.0,8.0,7.5,drafted,2026-08-27 16:27
+E23,2026-08-28,working,8.0,8.0,7.5,drafted,2026-08-28 16:54
+E23,2026-08-31,working,8.0,8.0,7.0,drafted,2026-09-01 17:44
+E23,2026-09-01,working,8.0,8.0,5.5,needs_review,2026-09-02 17:50
+E23,2026-09-02,working,8.0,8.0,7.0,drafted,2026-09-04 16:51
+E23,2026-09-03,working,8.0,8.0,7.5,drafted,2026-09-07 16:47
+E23,2026-09-04,working,8.0,8.0,7.25,needs_review,2026-09-07 16:53
+E23,2026-09-07,working,8.0,8.0,7.0,drafted,2026-09-09 18:12
+E23,2026-09-08,working,8.0,8.0,6.5,needs_review,2026-09-09 17:13
+E23,2026-09-09,working,8.0,8.0,6.75,needs_review,2026-09-10 17:51
+E23,2026-09-10,working,8.0,8.0,7.5,drafted,2026-09-10 16:39
+E23,2026-09-11,working,8.0,8.0,7.5,drafted,2026-09-11 17:20
+E23,2026-09-14,holiday,0.0,0.0,0.0,drafted,
+E23,2026-09-15,working,8.0,8.0,7.5,drafted,2026-09-15 16:40
+E23,2026-09-16,working,8.0,8.0,5.0,drafted,2026-09-17 18:11
+E23,2026-09-17,working,8.0,8.0,7.5,drafted,2026-09-17 17:36
+E23,2026-09-18,working,8.0,8.0,7.5,drafted,2026-09-18 17:03
+E23,2026-09-21,working,8.0,8.0,7.0,needs_review,2026-09-21 18:09
+E23,2026-09-22,working,8.0,8.0,7.25,needs_review,2026-09-25 17:39
+E23,2026-09-23,working,8.0,8.0,5.75,needs_review,2026-09-23 17:38
+E23,2026-09-24,working,8.0,8.0,7.5,drafted,2026-09-28 17:37
+E23,2026-09-25,holiday,0.0,0.0,0.0,needs_review,
+E23,2026-09-28,working,8.0,8.0,7.0,drafted,2026-09-30 17:33
+E23,2026-09-29,working,8.0,8.0,7.5,drafted,2026-09-29 18:12
+E23,2026-09-30,working,8.0,8.0,5.75,needs_review,2026-10-02 16:36
+E23,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-01 16:17
+E23,2026-10-02,working,8.0,8.0,7.5,drafted,2026-10-06 17:28
+E23,2026-10-05,working,8.0,8.0,4.0,needs_review,
+E23,2026-10-06,working,8.0,8.0,7.5,drafted,2026-10-08 17:35
+E23,2026-10-07,working,8.0,8.0,7.0,drafted,2026-10-08 16:04
+E23,2026-10-08,working,8.0,8.0,4.25,needs_review,2026-10-08 16:59
+E23,2026-10-09,working,8.0,8.0,7.5,drafted,2026-10-09 16:00
+E23,2026-10-12,working,8.0,8.0,7.0,drafted,2026-10-13 16:37
+E23,2026-10-13,working,8.0,8.0,7.5,drafted,2026-10-16 16:33
+E23,2026-10-14,working,8.0,8.0,7.0,drafted,2026-10-19 18:19
+E23,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-15 17:38
+E23,2026-10-16,working,8.0,8.0,7.5,drafted,2026-10-20 18:04
+E23,2026-10-19,working,8.0,8.0,7.0,drafted,2026-10-22 16:16
+E23,2026-10-20,working,8.0,8.0,7.5,drafted,2026-10-20 16:59
+E23,2026-10-21,working,8.0,8.0,6.0,drafted,2026-10-21 17:01
+E23,2026-10-22,working,8.0,8.0,7.5,drafted,2026-10-22 17:01
+E23,2026-10-23,working,8.0,8.0,7.5,drafted,2026-10-27 16:52
+E23,2026-10-26,working,8.0,8.0,7.0,drafted,2026-10-26 17:32
+E23,2026-10-27,working,8.0,8.0,7.5,drafted,2026-10-28 16:09
+E23,2026-10-28,working,8.0,8.0,7.0,needs_review,2026-10-29 18:08
+E23,2026-10-29,working,8.0,8.0,6.5,drafted,2026-10-29 18:17
+E23,2026-10-30,holiday,0.0,0.0,0.0,drafted,
+E23,2026-11-02,working,8.0,8.0,6.75,needs_review,2026-11-02 18:11
+E23,2026-11-03,working,8.0,8.0,7.5,drafted,2026-11-04 17:32
+E23,2026-11-04,working,8.0,8.0,7.0,drafted,2026-11-04 17:58
+E23,2026-11-05,working,8.0,8.0,7.5,drafted,2026-11-06 18:26
+E23,2026-11-06,working,8.0,8.0,7.5,drafted,2026-11-10 16:56
+E23,2026-11-09,working,8.0,8.0,7.0,drafted,2026-11-09 16:00
+E23,2026-11-10,working,8.0,8.0,7.5,drafted,2026-11-10 18:10
+E23,2026-11-11,working,8.0,8.0,7.0,drafted,2026-11-11 17:45
+E23,2026-11-12,working,8.0,8.0,6.5,needs_review,2026-11-12 18:13
+E23,2026-11-13,working,8.0,8.0,7.5,needs_review,2026-11-16 16:10
+E23,2026-11-16,working,8.0,8.0,7.0,drafted,2026-11-18 18:29
+E23,2026-11-17,working,8.0,8.0,7.5,drafted,2026-11-18 18:16
+E23,2026-11-18,working,8.0,8.0,5.75,needs_review,2026-11-20 17:28
+E23,2026-11-19,working,8.0,8.0,7.5,drafted,2026-11-23 17:27
+E23,2026-11-20,working,8.0,8.0,7.5,drafted,2026-11-23 16:12
+E23,2026-11-23,working,8.0,8.0,7.0,drafted,2026-11-23 17:37
+E23,2026-11-24,working,8.0,8.0,7.5,drafted,2026-11-27 17:34
+E23,2026-11-25,working,8.0,8.0,7.0,drafted,2026-11-27 16:05
+E23,2026-11-26,working,8.0,8.0,7.5,drafted,2026-11-27 17:22
+E23,2026-11-27,working,8.0,8.0,7.25,needs_review,2026-11-27 17:56
+E23,2026-11-30,working,8.0,8.0,6.0,drafted,2026-12-03 16:27
+E23,2026-12-01,working,8.0,8.0,7.5,drafted,2026-12-01 17:37
+E23,2026-12-02,working,8.0,8.0,7.0,drafted,2026-12-03 18:04
+E23,2026-12-03,working,8.0,8.0,7.5,drafted,2026-12-03 17:14
+E23,2026-12-04,working,8.0,8.0,6.0,needs_review,2026-12-09 17:00
+E23,2026-12-07,working,8.0,8.0,6.75,needs_review,2026-12-07 17:28
+E23,2026-12-08,working,8.0,8.0,5.5,drafted,2026-12-11 17:20
+E23,2026-12-09,working,8.0,8.0,7.0,drafted,2026-12-09 17:23
+E23,2026-12-10,working,8.0,8.0,6.5,needs_review,2026-12-11 16:47
+E23,2026-12-11,working,8.0,8.0,7.5,drafted,2026-12-14 16:51
+E23,2026-12-14,working,8.0,8.0,7.0,drafted,2026-12-14 18:04
+E23,2026-12-15,working,8.0,8.0,7.5,drafted,2026-12-15 16:36
+E23,2026-12-16,working,8.0,8.0,6.75,needs_review,2026-12-16 17:12
+E23,2026-12-17,working,8.0,8.0,7.5,drafted,2026-12-17 16:33
+E23,2026-12-18,working,8.0,8.0,7.5,drafted,2026-12-21 17:26
+E23,2026-12-21,working,8.0,8.0,7.0,drafted,2026-12-22 16:09
+E23,2026-12-22,working,8.0,8.0,7.5,drafted,2026-12-28 17:54
+E23,2026-12-23,working,8.0,8.0,6.75,needs_review,2026-12-23 16:43
+E23,2026-12-24,working,8.0,8.0,7.5,drafted,2026-12-30 16:30
+E23,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E23,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E23,2026-12-29,holiday,0.0,0.0,0.0,needs_review,
+E23,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E23,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E24,2026-07-01,working,6.4,6.4,5.9,drafted,2026-07-01 18:24
+E24,2026-07-02,working,6.4,6.4,5.4,drafted,2026-07-07 18:11
+E24,2026-07-03,working,6.4,6.4,5.9,drafted,2026-07-07 16:25
+E24,2026-07-06,holiday,0.0,0.0,0.0,drafted,
+E24,2026-07-07,working,6.4,6.4,5.9,drafted,2026-07-08 17:16
+E24,2026-07-08,working,6.4,6.4,6.0,drafted,2026-07-09 16:39
+E24,2026-07-09,holiday,0.0,0.0,0.0,drafted,
+E24,2026-07-10,working,6.4,6.4,5.9,drafted,2026-07-15 16:53
+E24,2026-07-13,working,6.4,6.4,5.4,drafted,2026-07-15 16:44
+E24,2026-07-14,working,6.4,6.4,5.75,needs_review,2026-07-15 17:35
+E24,2026-07-15,working,6.4,6.4,3.75,needs_review,2026-07-16 16:10
+E24,2026-07-16,holiday,0.0,0.0,0.0,drafted,
+E24,2026-07-17,working,6.4,6.4,6.0,drafted,2026-07-20 18:17
+E24,2026-07-20,working,6.4,6.4,3.0,needs_review,2026-07-20 16:08
+E24,2026-07-21,working,6.4,6.4,5.5,needs_review,2026-07-22 17:23
+E24,2026-07-22,working,6.4,6.4,5.9,drafted,2026-07-27 16:18
+E24,2026-07-23,working,6.4,6.4,4.5,drafted,2026-07-23 16:36
+E24,2026-07-24,working,6.4,6.4,5.9,drafted,2026-07-27 16:25
+E24,2026-07-27,working,6.4,6.4,5.0,needs_review,2026-07-28 17:11
+E24,2026-07-28,working,6.4,6.4,5.9,drafted,2026-07-29 16:40
+E24,2026-07-29,working,6.4,6.4,5.75,needs_review,2026-07-29 16:12
+E24,2026-07-30,holiday,0.0,0.0,0.0,drafted,
+E24,2026-07-31,working,6.4,6.4,5.5,needs_review,2026-08-04 18:29
+E24,2026-08-03,holiday,0.0,0.0,0.0,drafted,
+E24,2026-08-04,holiday,0.0,0.0,0.0,drafted,
+E24,2026-08-05,holiday,0.0,0.0,0.0,needs_review,
+E24,2026-08-06,holiday,0.0,0.0,0.0,drafted,
+E24,2026-08-07,holiday,0.0,0.0,0.0,drafted,
+E24,2026-08-10,working,6.4,6.4,2.0,needs_review,2026-08-12 16:17
+E24,2026-08-11,working,6.4,6.4,6.0,drafted,2026-08-12 18:25
+E24,2026-08-12,working,6.4,6.4,5.9,drafted,2026-08-13 17:25
+E24,2026-08-13,working,6.4,6.4,5.4,drafted,2026-08-18 16:02
+E24,2026-08-14,working,6.4,6.4,5.9,drafted,2026-08-18 16:57
+E24,2026-08-17,working,6.4,6.4,5.5,drafted,2026-08-17 16:04
+E24,2026-08-18,working,6.4,6.4,5.9,drafted,2026-08-21 18:07
+E24,2026-08-19,working,6.4,6.4,5.9,drafted,2026-08-19 16:34
+E24,2026-08-20,working,6.4,6.4,5.5,drafted,2026-08-24 16:46
+E24,2026-08-21,working,6.4,6.4,5.9,drafted,2026-08-26 18:09
+E24,2026-08-24,working,6.4,6.4,5.4,needs_review,2026-08-26 18:22
+E24,2026-08-25,working,6.4,6.4,5.9,drafted,2026-08-27 18:12
+E24,2026-08-26,working,6.4,6.4,6.0,drafted,2026-08-27 17:16
+E24,2026-08-27,working,6.4,6.4,5.4,drafted,2026-08-28 17:40
+E24,2026-08-28,working,6.4,6.4,6.0,drafted,2026-09-01 16:10
+E24,2026-08-31,working,6.4,6.4,5.4,drafted,2026-09-02 17:45
+E24,2026-09-01,working,6.4,6.4,5.9,drafted,2026-09-02 17:32
+E24,2026-09-02,working,6.4,6.4,5.9,drafted,2026-09-03 16:00
+E24,2026-09-03,working,6.4,6.4,5.25,needs_review,2026-09-04 16:27
+E24,2026-09-04,working,6.4,6.4,5.9,drafted,2026-09-04 16:13
+E24,2026-09-07,working,6.4,6.4,4.4,drafted,2026-09-10 18:19
+E24,2026-09-08,working,6.4,6.4,5.5,needs_review,2026-09-09 16:19
+E24,2026-09-09,working,6.4,6.4,3.9,drafted,2026-09-11 17:53
+E24,2026-09-10,working,6.4,6.4,1.75,needs_review,2026-09-14 17:25
+E24,2026-09-11,working,6.4,6.4,5.9,drafted,2026-09-14 17:27
+E24,2026-09-14,working,6.4,6.4,5.4,drafted,2026-09-17 18:25
+E24,2026-09-15,working,6.4,6.4,5.9,needs_review,
+E24,2026-09-16,working,6.4,6.4,5.9,drafted,2026-09-16 17:07
+E24,2026-09-17,working,6.4,6.4,4.0,needs_review,2026-09-18 16:19
+E24,2026-09-18,working,6.4,6.4,5.9,drafted,2026-09-21 16:59
+E24,2026-09-21,working,6.4,6.4,5.5,drafted,2026-09-21 16:26
+E24,2026-09-22,working,6.4,6.4,5.9,drafted,2026-09-25 16:21
+E24,2026-09-23,working,6.4,6.4,5.9,drafted,2026-09-25 18:18
+E24,2026-09-24,working,6.4,6.4,5.25,needs_review,2026-09-24 16:42
+E24,2026-09-25,working,6.4,6.4,5.9,drafted,2026-09-25 18:12
+E24,2026-09-28,working,6.4,6.4,5.0,needs_review,2026-09-29 17:23
+E24,2026-09-29,working,6.4,6.4,5.5,needs_review,2026-09-29 16:28
+E24,2026-09-30,working,6.4,6.4,4.9,drafted,2026-10-05 18:19
+E24,2026-10-01,working,6.4,6.4,5.0,needs_review,2026-10-01 16:10
+E24,2026-10-02,working,6.4,6.4,5.75,needs_review,2026-10-02 18:25
+E24,2026-10-05,working,6.4,6.4,4.4,drafted,2026-10-06 17:40
+E24,2026-10-06,working,6.4,6.4,5.75,needs_review,2026-10-06 18:24
+E24,2026-10-07,working,6.4,6.4,3.5,needs_review,2026-10-07 17:47
+E24,2026-10-08,working,6.4,6.4,5.4,drafted,2026-10-12 16:10
+E24,2026-10-09,working,6.4,6.4,4.4,needs_review,2026-10-09 18:23
+E24,2026-10-12,working,6.4,6.4,5.4,drafted,2026-10-12 18:03
+E24,2026-10-13,working,6.4,6.4,5.9,drafted,2026-10-16 17:38
+E24,2026-10-14,working,6.4,6.4,5.9,drafted,2026-10-14 17:36
+E24,2026-10-15,working,6.4,6.4,5.4,drafted,2026-10-16 17:27
+E24,2026-10-16,working,6.4,6.4,5.5,needs_review,2026-10-19 16:18
+E24,2026-10-19,working,6.4,6.4,5.4,drafted,2026-10-22 17:05
+E24,2026-10-20,working,6.4,6.4,3.0,needs_review,2026-10-21 16:17
+E24,2026-10-21,working,6.4,6.4,5.5,needs_review,2026-10-21 17:19
+E24,2026-10-22,working,6.4,6.4,5.4,drafted,2026-10-22 17:53
+E24,2026-10-23,working,6.4,6.4,3.9,drafted,2026-10-28 18:26
+E24,2026-10-26,working,6.4,6.4,5.25,needs_review,2026-10-28 18:25
+E24,2026-10-27,working,6.4,6.4,5.5,needs_review,2026-10-30 17:29
+E24,2026-10-28,working,6.4,6.4,6.0,drafted,2026-11-02 18:29
+E24,2026-10-29,working,6.4,6.4,5.4,drafted,2026-11-02 16:32
+E24,2026-10-30,working,6.4,6.4,5.5,needs_review,2026-10-30 17:09
+E24,2026-11-02,working,6.4,6.4,4.0,needs_review,2026-11-04 16:35
+E24,2026-11-03,working,6.4,6.4,5.9,drafted,2026-11-05 16:54
+E24,2026-11-04,working,6.4,6.4,4.9,needs_review,2026-11-23 16:32
+E24,2026-11-05,working,6.4,6.4,5.4,drafted,2026-11-05 17:15
+E24,2026-11-06,working,6.4,6.4,5.9,drafted,2026-11-10 17:49
+E24,2026-11-09,working,6.4,6.4,5.4,drafted,2026-11-10 17:11
+E24,2026-11-10,working,6.4,6.4,6.0,drafted,2026-11-13 17:58
+E24,2026-11-11,working,6.4,6.4,5.9,drafted,2026-11-11 16:57
+E24,2026-11-12,working,6.4,6.4,5.4,drafted,2026-11-16 16:14
+E24,2026-11-13,working,6.4,6.4,5.9,drafted,2026-11-13 16:37
+E24,2026-11-16,working,6.4,6.4,5.4,drafted,2026-11-17 16:39
+E24,2026-11-17,working,6.4,6.4,5.75,needs_review,2026-11-17 17:38
+E24,2026-11-18,working,6.4,6.4,5.5,needs_review,2026-11-19 16:14
+E24,2026-11-19,working,6.4,6.4,2.0,needs_review,2026-11-23 18:17
+E24,2026-11-20,working,6.4,6.4,5.9,drafted,2026-11-24 16:17
+E24,2026-11-23,working,6.4,6.4,5.4,drafted,2026-11-23 18:13
+E24,2026-11-24,working,6.4,6.4,5.9,drafted,2026-11-25 17:11
+E24,2026-11-25,working,6.4,6.4,5.9,drafted,2026-11-27 16:07
+E24,2026-11-26,working,6.4,6.4,5.4,drafted,2026-11-30 17:25
+E24,2026-11-27,working,6.4,6.4,3.9,drafted,2026-12-01 17:23
+E24,2026-11-30,working,6.4,6.4,5.4,drafted,2026-12-02 16:46
+E24,2026-12-01,working,6.4,6.4,5.9,drafted,2026-12-01 17:17
+E24,2026-12-02,working,6.4,6.4,5.9,drafted,2026-12-03 16:16
+E24,2026-12-03,working,6.4,6.4,0.25,needs_review,2026-12-04 16:35
+E24,2026-12-04,working,6.4,6.4,5.9,drafted,2026-12-07 17:52
+E24,2026-12-07,working,6.4,6.4,5.4,drafted,2026-12-08 16:04
+E24,2026-12-08,working,6.4,6.4,5.75,needs_review,2026-12-10 16:42
+E24,2026-12-09,working,6.4,6.4,5.9,drafted,2026-12-09 17:48
+E24,2026-12-10,working,6.4,6.4,4.4,drafted,2026-12-15 16:04
+E24,2026-12-11,working,6.4,6.4,5.5,needs_review,2026-12-15 16:45
+E24,2026-12-14,working,6.4,6.4,5.4,drafted,2026-12-15 17:20
+E24,2026-12-15,working,6.4,6.4,5.75,needs_review,2026-12-18 16:46
+E24,2026-12-16,working,6.4,6.4,5.9,drafted,2026-12-17 17:24
+E24,2026-12-17,working,6.4,6.4,5.4,drafted,2026-12-18 16:47
+E24,2026-12-18,working,6.4,6.4,5.9,drafted,2026-12-22 17:51
+E24,2026-12-21,working,6.4,6.4,5.25,needs_review,2026-12-22 16:50
+E24,2026-12-22,working,6.4,6.4,5.9,drafted,2026-12-22 16:56
+E24,2026-12-23,working,6.4,6.4,5.0,needs_review,2026-12-29 16:29
+E24,2026-12-24,working,6.4,6.4,5.0,needs_review,2026-12-24 16:40
+E24,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E24,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E24,2026-12-29,holiday,0.0,0.0,0.0,drafted,
+E24,2026-12-30,holiday,0.0,0.0,0.0,needs_review,
+E24,2026-12-31,holiday,0.0,0.0,0.0,drafted,
+E25,2026-07-01,working,8.0,8.0,5.5,drafted,2026-07-03 18:00
+E25,2026-07-02,working,8.0,8.0,7.5,drafted,2026-07-02 17:06
+E25,2026-07-03,working,8.0,8.0,7.0,drafted,2026-07-03 18:26
+E25,2026-07-06,working,8.0,8.0,7.0,drafted,2026-07-06 17:57
+E25,2026-07-07,working,8.0,8.0,7.5,drafted,2026-07-08 16:36
+E25,2026-07-08,working,8.0,8.0,4.5,needs_review,2026-07-13 16:21
+E25,2026-07-09,working,8.0,8.0,7.5,drafted,2026-07-13 16:18
+E25,2026-07-10,working,8.0,8.0,7.0,drafted,2026-07-10 16:56
+E25,2026-07-13,working,8.0,8.0,6.0,drafted,2026-07-14 17:50
+E25,2026-07-14,working,8.0,8.0,7.5,drafted,2026-07-14 17:02
+E25,2026-07-15,working,8.0,8.0,7.5,drafted,2026-07-15 17:29
+E25,2026-07-16,working,8.0,8.0,7.5,needs_review,2026-07-17 18:12
+E25,2026-07-17,working,8.0,8.0,7.0,drafted,2026-07-21 16:16
+E25,2026-07-20,working,8.0,8.0,7.25,drafted,2026-07-21 17:14
+E25,2026-07-21,working,8.0,8.0,7.5,needs_review,2026-07-21 16:50
+E25,2026-07-22,working,8.0,8.0,7.5,drafted,2026-07-24 18:03
+E25,2026-07-23,working,8.0,8.0,7.5,drafted,2026-07-24 18:29
+E25,2026-07-24,working,8.0,8.0,7.0,drafted,2026-07-28 18:02
+E25,2026-07-27,holiday,0.0,0.0,0.0,drafted,
+E25,2026-07-28,holiday,0.0,0.0,0.0,drafted,
+E25,2026-07-29,holiday,0.0,0.0,0.0,drafted,
+E25,2026-07-30,holiday,0.0,0.0,0.0,drafted,
+E25,2026-07-31,holiday,0.0,0.0,0.0,drafted,
+E25,2026-08-03,holiday,0.0,0.0,0.0,drafted,
+E25,2026-08-04,holiday,0.0,0.0,0.0,drafted,
+E25,2026-08-05,holiday,0.0,0.0,0.0,drafted,
+E25,2026-08-06,holiday,0.0,0.0,0.0,drafted,
+E25,2026-08-07,holiday,0.0,0.0,0.0,drafted,
+E25,2026-08-10,working,8.0,8.0,7.0,drafted,2026-08-11 16:49
+E25,2026-08-11,working,8.0,8.0,7.5,drafted,2026-08-11 17:24
+E25,2026-08-12,working,8.0,8.0,7.5,drafted,2026-08-13 18:28
+E25,2026-08-13,working,8.0,8.0,7.5,drafted,2026-08-13 16:31
+E25,2026-08-14,working,8.0,8.0,7.0,drafted,2026-08-17 17:02
+E25,2026-08-17,working,8.0,8.0,7.25,drafted,2026-08-18 18:01
+E25,2026-08-18,working,8.0,8.0,7.5,drafted,2026-08-21 17:21
+E25,2026-08-19,working,8.0,8.0,7.5,drafted,2026-08-20 16:58
+E25,2026-08-20,working,8.0,8.0,7.5,drafted,2026-08-20 18:29
+E25,2026-08-21,working,8.0,8.0,7.0,drafted,2026-08-21 16:02
+E25,2026-08-24,working,8.0,8.0,7.0,drafted,2026-08-25 16:17
+E25,2026-08-25,working,8.0,8.0,7.5,drafted,2026-08-27 18:07
+E25,2026-08-26,working,8.0,8.0,7.5,drafted,2026-08-26 16:19
+E25,2026-08-27,working,8.0,8.0,7.75,drafted,2026-08-28 16:57
+E25,2026-08-28,working,8.0,8.0,7.0,drafted,2026-08-28 16:55
+E25,2026-08-31,working,8.0,8.0,7.0,needs_review,2026-09-03 16:10
+E25,2026-09-01,working,8.0,8.0,7.75,drafted,2026-09-02 16:13
+E25,2026-09-02,working,8.0,8.0,7.5,drafted,2026-09-03 18:25
+E25,2026-09-03,working,8.0,8.0,7.75,drafted,2026-09-04 16:34
+E25,2026-09-04,working,8.0,8.0,7.0,drafted,2026-09-09 16:51
+E25,2026-09-07,working,8.0,8.0,7.0,drafted,2026-09-10 17:41
+E25,2026-09-08,working,8.0,8.0,7.5,drafted,2026-09-11 16:22
+E25,2026-09-09,working,8.0,8.0,7.75,drafted,2026-09-11 17:31
+E25,2026-09-10,working,8.0,8.0,7.75,drafted,2026-09-14 17:06
+E25,2026-09-11,working,8.0,8.0,7.0,drafted,2026-09-11 16:20
+E25,2026-09-14,working,8.0,8.0,7.0,drafted,2026-09-14 17:16
+E25,2026-09-15,holiday,0.0,0.0,0.0,drafted,
+E25,2026-09-16,working,8.0,8.0,7.5,drafted,2026-09-18 18:20
+E25,2026-09-17,working,8.0,8.0,7.5,drafted,2026-09-18 16:30
+E25,2026-09-18,working,8.0,8.0,4.5,needs_review,2026-09-18 18:07
+E25,2026-09-21,working,8.0,8.0,7.0,drafted,2026-09-22 17:22
+E25,2026-09-22,working,8.0,8.0,4.5,needs_review,2026-09-22 17:22
+E25,2026-09-23,working,8.0,8.0,7.5,drafted,2026-09-24 16:47
+E25,2026-09-24,working,8.0,8.0,7.5,drafted,2026-09-28 17:15
+E25,2026-09-25,working,8.0,8.0,7.25,drafted,2026-09-28 16:02
+E25,2026-09-28,working,8.0,8.0,7.0,drafted,2026-09-29 16:55
+E25,2026-09-29,working,8.0,8.0,7.5,drafted,2026-10-01 16:13
+E25,2026-09-30,working,8.0,8.0,7.5,drafted,2026-09-30 16:56
+E25,2026-10-01,working,8.0,8.0,7.5,drafted,2026-10-02 18:28
+E25,2026-10-02,working,8.0,8.0,7.0,drafted,2026-10-05 18:07
+E25,2026-10-05,working,8.0,8.0,7.0,drafted,2026-10-08 17:57
+E25,2026-10-06,working,8.0,8.0,7.5,drafted,2026-10-06 17:27
+E25,2026-10-07,working,8.0,8.0,6.75,drafted,2026-10-08 17:11
+E25,2026-10-08,working,8.0,8.0,7.5,drafted,2026-10-08 18:11
+E25,2026-10-09,working,8.0,8.0,7.25,drafted,2026-10-14 18:09
+E25,2026-10-12,working,8.0,8.0,7.0,drafted,2026-10-14 17:03
+E25,2026-10-13,working,8.0,8.0,6.5,drafted,2026-10-14 16:10
+E25,2026-10-14,working,8.0,8.0,7.5,drafted,2026-10-14 16:45
+E25,2026-10-15,working,8.0,8.0,7.5,drafted,2026-10-15 17:03
+E25,2026-10-16,working,8.0,8.0,7.0,drafted,2026-10-16 18:13
+E25,2026-10-19,working,8.0,8.0,7.0,drafted,2026-10-20 16:37
+E25,2026-10-20,working,8.0,8.0,5.5,drafted,2026-10-20 17:37
+E25,2026-10-21,working,8.0,8.0,7.75,drafted,2026-10-22 16:54
+E25,2026-10-22,working,8.0,8.0,7.5,drafted,2026-10-22 17:34
+E25,2026-10-23,working,8.0,8.0,7.0,drafted,2026-10-28 16:35
+E25,2026-10-26,working,8.0,8.0,7.0,drafted,2026-10-26 17:10
+E25,2026-10-27,working,8.0,8.0,7.5,drafted,2026-10-28 17:08
+E25,2026-10-28,working,8.0,8.0,7.5,drafted,2026-10-29 17:43
+E25,2026-10-29,working,8.0,8.0,7.5,drafted,2026-10-29 18:11
+E25,2026-10-30,working,8.0,8.0,7.0,drafted,2026-10-30 16:56
+E25,2026-11-02,working,8.0,8.0,5.0,needs_review,2026-11-04 16:56
+E25,2026-11-03,working,8.0,8.0,7.5,drafted,2026-11-03 16:57
+E25,2026-11-04,working,8.0,8.0,6.0,needs_review,2026-11-09 16:22
+E25,2026-11-05,working,8.0,8.0,7.5,drafted,2026-11-06 18:20
+E25,2026-11-06,working,8.0,8.0,6.0,needs_review,2026-11-10 17:55
+E25,2026-11-09,working,8.0,8.0,7.0,drafted,2026-11-09 18:06
+E25,2026-11-10,working,8.0,8.0,7.5,drafted,2026-11-10 18:20
+E25,2026-11-11,working,8.0,8.0,7.5,drafted,2026-11-11 16:54
+E25,2026-11-12,holiday,0.0,0.0,0.0,needs_review,
+E25,2026-11-13,working,8.0,8.0,7.0,drafted,2026-11-13 16:46
+E25,2026-11-16,working,8.0,8.0,7.0,drafted,2026-11-16 16:06
+E25,2026-11-17,working,8.0,8.0,3.25,needs_review,2026-11-19 17:28
+E25,2026-11-18,working,8.0,8.0,7.5,needs_review,2026-11-18 17:03
+E25,2026-11-19,working,8.0,8.0,7.5,drafted,2026-11-20 17:53
+E25,2026-11-20,working,8.0,8.0,7.25,drafted,2026-11-25 16:01
+E25,2026-11-23,working,8.0,8.0,7.0,needs_review,2026-12-17 18:08
+E25,2026-11-24,working,8.0,8.0,7.5,drafted,2026-11-27 17:22
+E25,2026-11-25,working,8.0,8.0,6.5,needs_review,2026-11-26 17:08
+E25,2026-11-26,working,8.0,8.0,7.5,drafted,2026-11-27 17:09
+E25,2026-11-27,sick,0.0,0.0,0.0,drafted,
+E25,2026-11-30,sick,0.0,0.0,0.0,drafted,
+E25,2026-12-01,working,8.0,8.0,7.75,drafted,2026-12-02 17:59
+E25,2026-12-02,working,8.0,8.0,7.5,needs_review,
+E25,2026-12-03,working,8.0,8.0,7.5,drafted,2026-12-03 18:10
+E25,2026-12-04,working,8.0,8.0,7.0,drafted,2026-12-04 16:02
+E25,2026-12-07,working,8.0,8.0,7.25,needs_review,2026-12-09 16:39
+E25,2026-12-08,working,8.0,8.0,7.5,drafted,2026-12-09 17:08
+E25,2026-12-09,working,8.0,8.0,7.5,drafted,2026-12-09 16:33
+E25,2026-12-10,working,8.0,8.0,7.5,drafted,2026-12-11 18:26
+E25,2026-12-11,working,8.0,8.0,6.0,drafted,2026-12-14 17:23
+E25,2026-12-14,working,8.0,8.0,7.0,needs_review,2026-12-15 17:37
+E25,2026-12-15,working,8.0,8.0,7.5,drafted,2026-12-15 17:18
+E25,2026-12-16,working,8.0,8.0,7.5,drafted,2026-12-16 18:15
+E25,2026-12-17,working,8.0,8.0,7.5,drafted,2026-12-17 16:25
+E25,2026-12-18,working,8.0,8.0,7.25,drafted,2026-12-18 16:55
+E25,2026-12-21,working,8.0,8.0,7.0,drafted,2026-12-21 17:53
+E25,2026-12-22,working,8.0,8.0,7.5,drafted,2026-12-22 16:00
+E25,2026-12-23,working,8.0,8.0,7.5,drafted,2026-12-29 16:05
+E25,2026-12-24,working,8.0,8.0,7.5,drafted,2026-12-28 17:23
+E25,2026-12-25,public_holiday,0.0,0.0,0.0,drafted,
+E25,2026-12-28,holiday,0.0,0.0,0.0,drafted,
+E25,2026-12-29,holiday,0.0,0.0,0.0,needs_review,
+E25,2026-12-30,holiday,0.0,0.0,0.0,drafted,
+E25,2026-12-31,holiday,0.0,0.0,0.0,drafted,

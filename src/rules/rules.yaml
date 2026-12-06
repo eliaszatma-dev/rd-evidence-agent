@@ -1,0 +1,94 @@
+# WBSO rules used by the rule engine (src/rules/engine.py).
+#
+# Wording is the STARTER wording from CLAUDE.md. None of it has been checked
+# against the RVO manual yet: every rule stays `verified: false` with an empty
+# `source_section` until Phase 5 cites the paragraph it comes from.
+#
+# Each rule lists the flags it can raise. A flag's `name` must match a check
+# function in engine.py. Severity:
+#   high   - left alone, this would make the claim wrong (usually too high)
+#   medium - needs a human look; the claim may be fine
+
+rules:
+  - id: R1
+    wording: Record actual R&D hours per person, per project, per day
+    type: Record-keeping
+    verified: false
+    source_section: ""
+    flags:
+      - name: duplicate_event
+        severity: high
+        description: The same calendar event appears more than once. The draft counts it once.
+      - name: no_supporting_evidence
+        severity: high
+        description: R&D calendar time on a weekend with no commits, jobs, lab bookings or tickets. Drafted as 0.
+      - name: unassigned_time
+        severity: medium
+        description: Part of the day has no evidence tying it to a project. Not counted as R&D.
+
+  - id: R2
+    wording: Record hours within 10 working days
+    type: Timeliness
+    verified: false
+    source_section: ""
+    flags:
+      - name: late_confirmation
+        severity: medium
+        description: The day was confirmed after the 10-working-day deadline, or not at all.
+
+  - id: R3
+    wording: R&D hours must be consistent with leave and sickness records
+    type: Reconciliation
+    verified: false
+    source_section: ""
+    flags:
+      - name: rd_on_leave
+        severity: high
+        description: R&D evidence on a holiday, sick day or public holiday. Drafted as 0.
+
+  - id: R4
+    wording: Only hours on approved WBSO projects count
+    type: Scope
+    verified: false
+    source_section: ""
+    flags:
+      - name: non_wbso_work
+        severity: high
+        description: Work for non-WBSO project P9 that is untagged or tagged as a WBSO project. Drafted as P9.
+
+  - id: R5
+    wording: "Qualifying: technical development or research work within an approved project"
+    type: Qualification
+    verified: false
+    source_section: ""
+    flags:
+      - name: calendar_only_rd
+        severity: medium
+        description: An hour or more of R&D on a project backed only by calendar entries, with no technical evidence that day.
+
+  - id: R6
+    wording: "Non-qualifying examples: general management, hiring, sales, admin, generic training"
+    type: Qualification
+    verified: false
+    source_section: ""
+    flags:
+      - name: non_rd_tagged_rd
+        severity: high
+        description: A non-R&D meeting (hiring, all-hands, sales demo, training, planning) tagged as a WBSO project. Drafted as non-R&D.
+
+  - id: R7
+    wording: Total R&D hours per person-day cannot exceed hours actually worked
+    type: Sanity
+    verified: false
+    source_section: ""
+    flags:
+      - name: evidence_exceeds_contract
+        severity: high
+        description: The evidence adds up to more time than the contracted day. The draft is capped at contracted hours.
+
+  - id: R8
+    wording: Realised hours are reported to RVO by 31 March of the following year
+    type: Reporting
+    verified: false
+    source_section: ""
+    flags: []   # a year-end reporting deadline, not a per-day check

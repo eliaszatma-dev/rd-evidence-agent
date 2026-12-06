@@ -14,3 +14,10 @@ One entry per working session: what was built, what broke, what's next.
 - **Broke:** one test counted Christmas Day as part of the 131 working days. The test was wrong, not the data, and it's fixed.
 - **Next:** Phase 2: draft hours from `data/raw/` only, apply rules R1–R7, score against the truth, Streamlit dashboard.
 - **Sense check (same day):** I looked at 10 random days next to their evidence, and the R&D / non-R&D calls match rules R4–R6. Across the whole dataset there is no evidence on leave or weekend days except planted traps, no overlapping calendar events except planted ones, and all-hands only falls on Mondays. Fixed: R&D share too uniform, odd calendar times, ticket titles losing capitals ("Ecc" → "ECC"), late lunches.
+
+## 2026-12-06 — Phase 2: ledger, rules and dashboard
+- **Built:** drafting from `data/raw` only (`src/ledger/draft.py`), rules R1–R8 in `src/rules/rules.yaml` with a rule engine raising 9 kinds of flag (`src/rules/engine.py`), the scorer (`src/ledger/score.py`) and a Streamlit dashboard (`app/dashboard.py`). `python -m src.ledger` builds everything and prints the scorecard. There are 35 new tests, 46 in total.
+- **Scorecard:** 93.1% of person-days have every bucket within 0.5h, and 98.5% have the WBSO total within 0.5h. All 165 planted traps are caught by the expected rule. No day is over-claimed.
+- **Broke:** (1) The keyword "training" turned "DDR PHY training sequence" into non-R&D, so keywords now match at the start of the title only. (2) Dec 26 (a Saturday and a public holiday) was treated as a day off for everyone. (3) The first attempt at timing-based splitting left too much real work unassigned. (4) The scorer crashed on an empty flag list.
+- **Known limit:** hours sometimes land on the wrong WBSO project (P1 +48h, P3 −74h over the half-year). The total is right.
+- **Next:** your Phase 2 checks (look at five misses, check the dashboard totals), then Phase 3: Supabase and the Slack confirmation loop.

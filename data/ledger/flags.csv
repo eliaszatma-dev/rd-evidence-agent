@@ -1,0 +1,435 @@
+flag_id,person_id,date,rule_id,flag,severity,detail
+F-00001,E06,2026-07-01,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00002,E06,2026-07-22,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00003,E06,2026-07-29,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00004,E06,2026-08-04,R6,non_rd_tagged_rd,high,'Customer demo: evaluation board' tagged P1
+F-00005,E06,2026-08-19,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00006,E06,2026-08-28,R1,unassigned_time,medium,1.75h could not be tied to a project
+F-00007,E06,2026-09-15,R6,non_rd_tagged_rd,high,'Interview: candidate for design team' tagged P1
+F-00008,E06,2026-09-16,R5,calendar_only_rd,medium,4.5h on P1 backed only by calendar entries
+F-00009,E06,2026-10-05,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00010,E06,2026-10-26,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00011,E06,2026-10-26,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00012,E06,2026-11-05,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00013,E06,2026-11-12,R2,late_confirmation,medium,confirmed 2026-12-07; deadline was 2026-11-26
+F-00014,E06,2026-11-24,R6,non_rd_tagged_rd,high,'Training: time management' tagged P1
+F-00015,E06,2026-11-25,R1,duplicate_event,high,'Focus: refresh timing coverage' at 09:15 appears 2 times
+F-00016,E06,2026-11-27,R1,duplicate_event,high,'Design team planning' at 09:15 appears 2 times
+F-00017,E06,2026-11-30,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00018,E06,2026-12-01,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00019,E06,2026-12-04,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00020,E06,2026-12-15,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00021,E06,2026-12-31,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00022,E07,2026-07-01,R2,late_confirmation,medium,not confirmed; deadline was 2026-07-15
+F-00023,E07,2026-07-18,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P1; no commits, jobs, lab bookings or tickets"
+F-00024,E07,2026-07-20,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00025,E07,2026-07-30,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00026,E07,2026-08-23,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P1; no commits, jobs, lab bookings or tickets"
+F-00027,E07,2026-09-01,R6,non_rd_tagged_rd,high,'Training: time management' tagged P1
+F-00028,E07,2026-09-03,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00029,E07,2026-09-04,R7,evidence_exceeds_contract,high,evidence covers 13.1h; contract is 7.2h
+F-00030,E07,2026-09-09,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00031,E07,2026-09-21,R5,calendar_only_rd,medium,1.5h on P2 backed only by calendar entries
+F-00032,E07,2026-09-28,R2,late_confirmation,medium,confirmed 2026-10-26; deadline was 2026-10-12
+F-00033,E07,2026-10-09,R1,duplicate_event,high,'P1 stand-up' at 08:00 appears 2 times
+F-00034,E07,2026-10-15,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00035,E07,2026-10-16,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00036,E07,2026-10-18,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P1; no commits, jobs, lab bookings or tickets"
+F-00037,E07,2026-11-17,R6,non_rd_tagged_rd,high,'All-hands: quarterly update' tagged P1
+F-00038,E07,2026-11-18,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00039,E07,2026-11-25,R5,calendar_only_rd,medium,2h on P2 backed only by calendar entries
+F-00040,E07,2026-11-26,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00041,E07,2026-12-31,R1,duplicate_event,high,'Focus: refresh timing coverage' at 09:15 appears 2 times
+F-00042,E08,2026-07-03,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'P2'
+F-00043,E08,2026-07-16,R1,duplicate_event,high,'P2 stand-up' at 08:30 appears 2 times
+F-00044,E08,2026-07-19,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P2; no commits, jobs, lab bookings or tickets"
+F-00045,E08,2026-07-21,R5,calendar_only_rd,medium,2.25h on P2 backed only by calendar entries
+F-00046,E08,2026-08-05,R6,non_rd_tagged_rd,high,'Training: time management' tagged P2
+F-00047,E08,2026-08-07,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'none'
+F-00048,E08,2026-08-17,R2,late_confirmation,medium,confirmed 2026-09-14; deadline was 2026-08-31
+F-00049,E08,2026-08-31,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00050,E08,2026-09-01,R7,evidence_exceeds_contract,high,evidence covers 13.0h; contract is 8h
+F-00051,E08,2026-09-07,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00052,E08,2026-09-09,R1,unassigned_time,medium,3.75h could not be tied to a project
+F-00053,E08,2026-09-21,R6,non_rd_tagged_rd,high,'Interview: candidate for design team' tagged P2
+F-00054,E08,2026-09-25,R5,calendar_only_rd,medium,2h on P1 backed only by calendar entries
+F-00055,E08,2026-10-08,R7,evidence_exceeds_contract,high,evidence covers 14.8h; contract is 8h
+F-00056,E08,2026-11-04,R5,calendar_only_rd,medium,3h on P1 backed only by calendar entries
+F-00057,E08,2026-11-08,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P2; no commits, jobs, lab bookings or tickets"
+F-00058,E08,2026-11-10,R4,non_wbso_work,high,'Demo prep: benchmark slides for customer' is P9 work but tagged 'none'
+F-00059,E08,2026-11-11,R1,duplicate_event,high,'Design review: auto-vectoriser tests' at 15:30 appears 2 times
+F-00060,E08,2026-11-13,R7,evidence_exceeds_contract,high,evidence covers 12.9h; contract is 8h
+F-00061,E08,2026-11-19,R1,unassigned_time,medium,4.25h could not be tied to a project
+F-00062,E08,2026-11-19,R5,calendar_only_rd,medium,3.25h on P2 backed only by calendar entries
+F-00063,E08,2026-11-24,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00064,E08,2026-12-01,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00065,E08,2026-12-22,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00066,E09,2026-07-20,R6,non_rd_tagged_rd,high,'Interview: candidate for design team' tagged P3
+F-00067,E09,2026-07-24,R1,unassigned_time,medium,2.9h could not be tied to a project
+F-00068,E09,2026-08-17,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00069,E09,2026-08-21,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00070,E09,2026-09-05,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P3; no commits, jobs, lab bookings or tickets"
+F-00071,E09,2026-10-01,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00072,E09,2026-10-12,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00073,E09,2026-10-12,R2,late_confirmation,medium,confirmed 2026-10-30; deadline was 2026-10-26
+F-00074,E09,2026-10-19,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00075,E09,2026-10-19,R4,non_wbso_work,high,'Demo prep: benchmark slides for customer' is P9 work but tagged 'none'
+F-00076,E09,2026-10-19,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00077,E09,2026-11-02,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00078,E09,2026-11-05,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00079,E09,2026-11-09,R4,non_wbso_work,high,'Demo prep: demo script' is P9 work but tagged 'P3'
+F-00080,E09,2026-11-16,R5,calendar_only_rd,medium,2h on P1 backed only by calendar entries
+F-00081,E09,2026-11-23,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00082,E09,2026-12-03,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00083,E09,2026-12-03,R6,non_rd_tagged_rd,high,'Customer demo: evaluation board' tagged P3
+F-00084,E09,2026-12-04,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00085,E09,2026-12-21,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00086,E09,2026-12-22,R1,duplicate_event,high,'Focus: ECC error injection' at 10:15 appears 2 times
+F-00087,E09,2026-12-29,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00088,E10,2026-07-20,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00089,E10,2026-07-30,R5,calendar_only_rd,medium,2.5h on P3 backed only by calendar entries
+F-00090,E10,2026-08-02,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P1; no commits, jobs, lab bookings or tickets"
+F-00091,E10,2026-08-03,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00092,E10,2026-08-21,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00093,E10,2026-08-28,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00094,E10,2026-09-17,R3,rd_on_leave,high,sick day with 1 R&D evidence item(s)
+F-00095,E10,2026-10-12,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00096,E10,2026-10-16,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00097,E10,2026-10-20,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00098,E10,2026-10-30,R6,non_rd_tagged_rd,high,'Interview: candidate for design team' tagged P1
+F-00099,E10,2026-11-06,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'P1'
+F-00100,E10,2026-12-05,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P1; no commits, jobs, lab bookings or tickets"
+F-00101,E10,2026-12-09,R5,calendar_only_rd,medium,1.5h on P3 backed only by calendar entries
+F-00102,E10,2026-12-10,R6,non_rd_tagged_rd,high,'Customer demo: evaluation board' tagged P1
+F-00103,E10,2026-12-22,R6,non_rd_tagged_rd,high,'Training: time management' tagged P1
+F-00104,E11,2026-07-01,R5,calendar_only_rd,medium,1.75h on P2 backed only by calendar entries
+F-00105,E11,2026-07-03,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00106,E11,2026-07-06,R1,unassigned_time,medium,3h could not be tied to a project
+F-00107,E11,2026-07-08,R2,late_confirmation,medium,not confirmed; deadline was 2026-07-22
+F-00108,E11,2026-08-11,R1,unassigned_time,medium,2.75h could not be tied to a project
+F-00109,E11,2026-08-13,R1,duplicate_event,high,'P1 stand-up' at 08:30 appears 2 times
+F-00110,E11,2026-09-04,R7,evidence_exceeds_contract,high,evidence covers 14.8h; contract is 8h
+F-00111,E11,2026-09-29,R5,calendar_only_rd,medium,1.25h on P1 backed only by calendar entries
+F-00112,E11,2026-09-30,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00113,E11,2026-10-04,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P1; no commits, jobs, lab bookings or tickets"
+F-00114,E11,2026-10-12,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00115,E11,2026-10-12,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00116,E11,2026-10-22,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00117,E11,2026-10-29,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00118,E11,2026-11-11,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00119,E11,2026-11-12,R6,non_rd_tagged_rd,high,'Interview: candidate for verification team' tagged P1
+F-00120,E11,2026-11-18,R6,non_rd_tagged_rd,high,'Interview: candidate for verification team' tagged P1
+F-00121,E11,2026-12-07,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00122,E11,2026-12-11,R1,unassigned_time,medium,2.75h could not be tied to a project
+F-00123,E11,2026-12-18,R4,non_wbso_work,high,'Demo prep: benchmark slides for customer' is P9 work but tagged 'P1'
+F-00124,E11,2026-12-28,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00125,E12,2026-07-15,R1,duplicate_event,high,'P1 stand-up' at 09:00 appears 2 times
+F-00126,E12,2026-07-27,R1,unassigned_time,medium,1.25h could not be tied to a project
+F-00127,E12,2026-08-06,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00128,E12,2026-08-08,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P1; no commits, jobs, lab bookings or tickets"
+F-00129,E12,2026-09-01,R5,calendar_only_rd,medium,2.5h on P3 backed only by calendar entries
+F-00130,E12,2026-09-04,R7,evidence_exceeds_contract,high,evidence covers 13.8h; contract is 8h
+F-00131,E12,2026-09-11,R4,non_wbso_work,high,'Demo prep: demo script' is P9 work but tagged 'P1'
+F-00132,E12,2026-09-15,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00133,E12,2026-09-16,R1,duplicate_event,high,'Focus: ECC error injection' at 09:15 appears 2 times
+F-00134,E12,2026-09-28,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00135,E12,2026-10-09,R1,duplicate_event,high,'P1 stand-up' at 09:00 appears 2 times
+F-00136,E12,2026-10-12,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00137,E12,2026-10-15,R6,non_rd_tagged_rd,high,'Customer demo: evaluation board' tagged P1
+F-00138,E12,2026-11-04,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00139,E12,2026-11-05,R2,late_confirmation,medium,not confirmed; deadline was 2026-11-19
+F-00140,E12,2026-11-18,R1,duplicate_event,high,'P1 stand-up' at 09:00 appears 2 times
+F-00141,E12,2026-11-27,R7,evidence_exceeds_contract,high,evidence covers 16.2h; contract is 8h
+F-00142,E12,2026-12-15,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00143,E12,2026-12-17,R1,unassigned_time,medium,5.25h could not be tied to a project
+F-00144,E12,2026-12-22,R1,unassigned_time,medium,6.75h could not be tied to a project
+F-00145,E13,2026-07-07,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00146,E13,2026-08-07,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00147,E13,2026-08-10,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00148,E13,2026-08-19,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00149,E13,2026-08-31,R5,calendar_only_rd,medium,3h on P2 backed only by calendar entries
+F-00150,E13,2026-09-11,R4,non_wbso_work,high,'Demo prep: benchmark slides for customer' is P9 work but tagged 'none'
+F-00151,E13,2026-09-20,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P1; no commits, jobs, lab bookings or tickets"
+F-00152,E13,2026-09-23,R5,calendar_only_rd,medium,1.25h on P1 backed only by calendar entries
+F-00153,E13,2026-09-29,R2,late_confirmation,medium,not confirmed; deadline was 2026-10-13
+F-00154,E13,2026-09-30,R1,unassigned_time,medium,3.15h could not be tied to a project
+F-00155,E13,2026-10-01,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00156,E13,2026-10-05,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00157,E13,2026-10-21,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00158,E13,2026-10-25,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P1; no commits, jobs, lab bookings or tickets"
+F-00159,E13,2026-11-18,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00160,E13,2026-11-23,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00161,E13,2026-11-30,R1,duplicate_event,high,'Focus: memory controller assertions' at 09:15 appears 2 times
+F-00162,E13,2026-12-08,R7,evidence_exceeds_contract,high,evidence covers 10.9h; contract is 6.4h
+F-00163,E13,2026-12-14,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00164,E13,2026-12-15,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00165,E13,2026-12-22,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00166,E14,2026-07-01,R1,unassigned_time,medium,0.45h could not be tied to a project
+F-00167,E14,2026-07-09,R1,duplicate_event,high,'1:1 with manager' at 14:45 appears 2 times
+F-00168,E14,2026-07-14,R1,unassigned_time,medium,0.45h could not be tied to a project
+F-00169,E14,2026-07-14,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00170,E14,2026-07-15,R1,unassigned_time,medium,0.45h could not be tied to a project
+F-00171,E14,2026-08-05,R1,duplicate_event,high,'P1 stand-up' at 08:45 appears 2 times
+F-00172,E14,2026-08-07,R1,unassigned_time,medium,0.45h could not be tied to a project
+F-00173,E14,2026-08-21,R2,late_confirmation,medium,not confirmed; deadline was 2026-09-04
+F-00174,E14,2026-08-31,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00175,E14,2026-09-09,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00176,E14,2026-09-15,R1,duplicate_event,high,'P1 stand-up' at 08:45 appears 2 times
+F-00177,E14,2026-09-16,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00178,E14,2026-09-21,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00179,E14,2026-09-22,R1,unassigned_time,medium,0.45h could not be tied to a project
+F-00180,E14,2026-10-13,R5,calendar_only_rd,medium,2.5h on P3 backed only by calendar entries
+F-00181,E14,2026-11-18,R1,unassigned_time,medium,0.45h could not be tied to a project
+F-00182,E14,2026-11-25,R1,unassigned_time,medium,0.45h could not be tied to a project
+F-00183,E14,2026-11-25,R4,non_wbso_work,high,'Demo prep: demo script' is P9 work but tagged 'P1'
+F-00184,E14,2026-12-04,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00185,E14,2026-12-11,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00186,E14,2026-12-17,R7,evidence_exceeds_contract,high,evidence covers 14.2h; contract is 7.2h
+F-00187,E15,2026-08-06,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00188,E15,2026-08-28,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00189,E15,2026-09-11,R2,late_confirmation,medium,confirmed 2026-10-05; deadline was 2026-09-25
+F-00190,E15,2026-09-25,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00191,E15,2026-09-29,R7,evidence_exceeds_contract,high,evidence covers 12.8h; contract is 8h
+F-00192,E15,2026-10-02,R5,calendar_only_rd,medium,1.25h on P2 backed only by calendar entries
+F-00193,E15,2026-10-21,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00194,E15,2026-11-04,R6,non_rd_tagged_rd,high,'Training: time management' tagged P1
+F-00195,E15,2026-11-20,R1,unassigned_time,medium,3.25h could not be tied to a project
+F-00196,E15,2026-12-01,R2,late_confirmation,medium,confirmed 2026-12-16; deadline was 2026-12-15
+F-00197,E15,2026-12-11,R7,evidence_exceeds_contract,high,evidence covers 12.9h; contract is 8h
+F-00198,E16,2026-10-02,R4,non_wbso_work,high,'Demo prep: benchmark slides for customer' is P9 work but tagged 'P2'
+F-00199,E16,2026-10-09,R2,late_confirmation,medium,not confirmed; deadline was 2026-10-23
+F-00200,E16,2026-11-17,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00201,E16,2026-11-19,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00202,E16,2026-11-25,R1,duplicate_event,high,'Compiler team planning' at 10:00 appears 2 times
+F-00203,E16,2026-12-11,R2,late_confirmation,medium,confirmed 2027-01-08; deadline was 2026-12-28
+F-00204,E17,2026-07-03,R4,non_wbso_work,high,'Demo prep: demo script' is P9 work but tagged 'P2'
+F-00205,E17,2026-07-06,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00206,E17,2026-07-17,R1,duplicate_event,high,'P2 stand-up' at 08:30 appears 2 times
+F-00207,E17,2026-08-11,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00208,E17,2026-08-18,R2,late_confirmation,medium,not confirmed; deadline was 2026-09-01
+F-00209,E17,2026-08-26,R2,late_confirmation,medium,confirmed 2026-09-18; deadline was 2026-09-09
+F-00210,E17,2026-09-01,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00211,E17,2026-09-11,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00212,E17,2026-09-15,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00213,E17,2026-10-09,R2,late_confirmation,medium,not confirmed; deadline was 2026-10-23
+F-00214,E17,2026-10-16,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00215,E17,2026-10-21,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'none'
+F-00216,E17,2026-10-30,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'none'
+F-00217,E17,2026-11-27,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00218,E17,2026-12-16,R6,non_rd_tagged_rd,high,'Customer demo: evaluation board' tagged P2
+F-00219,E17,2026-12-17,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00220,E17,2026-12-28,R4,non_wbso_work,high,'Demo prep: demo script' is P9 work but tagged 'P2'
+F-00221,E18,2026-07-15,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00222,E18,2026-08-12,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00223,E18,2026-08-24,R7,evidence_exceeds_contract,high,evidence covers 12.5h; contract is 6.4h
+F-00224,E18,2026-08-28,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00225,E18,2026-09-03,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00226,E18,2026-09-15,R7,evidence_exceeds_contract,high,evidence covers 14.4h; contract is 6.4h
+F-00227,E18,2026-09-24,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00228,E18,2026-10-02,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00229,E18,2026-10-06,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00230,E18,2026-10-14,R6,non_rd_tagged_rd,high,'All-hands: quarterly update' tagged P2
+F-00231,E18,2026-10-19,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00232,E18,2026-10-24,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P2; no commits, jobs, lab bookings or tickets"
+F-00233,E18,2026-10-30,R4,non_wbso_work,high,'Demo prep: benchmark slides for customer' is P9 work but tagged 'P2'
+F-00234,E18,2026-11-27,R4,non_wbso_work,high,'Demo prep: demo script' is P9 work but tagged 'none'
+F-00235,E18,2026-12-02,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00236,E18,2026-12-09,R7,evidence_exceeds_contract,high,evidence covers 11.9h; contract is 6.4h
+F-00237,E18,2026-12-22,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00238,E19,2026-07-05,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P2; no commits, jobs, lab bookings or tickets"
+F-00239,E19,2026-07-08,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00240,E19,2026-07-23,R7,evidence_exceeds_contract,high,evidence covers 16.5h; contract is 7.2h
+F-00241,E19,2026-07-25,R1,no_supporting_evidence,high,"1 weekend calendar block(s) tagged P2; no commits, jobs, lab bookings or tickets"
+F-00242,E19,2026-07-27,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00243,E19,2026-08-07,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00244,E19,2026-09-07,R6,non_rd_tagged_rd,high,'Training: time management' tagged P2
+F-00245,E19,2026-09-25,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00246,E19,2026-10-05,R3,rd_on_leave,high,sick day with 2 R&D evidence item(s)
+F-00247,E19,2026-11-18,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00248,E19,2026-11-25,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00249,E19,2026-12-01,R2,late_confirmation,medium,confirmed 2026-12-22; deadline was 2026-12-15
+F-00250,E19,2026-12-03,R4,non_wbso_work,high,'Demo prep: benchmark slides for customer' is P9 work but tagged 'none'
+F-00251,E19,2026-12-07,R6,non_rd_tagged_rd,high,'Interview: candidate for compiler team' tagged P2
+F-00252,E19,2026-12-09,R1,duplicate_event,high,'P2 stand-up' at 08:00 appears 2 times
+F-00253,E19,2026-12-11,R5,calendar_only_rd,medium,1.25h on P2 backed only by calendar entries
+F-00254,E19,2026-12-21,R2,late_confirmation,medium,not confirmed; deadline was 2027-01-06
+F-00255,E20,2026-07-13,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00256,E20,2026-08-31,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'none'
+F-00257,E20,2026-09-02,R6,non_rd_tagged_rd,high,'All-hands: quarterly update' tagged P2
+F-00258,E20,2026-09-16,R2,late_confirmation,medium,confirmed 2026-10-06; deadline was 2026-09-30
+F-00259,E20,2026-10-09,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00260,E20,2026-10-19,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00261,E20,2026-10-28,R1,duplicate_event,high,'Focus: SIMD intrinsics lowering' at 14:30 appears 2 times
+F-00262,E20,2026-11-02,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00263,E20,2026-11-02,R7,evidence_exceeds_contract,high,evidence covers 16.0h; contract is 8h
+F-00264,E21,2026-07-03,R1,unassigned_time,medium,3.25h could not be tied to a project
+F-00265,E21,2026-07-09,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00266,E21,2026-07-09,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00267,E21,2026-07-13,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00268,E21,2026-07-13,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00269,E21,2026-07-15,R1,unassigned_time,medium,3.25h could not be tied to a project
+F-00270,E21,2026-07-20,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00271,E21,2026-07-20,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00272,E21,2026-07-27,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00273,E21,2026-07-28,R1,unassigned_time,medium,1.25h could not be tied to a project
+F-00274,E21,2026-07-28,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'none'
+F-00275,E21,2026-08-28,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00276,E21,2026-09-09,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00277,E21,2026-09-11,R6,non_rd_tagged_rd,high,'All-hands: quarterly update' tagged P3
+F-00278,E21,2026-09-14,R1,unassigned_time,medium,1.25h could not be tied to a project
+F-00279,E21,2026-09-17,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00280,E21,2026-09-24,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00281,E21,2026-10-07,R1,unassigned_time,medium,3h could not be tied to a project
+F-00282,E21,2026-10-07,R5,calendar_only_rd,medium,1h on P3 backed only by calendar entries
+F-00283,E21,2026-10-16,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00284,E21,2026-10-23,R1,unassigned_time,medium,1.75h could not be tied to a project
+F-00285,E21,2026-10-23,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'none'
+F-00286,E21,2026-10-30,R1,duplicate_event,high,'Focus: interposer stress model' at 11:15 appears 2 times
+F-00287,E21,2026-10-30,R1,unassigned_time,medium,2.75h could not be tied to a project
+F-00288,E21,2026-11-03,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00289,E21,2026-11-13,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00290,E21,2026-11-20,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00291,E21,2026-11-23,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00292,E21,2026-11-23,R2,late_confirmation,medium,not confirmed; deadline was 2026-12-07
+F-00293,E21,2026-11-26,R1,duplicate_event,high,'P3 stand-up' at 09:00 appears 2 times
+F-00294,E21,2026-12-09,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00295,E21,2026-12-15,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00296,E21,2026-12-21,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00297,E21,2026-12-22,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00298,E21,2026-12-28,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00299,E22,2026-07-29,R1,unassigned_time,medium,1.7h could not be tied to a project
+F-00300,E22,2026-07-29,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00301,E22,2026-08-06,R1,duplicate_event,high,'Focus: thermal via layout' at 12:15 appears 2 times
+F-00302,E22,2026-08-06,R1,unassigned_time,medium,1.45h could not be tied to a project
+F-00303,E22,2026-08-07,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00304,E22,2026-08-11,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00305,E22,2026-08-12,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00306,E22,2026-08-19,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00307,E22,2026-08-21,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00308,E22,2026-08-25,R1,unassigned_time,medium,2.2h could not be tied to a project
+F-00309,E22,2026-08-31,R1,unassigned_time,medium,0.7h could not be tied to a project
+F-00310,E22,2026-09-07,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00311,E22,2026-09-09,R1,unassigned_time,medium,5.45h could not be tied to a project
+F-00312,E22,2026-09-09,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00313,E22,2026-09-11,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00314,E22,2026-09-21,R4,non_wbso_work,high,'Demo prep: benchmark slides for customer' is P9 work but tagged 'none'
+F-00315,E22,2026-09-23,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00316,E22,2026-09-25,R7,evidence_exceeds_contract,high,evidence covers 13.7h; contract is 7.2h
+F-00317,E22,2026-10-06,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00318,E22,2026-10-07,R1,duplicate_event,high,'Focus: die-attach thermal model' at 14:15 appears 2 times
+F-00319,E22,2026-10-09,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00320,E22,2026-10-14,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'P3'
+F-00321,E22,2026-10-15,R1,unassigned_time,medium,2.2h could not be tied to a project
+F-00322,E22,2026-10-22,R1,unassigned_time,medium,1.45h could not be tied to a project
+F-00323,E22,2026-10-26,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00324,E22,2026-10-28,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00325,E22,2026-11-09,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00326,E22,2026-11-10,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00327,E22,2026-11-11,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00328,E22,2026-11-17,R1,unassigned_time,medium,2.45h could not be tied to a project
+F-00329,E22,2026-11-20,R7,evidence_exceeds_contract,high,evidence covers 14.1h; contract is 7.2h
+F-00330,E22,2026-11-23,R1,unassigned_time,medium,3.2h could not be tied to a project
+F-00331,E22,2026-11-25,R1,unassigned_time,medium,1.7h could not be tied to a project
+F-00332,E22,2026-11-25,R6,non_rd_tagged_rd,high,'Interview: candidate for packaging team' tagged P3
+F-00333,E22,2026-11-30,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00334,E22,2026-12-08,R1,unassigned_time,medium,2.5h could not be tied to a project
+F-00335,E22,2026-12-11,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00336,E22,2026-12-22,R1,unassigned_time,medium,0.2h could not be tied to a project
+F-00337,E22,2026-12-31,R6,non_rd_tagged_rd,high,'Customer demo: evaluation board' tagged P3
+F-00338,E23,2026-07-10,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00339,E23,2026-07-16,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00340,E23,2026-07-23,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00341,E23,2026-07-24,R1,unassigned_time,medium,1.75h could not be tied to a project
+F-00342,E23,2026-07-29,R6,non_rd_tagged_rd,high,'Customer demo: evaluation board' tagged P3
+F-00343,E23,2026-08-04,R1,unassigned_time,medium,4.25h could not be tied to a project
+F-00344,E23,2026-08-06,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00345,E23,2026-08-26,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00346,E23,2026-09-01,R1,unassigned_time,medium,2h could not be tied to a project
+F-00347,E23,2026-09-04,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00348,E23,2026-09-08,R6,non_rd_tagged_rd,high,'Interview: candidate for packaging team' tagged P3
+F-00349,E23,2026-09-09,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00350,E23,2026-09-21,R5,calendar_only_rd,medium,2.5h on P2 backed only by calendar entries
+F-00351,E23,2026-09-22,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00352,E23,2026-09-23,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00353,E23,2026-09-25,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00354,E23,2026-09-30,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00355,E23,2026-10-05,R1,unassigned_time,medium,3h could not be tied to a project
+F-00356,E23,2026-10-05,R2,late_confirmation,medium,not confirmed; deadline was 2026-10-19
+F-00357,E23,2026-10-08,R1,unassigned_time,medium,3.25h could not be tied to a project
+F-00358,E23,2026-10-28,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00359,E23,2026-11-02,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00360,E23,2026-11-12,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00361,E23,2026-11-12,R6,non_rd_tagged_rd,high,'All-hands: quarterly update' tagged P3
+F-00362,E23,2026-11-13,R5,calendar_only_rd,medium,1h on P2 backed only by calendar entries
+F-00363,E23,2026-11-18,R1,unassigned_time,medium,1.25h could not be tied to a project
+F-00364,E23,2026-11-27,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00365,E23,2026-12-04,R1,unassigned_time,medium,1.5h could not be tied to a project
+F-00366,E23,2026-12-07,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00367,E23,2026-12-10,R6,non_rd_tagged_rd,high,'Interview: candidate for packaging team' tagged P3
+F-00368,E23,2026-12-16,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00369,E23,2026-12-23,R1,unassigned_time,medium,0.25h could not be tied to a project
+F-00370,E23,2026-12-29,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00371,E24,2026-07-14,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00372,E24,2026-07-15,R1,unassigned_time,medium,2.15h could not be tied to a project
+F-00373,E24,2026-07-20,R1,unassigned_time,medium,2.4h could not be tied to a project
+F-00374,E24,2026-07-20,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00375,E24,2026-07-21,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00376,E24,2026-07-27,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00377,E24,2026-07-29,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00378,E24,2026-07-31,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00379,E24,2026-08-05,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00380,E24,2026-08-10,R1,unassigned_time,medium,2.4h could not be tied to a project
+F-00381,E24,2026-08-24,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00382,E24,2026-09-03,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00383,E24,2026-09-08,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00384,E24,2026-09-10,R1,unassigned_time,medium,3.65h could not be tied to a project
+F-00385,E24,2026-09-15,R2,late_confirmation,medium,not confirmed; deadline was 2026-09-29
+F-00386,E24,2026-09-17,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00387,E24,2026-09-24,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00388,E24,2026-09-28,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00389,E24,2026-09-29,R1,duplicate_event,high,'P3 stand-up' at 09:00 appears 2 times
+F-00390,E24,2026-09-29,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00391,E24,2026-10-01,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00392,E24,2026-10-02,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00393,E24,2026-10-06,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00394,E24,2026-10-07,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00395,E24,2026-10-09,R4,non_wbso_work,high,'Demo prep: benchmark slides for customer' is P9 work but tagged 'none'
+F-00396,E24,2026-10-16,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00397,E24,2026-10-20,R1,unassigned_time,medium,2.9h could not be tied to a project
+F-00398,E24,2026-10-21,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00399,E24,2026-10-26,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00400,E24,2026-10-27,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00401,E24,2026-10-30,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00402,E24,2026-11-02,R1,unassigned_time,medium,1.4h could not be tied to a project
+F-00403,E24,2026-11-02,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00404,E24,2026-11-04,R2,late_confirmation,medium,confirmed 2026-11-23; deadline was 2026-11-18
+F-00405,E24,2026-11-17,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00406,E24,2026-11-18,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00407,E24,2026-11-19,R1,unassigned_time,medium,3.4h could not be tied to a project
+F-00408,E24,2026-12-03,R1,unassigned_time,medium,3.15h could not be tied to a project
+F-00409,E24,2026-12-08,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00410,E24,2026-12-11,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00411,E24,2026-12-15,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00412,E24,2026-12-21,R1,unassigned_time,medium,0.15h could not be tied to a project
+F-00413,E24,2026-12-23,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00414,E24,2026-12-24,R1,unassigned_time,medium,0.4h could not be tied to a project
+F-00415,E24,2026-12-30,R3,rd_on_leave,high,holiday day with 1 R&D evidence item(s)
+F-00416,E25,2026-07-08,R1,unassigned_time,medium,3h could not be tied to a project
+F-00417,E25,2026-07-16,R7,evidence_exceeds_contract,high,evidence covers 14.6h; contract is 8h
+F-00418,E25,2026-07-21,R5,calendar_only_rd,medium,3.25h on P3 backed only by calendar entries
+F-00419,E25,2026-08-31,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00420,E25,2026-09-18,R4,non_wbso_work,high,'Demo prep: customer demo board setup' is P9 work but tagged 'none'
+F-00421,E25,2026-09-18,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00422,E25,2026-09-22,R1,unassigned_time,medium,3h could not be tied to a project
+F-00423,E25,2026-11-02,R1,unassigned_time,medium,2h could not be tied to a project
+F-00424,E25,2026-11-04,R6,non_rd_tagged_rd,high,'Training: time management' tagged P3
+F-00425,E25,2026-11-06,R6,non_rd_tagged_rd,high,'Interview: candidate for packaging team' tagged P3
+F-00426,E25,2026-11-12,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)
+F-00427,E25,2026-11-17,R1,unassigned_time,medium,4.25h could not be tied to a project
+F-00428,E25,2026-11-18,R7,evidence_exceeds_contract,high,evidence covers 16.7h; contract is 8h
+F-00429,E25,2026-11-23,R2,late_confirmation,medium,confirmed 2026-12-17; deadline was 2026-12-07
+F-00430,E25,2026-11-25,R5,calendar_only_rd,medium,1h on P1 backed only by calendar entries
+F-00431,E25,2026-12-02,R2,late_confirmation,medium,not confirmed; deadline was 2026-12-16
+F-00432,E25,2026-12-07,R5,calendar_only_rd,medium,3h on P1 backed only by calendar entries
+F-00433,E25,2026-12-14,R5,calendar_only_rd,medium,1.5h on P1 backed only by calendar entries
+F-00434,E25,2026-12-29,R3,rd_on_leave,high,holiday day with 2 R&D evidence item(s)

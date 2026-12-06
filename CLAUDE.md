@@ -32,7 +32,7 @@ This is a portfolio project. It runs on a **fictional company** only.
 
 - Python 3.13, virtual environment in `.venv`, dependencies in `requirements.txt`
 - pandas, pydantic, pytest
-- Storage: local files + DuckDB for phases 1–2; Supabase (Postgres) from phase 3, when Slack and n8n need a shared database
+- Storage: local CSV files for phases 1–2 (DuckDB skipped, see DECISIONS.md); Supabase (Postgres) from phase 3, when Slack and n8n need a shared database
 - Dashboard: Streamlit
 - LLM: Anthropic API via the `anthropic` package. Model name comes from `.env` (`LLM_MODEL`), default a small, cheap model. Evaluate on samples, not the full dataset, to control cost.
 - Later phases: Slack app (confirmations), n8n (nightly schedule), Supabase

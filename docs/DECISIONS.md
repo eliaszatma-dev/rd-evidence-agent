@@ -64,3 +64,33 @@ Design choices for the R&D Evidence Agent. Each entry: the decision, the options
 ### 2026-12-06 — Realism tweaks after a sense check
 - **Decision:** Leads and seniors get extra non-R&D time (team planning and more hiring interviews). People differ in how much admin they do. Odd minutes from 6.4h and 7.2h days go into an end-of-day admin slot, so every calendar time is a whole quarter-hour. Lunch moves earlier instead of falling after a long block.
 - **Why:** the first run gave every engineer almost the same R&D share (89–92%), which doesn't look like a real team. It also had calendar times like 15:54. The R&D share now ranges from 79% (senior design engineer) to 92%.
+
+### 2026-12-06 — Phase 2: CSV files, not DuckDB
+- **Decision:** The ledger is four CSVs in `data/ledger/`: days, lines, evidence and flags. DuckDB is skipped, and Phase 3 moves straight to Supabase.
+- **Options considered:** a DuckDB file, as CLAUDE.md originally said.
+- **Why:** at about 35,000 rows, pandas reads everything in under a second, and CSVs open in Excel and on GitHub. DuckDB would add a step without changing any result.
+
+### 2026-12-06 — How a day is drafted (rules only, no AI)
+- **Decision:** Calendar events are bucketed by title first, then by tag. Lab bookings count as project blocks. 30 minutes a day is assumed admin (non-R&D). The rest of the contracted day is split across projects in proportion to how much free time sits nearest to each project's commits, ticket moves and sim jobs. With no such evidence, the rest stays `unassigned`, which is not R&D.
+- **Options considered:**
+  - (a) Split by the *number* of commits, jobs and tickets per project. This got 89.6% of days right, but two P2 commits counted the same as two P1 commits regardless of time.
+  - (b) Give each project only the minutes nearest its evidence and leave everything else unassigned. This got 85.3%, because real work at the start and end of the day fell outside the evidence window.
+  - (c) Use (b)'s timing only to set the proportions. **Chosen: 93.1%.**
+- **Why:** (c) is the most accurate of the three and still deterministic and explainable. Every line's `basis` column says where its hours came from.
+
+### 2026-12-06 — Match meeting types on how the title starts, not on any word
+- **Decision:** A title is non-R&D only if it *starts* with a meeting type ("Training:", "Interview", "All-hands", "1:1", "Customer demo", "… team planning").
+- **Why:** the first version matched "training" anywhere, so "Focus: DDR PHY training sequence", which is real R&D, became non-R&D, and 176 false flags appeared. Keyword rules are brittle. Phase 5 (rules lookup) is where an AI model can judge free-text titles. A test now guards against this case.
+
+### 2026-12-06 — Which flag catches which trap, and the as-of date
+- **Decision:** Each trap type has one expected flag (see `TRAP_FLAG` in `src/ledger/score.py`). A trap counts as caught only if that flag is raised on that exact person-day. Lateness (R2) is judged as of 31 Jan 2027, after every deadline in the period.
+- **Why:** catching a trap by accident with an unrelated flag shouldn't count. The as-of date treats the half-year as closed, which is how finance would review it.
+
+### 2026-12-06 — What "never inflate" means in the tests
+- **Decision:** Three guards are tested. No person-day's WBSO total may be drafted more than 0.5h above the truth. The period's WBSO total may never exceed the truth. No single project may be more than 2% above its true total.
+- **Options considered:** require every project to be at or below the truth.
+- **Why:** rules-only drafting sometimes puts hours on the wrong WBSO project when an engineer works on two in one day. The total stays right (14,901h drafted vs 14,903h true), but P1 ends up +48h and P3 −74h. The scorecard reports this openly as "project-days drafted more than 0.5h above the truth". Requiring every project to be at or below the truth would just make the test flaky. The real fix is better attribution in a later phase.
+
+### 2026-12-06 — Flags that fire on days without a planted trap
+- **Decision:** `unassigned_time` (R1) and `calendar_only_rd` (R5) are kept even though they fire on ordinary days (156 and 97 days).
+- **Why:** they're not false alarms. They mark days where the evidence really is thin. A human should look, and the draft deliberately doesn't guess.
