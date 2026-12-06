@@ -13,3 +13,4 @@ One entry per working session: what was built, what broke, what's next.
 - **Numbers:** 25 people (20 R&D), 131 working days, 3,275 working person-days, 165 traps (5.0%) across 7 types.
 - **Broke:** one test counted Christmas Day as part of the 131 working days. The test was wrong, not the data, and it's fixed.
 - **Next:** Phase 2: draft hours from `data/raw/` only, apply rules R1–R7, score against the truth, Streamlit dashboard.
+- **Sense check (same day):** I looked at 10 random days next to their evidence, and the R&D / non-R&D calls match rules R4–R6. Across the whole dataset there is no evidence on leave or weekend days except planted traps, no overlapping calendar events except planted ones, and all-hands only falls on Mondays. Fixed: R&D share too uniform, odd calendar times, ticket titles losing capitals ("Ecc" → "ECC"), late lunches.

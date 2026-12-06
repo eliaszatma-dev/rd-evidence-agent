@@ -68,6 +68,8 @@ def people_records() -> list[dict]:
         p["daily_minutes"] = p["contracted_hours_week"] * 60 // 5
         p["start_time"] = START_TIMES[i % len(START_TIMES)]
         p["one_on_one_weekday"] = i % 5
+        p["is_lead"] = p["role"].startswith(("Lead", "Senior"))
+        p["admin_choices"] = [[15, 30], [30, 45], [15, 30, 45]][i % 3]  # some people do more admin
     return people
 
 
@@ -119,7 +121,7 @@ class Builder:
         key = (pid, project)
         t = self.open_tickets.get(key)
         if t is None:
-            t = {"id": self.next_id("HEL", 4), "title": topic.capitalize(), "status": "todo"}
+            t = {"id": self.next_id("HEL", 4), "title": topic[0].upper() + topic[1:], "status": "todo"}
             self.open_tickets[key] = t
         new = flow[flow.index(t["status"]) + 1]
         self.rows["tickets"].append({
@@ -216,10 +218,12 @@ class Builder:
             if p["does_p9"] and rng.random() < 0.12:
                 rest.append(item(rng.choice([60, 90, 120]), "P9", "P9 demo prep",
                                  f"Demo prep: {rng.choice(C.TOPICS['P9'])}", 4, "P9"))
+            odd = p["daily_minutes"] % 15
             used = sum(x["minutes"] for x in first + rest)
-            rest.append(item(p["daily_minutes"] - used, "non_rd", "desk work", kind="admin"))
+            rest.append(item(p["daily_minutes"] - used - odd, "non_rd", "desk work", kind="admin"))
             rng.shuffle(rest)
-            return first + rest, None
+            tail = [item(odd, "non_rd", "desk work", kind="admin")] if odd else []
+            return first + rest + tail, None
 
         # --- R&D engineer
         if d.weekday() != 0:
@@ -234,7 +238,10 @@ class Builder:
         if rng.random() < 0.05:
             rest.append(item(rng.choice([60, 120]), "non_rd", "generic training",
                              rng.choice(GENERIC_TRAININGS), rng.randint(8, 15), "", optional=True))
-        if rng.random() < 0.04:
+        if p["is_lead"] and rng.random() < 0.5:
+            rest.append(item(60, "non_rd", "team planning", f"{team.capitalize()} team planning",
+                             5, "", optional=True))
+        if rng.random() < (0.12 if p["is_lead"] else 0.04):
             rest.append(item(60, "non_rd", "hiring interview", f"Interview: candidate for {team} team",
                              3, "", optional=True))
         if p["does_p9"] and rng.random() < 0.06:
@@ -252,13 +259,16 @@ class Builder:
                              f"Demo prep: {rng.choice(C.TOPICS['P9'])}", 4, tag))
             detail = f"P9 demo prep {'tagged ' + main if tag else 'with no project tag'}; P9 is not WBSO"
 
-        rest.append(item(rng.choice([15, 30]), "non_rd", "email/admin", kind="admin"))
+        # Admin also absorbs the odd minutes of 6.4h/7.2h days, so all other blocks
+        # are whole quarter-hours, as they would be in a real calendar.
+        admin = rng.choice(p["admin_choices"]) + p["daily_minutes"] % 15
+        tail = [item(admin, "non_rd", "email/admin", kind="admin")]  # end of the day
 
         # Keep at least 90 minutes for focus work: drop optional meetings if needed.
-        while sum(x["minutes"] for x in first + rest) > p["daily_minutes"] - 90:
+        while sum(x["minutes"] for x in first + rest + tail) > p["daily_minutes"] - 90:
             rest.remove(next(x for x in rest if x["optional"]))
 
-        remaining = p["daily_minutes"] - sum(x["minutes"] for x in first + rest)
+        remaining = p["daily_minutes"] - sum(x["minutes"] for x in first + rest + tail)
         while remaining > 0:
             dur = min(remaining, rng.choice([90, 120, 150, 180]))
             if remaining - dur < 45:
@@ -267,7 +277,7 @@ class Builder:
             rest.append(item(dur, proj, "focus work", kind="focus"))
             remaining -= dur
         rng.shuffle(rest)
-        return first + rest, detail
+        return first + rest + tail, detail
 
     def emit_focus(self, p, it, start, end):
         """Write the trail a block of hands-on R&D work leaves behind."""
@@ -312,7 +322,10 @@ class Builder:
         n_cal_before = len(self.rows["calendar"])
         focus_blocks = []
         for it in items:
-            if not lunched and cursor.time() >= time(12, 0):
+            # Lunch at noon, or before a long block that would run past 13:00.
+            ends = cursor + timedelta(minutes=it["minutes"])
+            if not lunched and (cursor.time() >= time(12, 0) or
+                                (cursor.time() >= time(11, 30) and ends.time() > time(13, 0))):
                 cursor += timedelta(minutes=30)
                 lunched = True
             start, end = cursor, cursor + timedelta(minutes=it["minutes"])

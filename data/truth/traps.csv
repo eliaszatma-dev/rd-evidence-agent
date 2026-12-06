@@ -3,69 +3,69 @@ T-001,E06,2026-07-22,leave_with_rd,"holiday day, but recurring P1 calendar block
 T-002,E06,2026-07-29,leave_with_rd,"holiday day, but recurring P1 calendar blocks were left in place"
 T-003,E06,2026-08-04,non_rd_tagged_rd,'sales demo' calendar event tagged P1; it is not R&D
 T-004,E06,2026-08-19,leave_with_rd,"holiday day, but recurring P1 calendar blocks were left in place"
-T-005,E06,2026-09-15,non_rd_tagged_rd,'sales demo' calendar event tagged P1; it is not R&D
+T-005,E06,2026-09-15,non_rd_tagged_rd,'hiring interview' calendar event tagged P1; it is not R&D
 T-006,E06,2026-11-12,missing_confirmation,not confirmed within 10 working days
 T-007,E06,2026-11-24,non_rd_tagged_rd,'generic training' calendar event tagged P1; it is not R&D
-T-008,E06,2026-11-25,duplicate_event,calendar event 'Design review: DDR PHY training sequence' appears twice
-T-009,E06,2026-11-27,duplicate_event,calendar event 'P1 stand-up' appears twice
+T-008,E06,2026-11-25,duplicate_event,calendar event 'Focus: refresh timing coverage' appears twice
+T-009,E06,2026-11-27,duplicate_event,calendar event 'Design team planning' appears twice
 T-010,E06,2026-12-31,leave_with_rd,"holiday day, but recurring P1 calendar blocks were left in place"
 T-011,E07,2026-07-01,missing_confirmation,not confirmed within 10 working days
 T-012,E07,2026-07-18,weekend_no_evidence,"weekend calendar block tagged P1; no commits, jobs or tickets"
 T-013,E07,2026-07-20,leave_with_rd,"holiday day, but recurring P1 calendar blocks were left in place"
 T-014,E07,2026-07-30,leave_with_rd,"holiday day, but recurring P1 calendar blocks were left in place"
 T-015,E07,2026-08-23,weekend_no_evidence,"weekend calendar block tagged P1; no commits, jobs or tickets"
-T-016,E07,2026-09-01,non_rd_tagged_rd,'all-hands' calendar event tagged P1; it is not R&D
+T-016,E07,2026-09-01,non_rd_tagged_rd,'generic training' calendar event tagged P1; it is not R&D
 T-017,E07,2026-09-04,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-018,E07,2026-09-28,missing_confirmation,not confirmed within 10 working days
-T-019,E07,2026-10-09,duplicate_event,calendar event 'Focus: ECC error injection' appears twice
+T-019,E07,2026-10-09,duplicate_event,calendar event 'P1 stand-up' appears twice
 T-020,E07,2026-10-18,weekend_no_evidence,"weekend calendar block tagged P1; no commits, jobs or tickets"
-T-021,E07,2026-11-17,non_rd_tagged_rd,'hiring interview' calendar event tagged P1; it is not R&D
-T-022,E07,2026-12-31,duplicate_event,calendar event 'Focus: ECC error injection' appears twice
-T-023,E08,2026-07-03,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
-T-024,E08,2026-07-16,duplicate_event,calendar event 'Design review: vector register allocation' appears twice
+T-021,E07,2026-11-17,non_rd_tagged_rd,'all-hands' calendar event tagged P1; it is not R&D
+T-022,E07,2026-12-31,duplicate_event,calendar event 'Focus: refresh timing coverage' appears twice
+T-023,E08,2026-07-03,p9_mixed,P9 demo prep tagged P2; P9 is not WBSO
+T-024,E08,2026-07-16,duplicate_event,calendar event 'P2 stand-up' appears twice
 T-025,E08,2026-07-19,weekend_no_evidence,"weekend calendar block tagged P2; no commits, jobs or tickets"
-T-026,E08,2026-08-05,non_rd_tagged_rd,'all-hands' calendar event tagged P2; it is not R&D
-T-027,E08,2026-08-07,p9_mixed,P9 demo prep tagged P2; P9 is not WBSO
+T-026,E08,2026-08-05,non_rd_tagged_rd,'generic training' calendar event tagged P2; it is not R&D
+T-027,E08,2026-08-07,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
 T-028,E08,2026-08-17,missing_confirmation,not confirmed within 10 working days
 T-029,E08,2026-09-01,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
-T-030,E08,2026-09-21,non_rd_tagged_rd,'all-hands' calendar event tagged P2; it is not R&D
+T-030,E08,2026-09-21,non_rd_tagged_rd,'hiring interview' calendar event tagged P2; it is not R&D
 T-031,E08,2026-10-08,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-032,E08,2026-11-08,weekend_no_evidence,"weekend calendar block tagged P2; no commits, jobs or tickets"
-T-033,E08,2026-11-10,p9_mixed,P9 demo prep tagged P2; P9 is not WBSO
-T-034,E08,2026-11-11,duplicate_event,calendar event 'Focus: loop tiling pass' appears twice
+T-033,E08,2026-11-10,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
+T-034,E08,2026-11-11,duplicate_event,calendar event 'Design review: auto-vectoriser tests' appears twice
 T-035,E08,2026-11-13,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-036,E08,2026-12-22,leave_with_rd,"holiday day, but recurring P2 calendar blocks were left in place"
 T-037,E09,2026-07-20,non_rd_tagged_rd,'hiring interview' calendar event tagged P3; it is not R&D
 T-038,E09,2026-09-05,weekend_no_evidence,"weekend calendar block tagged P3; no commits, jobs or tickets"
 T-039,E09,2026-10-12,missing_confirmation,not confirmed within 10 working days
-T-040,E09,2026-10-19,p9_mixed,P9 demo prep tagged P3; P9 is not WBSO
-T-041,E09,2026-11-09,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
-T-042,E09,2026-12-03,non_rd_tagged_rd,'all-hands' calendar event tagged P3; it is not R&D
+T-040,E09,2026-10-19,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
+T-041,E09,2026-11-09,p9_mixed,P9 demo prep tagged P3; P9 is not WBSO
+T-042,E09,2026-12-03,non_rd_tagged_rd,'sales demo' calendar event tagged P3; it is not R&D
 T-043,E09,2026-12-22,duplicate_event,calendar event 'Focus: ECC error injection' appears twice
 T-044,E10,2026-08-02,weekend_no_evidence,"weekend calendar block tagged P1; no commits, jobs or tickets"
 T-045,E10,2026-08-21,leave_with_rd,"holiday day, but recurring P1 calendar blocks were left in place"
 T-046,E10,2026-08-28,leave_with_rd,"holiday day, but recurring P1 calendar blocks were left in place"
 T-047,E10,2026-09-17,leave_with_rd,"sick day, but recurring P1 calendar blocks were left in place"
 T-048,E10,2026-10-30,non_rd_tagged_rd,'hiring interview' calendar event tagged P1; it is not R&D
-T-049,E10,2026-11-06,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
+T-049,E10,2026-11-06,p9_mixed,P9 demo prep tagged P1; P9 is not WBSO
 T-050,E10,2026-12-05,weekend_no_evidence,"weekend calendar block tagged P1; no commits, jobs or tickets"
-T-051,E10,2026-12-10,non_rd_tagged_rd,'all-hands' calendar event tagged P1; it is not R&D
-T-052,E10,2026-12-22,non_rd_tagged_rd,'sales demo' calendar event tagged P1; it is not R&D
+T-051,E10,2026-12-10,non_rd_tagged_rd,'sales demo' calendar event tagged P1; it is not R&D
+T-052,E10,2026-12-22,non_rd_tagged_rd,'generic training' calendar event tagged P1; it is not R&D
 T-053,E11,2026-07-08,missing_confirmation,not confirmed within 10 working days
-T-054,E11,2026-08-13,duplicate_event,calendar event 'Focus: DDR PHY training sequence' appears twice
+T-054,E11,2026-08-13,duplicate_event,calendar event 'P1 stand-up' appears twice
 T-055,E11,2026-09-04,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-056,E11,2026-10-04,weekend_no_evidence,"weekend calendar block tagged P1; no commits, jobs or tickets"
-T-057,E11,2026-11-12,non_rd_tagged_rd,'all-hands' calendar event tagged P1; it is not R&D
-T-058,E11,2026-11-18,non_rd_tagged_rd,'generic training' calendar event tagged P1; it is not R&D
-T-059,E11,2026-12-18,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
+T-057,E11,2026-11-12,non_rd_tagged_rd,'hiring interview' calendar event tagged P1; it is not R&D
+T-058,E11,2026-11-18,non_rd_tagged_rd,'hiring interview' calendar event tagged P1; it is not R&D
+T-059,E11,2026-12-18,p9_mixed,P9 demo prep tagged P1; P9 is not WBSO
 T-060,E11,2026-12-28,leave_with_rd,"holiday day, but recurring P1 calendar blocks were left in place"
-T-061,E12,2026-07-15,duplicate_event,calendar event 'Focus: DDR PHY training sequence' appears twice
+T-061,E12,2026-07-15,duplicate_event,calendar event 'P1 stand-up' appears twice
 T-062,E12,2026-08-08,weekend_no_evidence,"weekend calendar block tagged P1; no commits, jobs or tickets"
 T-063,E12,2026-09-04,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
-T-064,E12,2026-09-11,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
-T-065,E12,2026-09-16,duplicate_event,calendar event 'Focus: DDR PHY training sequence' appears twice
-T-066,E12,2026-10-09,duplicate_event,calendar event 'Focus: ECC error injection' appears twice
-T-067,E12,2026-10-15,non_rd_tagged_rd,'generic training' calendar event tagged P1; it is not R&D
+T-064,E12,2026-09-11,p9_mixed,P9 demo prep tagged P1; P9 is not WBSO
+T-065,E12,2026-09-16,duplicate_event,calendar event 'Focus: ECC error injection' appears twice
+T-066,E12,2026-10-09,duplicate_event,calendar event 'P1 stand-up' appears twice
+T-067,E12,2026-10-15,non_rd_tagged_rd,'sales demo' calendar event tagged P1; it is not R&D
 T-068,E12,2026-11-05,missing_confirmation,not confirmed within 10 working days
 T-069,E12,2026-11-18,duplicate_event,calendar event 'P1 stand-up' appears twice
 T-070,E12,2026-11-27,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
@@ -75,25 +75,25 @@ T-073,E13,2026-09-11,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
 T-074,E13,2026-09-20,weekend_no_evidence,"weekend calendar block tagged P1; no commits, jobs or tickets"
 T-075,E13,2026-09-29,missing_confirmation,not confirmed within 10 working days
 T-076,E13,2026-10-25,weekend_no_evidence,"weekend calendar block tagged P1; no commits, jobs or tickets"
-T-077,E13,2026-11-30,duplicate_event,calendar event 'All-hands' appears twice
+T-077,E13,2026-11-30,duplicate_event,calendar event 'Focus: memory controller assertions' appears twice
 T-078,E13,2026-12-08,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
-T-079,E14,2026-07-09,duplicate_event,calendar event 'P1 stand-up' appears twice
-T-080,E14,2026-08-05,duplicate_event,calendar event 'Focus: memory controller assertions' appears twice
+T-079,E14,2026-07-09,duplicate_event,calendar event '1:1 with manager' appears twice
+T-080,E14,2026-08-05,duplicate_event,calendar event 'P1 stand-up' appears twice
 T-081,E14,2026-08-21,missing_confirmation,not confirmed within 10 working days
 T-082,E14,2026-09-15,duplicate_event,calendar event 'P1 stand-up' appears twice
 T-083,E14,2026-11-25,p9_mixed,P9 demo prep tagged P1; P9 is not WBSO
 T-084,E14,2026-12-17,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-085,E15,2026-09-11,missing_confirmation,not confirmed within 10 working days
 T-086,E15,2026-09-29,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
-T-087,E15,2026-11-04,non_rd_tagged_rd,'sales demo' calendar event tagged P1; it is not R&D
+T-087,E15,2026-11-04,non_rd_tagged_rd,'generic training' calendar event tagged P1; it is not R&D
 T-088,E15,2026-12-01,missing_confirmation,not confirmed within 10 working days
 T-089,E15,2026-12-11,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-090,E16,2026-10-02,p9_mixed,P9 demo prep tagged P2; P9 is not WBSO
 T-091,E16,2026-10-09,missing_confirmation,not confirmed within 10 working days
-T-092,E16,2026-11-25,duplicate_event,calendar event 'Interview: candidate for compiler team' appears twice
+T-092,E16,2026-11-25,duplicate_event,calendar event 'Compiler team planning' appears twice
 T-093,E16,2026-12-11,missing_confirmation,not confirmed within 10 working days
 T-094,E17,2026-07-03,p9_mixed,P9 demo prep tagged P2; P9 is not WBSO
-T-095,E17,2026-07-17,duplicate_event,calendar event 'Focus: vector register allocation' appears twice
+T-095,E17,2026-07-17,duplicate_event,calendar event 'P2 stand-up' appears twice
 T-096,E17,2026-08-11,leave_with_rd,"holiday day, but recurring P2 calendar blocks were left in place"
 T-097,E17,2026-08-18,missing_confirmation,not confirmed within 10 working days
 T-098,E17,2026-08-26,missing_confirmation,not confirmed within 10 working days
@@ -101,57 +101,57 @@ T-099,E17,2026-09-15,leave_with_rd,"holiday day, but recurring P2 calendar block
 T-100,E17,2026-10-09,missing_confirmation,not confirmed within 10 working days
 T-101,E17,2026-10-21,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
 T-102,E17,2026-10-30,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
-T-103,E17,2026-12-16,non_rd_tagged_rd,'generic training' calendar event tagged P2; it is not R&D
+T-103,E17,2026-12-16,non_rd_tagged_rd,'sales demo' calendar event tagged P2; it is not R&D
 T-104,E17,2026-12-28,p9_mixed,P9 demo prep tagged P2; P9 is not WBSO
 T-105,E18,2026-08-12,leave_with_rd,"holiday day, but recurring P2 calendar blocks were left in place"
 T-106,E18,2026-08-24,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-107,E18,2026-09-15,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-108,E18,2026-10-14,non_rd_tagged_rd,'all-hands' calendar event tagged P2; it is not R&D
 T-109,E18,2026-10-24,weekend_no_evidence,"weekend calendar block tagged P2; no commits, jobs or tickets"
-T-110,E18,2026-10-30,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
+T-110,E18,2026-10-30,p9_mixed,P9 demo prep tagged P2; P9 is not WBSO
 T-111,E18,2026-11-27,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
 T-112,E18,2026-12-09,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-113,E19,2026-07-05,weekend_no_evidence,"weekend calendar block tagged P2; no commits, jobs or tickets"
 T-114,E19,2026-07-23,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-115,E19,2026-07-25,weekend_no_evidence,"weekend calendar block tagged P2; no commits, jobs or tickets"
-T-116,E19,2026-09-07,non_rd_tagged_rd,'all-hands' calendar event tagged P2; it is not R&D
+T-116,E19,2026-09-07,non_rd_tagged_rd,'generic training' calendar event tagged P2; it is not R&D
 T-117,E19,2026-10-05,leave_with_rd,"sick day, but recurring P2 calendar blocks were left in place"
 T-118,E19,2026-12-01,missing_confirmation,not confirmed within 10 working days
 T-119,E19,2026-12-03,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
-T-120,E19,2026-12-07,non_rd_tagged_rd,'generic training' calendar event tagged P2; it is not R&D
+T-120,E19,2026-12-07,non_rd_tagged_rd,'hiring interview' calendar event tagged P2; it is not R&D
 T-121,E19,2026-12-09,duplicate_event,calendar event 'P2 stand-up' appears twice
 T-122,E19,2026-12-21,missing_confirmation,not confirmed within 10 working days
-T-123,E20,2026-08-31,p9_mixed,P9 demo prep tagged P2; P9 is not WBSO
-T-124,E20,2026-09-02,non_rd_tagged_rd,'hiring interview' calendar event tagged P2; it is not R&D
+T-123,E20,2026-08-31,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
+T-124,E20,2026-09-02,non_rd_tagged_rd,'all-hands' calendar event tagged P2; it is not R&D
 T-125,E20,2026-09-16,missing_confirmation,not confirmed within 10 working days
 T-126,E20,2026-10-19,leave_with_rd,"holiday day, but recurring P2 calendar blocks were left in place"
-T-127,E20,2026-10-28,duplicate_event,calendar event 'P2 stand-up' appears twice
+T-127,E20,2026-10-28,duplicate_event,calendar event 'Focus: SIMD intrinsics lowering' appears twice
 T-128,E20,2026-11-02,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
-T-129,E21,2026-07-28,p9_mixed,P9 demo prep tagged P3; P9 is not WBSO
+T-129,E21,2026-07-28,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
 T-130,E21,2026-08-28,leave_with_rd,"holiday day, but recurring P3 calendar blocks were left in place"
-T-131,E21,2026-09-11,non_rd_tagged_rd,'sales demo' calendar event tagged P3; it is not R&D
-T-132,E21,2026-10-23,p9_mixed,P9 demo prep tagged P3; P9 is not WBSO
-T-133,E21,2026-10-30,duplicate_event,calendar event 'Focus: heat spreader options' appears twice
+T-131,E21,2026-09-11,non_rd_tagged_rd,'all-hands' calendar event tagged P3; it is not R&D
+T-132,E21,2026-10-23,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
+T-133,E21,2026-10-30,duplicate_event,calendar event 'Focus: interposer stress model' appears twice
 T-134,E21,2026-11-23,missing_confirmation,not confirmed within 10 working days
 T-135,E21,2026-11-26,duplicate_event,calendar event 'P3 stand-up' appears twice
-T-136,E22,2026-08-06,duplicate_event,calendar event 'P3 stand-up' appears twice
-T-137,E22,2026-09-21,p9_mixed,P9 demo prep tagged P3; P9 is not WBSO
+T-136,E22,2026-08-06,duplicate_event,calendar event 'Focus: thermal via layout' appears twice
+T-137,E22,2026-09-21,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
 T-138,E22,2026-09-25,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
-T-139,E22,2026-10-07,duplicate_event,calendar event 'P3 stand-up' appears twice
-T-140,E22,2026-10-14,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
+T-139,E22,2026-10-07,duplicate_event,calendar event 'Focus: die-attach thermal model' appears twice
+T-140,E22,2026-10-14,p9_mixed,P9 demo prep tagged P3; P9 is not WBSO
 T-141,E22,2026-11-20,over_contracted,unattended overnight sim job plus a double-booked focus block; evidence adds up to more than contracted hours
 T-142,E22,2026-11-25,non_rd_tagged_rd,'hiring interview' calendar event tagged P3; it is not R&D
-T-143,E22,2026-12-31,non_rd_tagged_rd,'generic training' calendar event tagged P3; it is not R&D
-T-144,E23,2026-07-29,non_rd_tagged_rd,'generic training' calendar event tagged P3; it is not R&D
+T-143,E22,2026-12-31,non_rd_tagged_rd,'sales demo' calendar event tagged P3; it is not R&D
+T-144,E23,2026-07-29,non_rd_tagged_rd,'sales demo' calendar event tagged P3; it is not R&D
 T-145,E23,2026-09-08,non_rd_tagged_rd,'hiring interview' calendar event tagged P3; it is not R&D
 T-146,E23,2026-09-25,leave_with_rd,"holiday day, but recurring P3 calendar blocks were left in place"
 T-147,E23,2026-10-05,missing_confirmation,not confirmed within 10 working days
-T-148,E23,2026-11-12,non_rd_tagged_rd,'hiring interview' calendar event tagged P3; it is not R&D
-T-149,E23,2026-12-10,non_rd_tagged_rd,'sales demo' calendar event tagged P3; it is not R&D
+T-148,E23,2026-11-12,non_rd_tagged_rd,'all-hands' calendar event tagged P3; it is not R&D
+T-149,E23,2026-12-10,non_rd_tagged_rd,'hiring interview' calendar event tagged P3; it is not R&D
 T-150,E23,2026-12-29,leave_with_rd,"holiday day, but recurring P3 calendar blocks were left in place"
 T-151,E24,2026-08-05,leave_with_rd,"holiday day, but recurring P3 calendar blocks were left in place"
 T-152,E24,2026-09-15,missing_confirmation,not confirmed within 10 working days
-T-153,E24,2026-09-29,duplicate_event,calendar event 'Focus: interposer stress model' appears twice
+T-153,E24,2026-09-29,duplicate_event,calendar event 'P3 stand-up' appears twice
 T-154,E24,2026-10-09,p9_mixed,P9 demo prep with no project tag; P9 is not WBSO
 T-155,E24,2026-11-04,missing_confirmation,not confirmed within 10 working days
 T-156,E24,2026-12-30,leave_with_rd,"holiday day, but recurring P3 calendar blocks were left in place"

@@ -50,7 +50,7 @@ Design choices for the R&D Evidence Agent. Each entry: the decision, the options
 - **Why:** this follows the starter rules R4–R6 in CLAUDE.md. Whether stand-ups and design reviews count is a judgement call that needs checking against the RVO manual in Phase 5.
 
 ### 2026-12-06 — Allocations set so the projects tell different stories
-- **Decision:** Applied-for hours are P1 7,000, P2 4,300 and P3 4,500. Against the generated truth that makes P1 under-run (92%), P2 over-run (111%) and P3 roughly on target (98%).
+- **Decision:** Applied-for hours are P1 7,000, P2 4,300 and P3 4,500. Against the generated truth that makes P1 under-runs (88%), P2 over-runs (106%) and P3 lands just under (94%).
 - **Why:** a dashboard where every project is exactly on budget shows nothing. Over-running P2 also tests "never inflate": hours beyond the allocation must still be reported honestly and not moved to another project.
 
 ### 2026-12-06 — Commit the generated CSVs
@@ -60,3 +60,7 @@ Design choices for the R&D Evidence Agent. Each entry: the decision, the options
 ### 2026-12-06 — The ledger must never read the ground truth
 - **Decision:** From Phase 2 on, drafting and rules may only read `data/raw/`. `data/truth/` is used only by scoring.
 - **Why:** at a real company there's no answer key. If the ledger peeked at the truth, the scorecard would be meaningless. Phase 2 will add a test to enforce this.
+
+### 2026-12-06 — Realism tweaks after a sense check
+- **Decision:** Leads and seniors get extra non-R&D time (team planning and more hiring interviews). People differ in how much admin they do. Odd minutes from 6.4h and 7.2h days go into an end-of-day admin slot, so every calendar time is a whole quarter-hour. Lunch moves earlier instead of falling after a long block.
+- **Why:** the first run gave every engineer almost the same R&D share (89–92%), which doesn't look like a real team. It also had calendar times like 15:54. The R&D share now ranges from 79% (senior design engineer) to 92%.
