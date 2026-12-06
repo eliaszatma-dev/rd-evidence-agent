@@ -1,0 +1,26 @@
+person_id,name,role,team,is_rd,contracted_hours_week,main_project
+E01,Sanne Verhoek,Founder & CEO,management,False,40,
+E02,Joris Kampstra,Finance manager,finance,False,36,
+E03,Lotte Brinkhuis,People & HR lead,people,False,32,
+E04,Ruben Okafor-Smit,Sales lead,sales,False,40,P9
+E05,Ilse Dekkerman,Office manager,office,False,32,
+E06,Daan Hoefnagel,Senior design engineer,design,True,40,P1
+E07,Noor El Amrani,Design engineer,design,True,36,P1
+E08,Thijs Vermeulenkamp,Design engineer,design,True,40,P2
+E09,Mila Rozendaal,Design engineer,design,True,32,P3
+E10,Bram Tjoeng,Design engineer,design,True,40,P1
+E11,Yara Schippers,Lead verification engineer,verification,True,40,P1
+E12,Sem Overgaauw,Verification engineer,verification,True,40,P1
+E13,Eva Lindqvist-de Wit,Verification engineer,verification,True,32,P1
+E14,Luuk Haverkort,Verification engineer,verification,True,36,P1
+E15,Fenna Bosveld,Verification engineer,verification,True,40,P1
+E16,Arjun Mehta-Visser,Lead compiler engineer,compiler,True,40,P2
+E17,Jesse Kroonenberg,Compiler engineer,compiler,True,40,P2
+E18,Tess van Oorschot,Compiler engineer,compiler,True,32,P2
+E19,Milan Hoekstra-Bos,Software engineer,compiler,True,36,P2
+E20,Zoe Plantinga,Software engineer,compiler,True,40,P2
+E21,Stijn Wagemakers,Lead packaging engineer,packaging,True,40,P3
+E22,Isa Koerselman,Packaging engineer,packaging,True,36,P3
+E23,Gijs Valkenier,Thermal engineer,packaging,True,40,P3
+E24,Roos Tiemersma,Packaging engineer,packaging,True,32,P3
+E25,Hamza Bouwmeester,Reliability engineer,packaging,True,40,P3

@@ -1,0 +1,2524 @@
+ticket_id,person_id,project,title,from_status,to_status,changed_at
+HEL-0001,E06,P1,Read-leveling testbench,todo,in_progress,2026-07-01 12:11
+HEL-0001,E06,P1,Read-leveling testbench,in_progress,in_review,2026-07-01 15:03
+HEL-0001,E06,P1,Read-leveling testbench,in_review,done,2026-07-07 10:05
+HEL-0002,E06,P3,Heat spreader options,todo,in_progress,2026-07-08 12:21
+HEL-0003,E06,P1,Memory controller assertions,todo,in_progress,2026-07-08 16:50
+HEL-0003,E06,P1,Memory controller assertions,in_progress,in_review,2026-07-09 15:53
+HEL-0002,E06,P3,Heat spreader options,in_progress,in_review,2026-07-10 12:01
+HEL-0003,E06,P1,Memory controller assertions,in_review,done,2026-08-04 13:56
+HEL-0004,E06,P1,Memory controller assertions,todo,in_progress,2026-08-05 17:06
+HEL-0004,E06,P1,Memory controller assertions,in_progress,in_review,2026-08-06 10:52
+HEL-0004,E06,P1,Memory controller assertions,in_review,done,2026-08-07 16:04
+HEL-0005,E06,P1,Ecc error injection,todo,in_progress,2026-08-10 14:58
+HEL-0005,E06,P1,Ecc error injection,in_progress,in_review,2026-08-10 15:53
+HEL-0005,E06,P1,Ecc error injection,in_review,done,2026-08-12 14:19
+HEL-0002,E06,P3,Heat spreader options,in_review,done,2026-08-12 16:59
+HEL-0006,E06,P1,Write-leveling checks,todo,in_progress,2026-08-14 12:06
+HEL-0006,E06,P1,Write-leveling checks,in_progress,in_review,2026-08-18 12:15
+HEL-0006,E06,P1,Write-leveling checks,in_review,done,2026-08-20 10:45
+HEL-0007,E06,P1,Read-leveling testbench,todo,in_progress,2026-08-21 16:32
+HEL-0007,E06,P1,Read-leveling testbench,in_progress,in_review,2026-08-25 10:11
+HEL-0007,E06,P1,Read-leveling testbench,in_review,done,2026-08-25 13:42
+HEL-0008,E06,P3,Heat spreader options,todo,in_progress,2026-08-31 13:10
+HEL-0009,E06,P1,Memory controller assertions,todo,in_progress,2026-09-01 09:29
+HEL-0009,E06,P1,Memory controller assertions,in_progress,in_review,2026-09-01 16:09
+HEL-0009,E06,P1,Memory controller assertions,in_review,done,2026-09-02 10:06
+HEL-0010,E06,P1,Memory controller assertions,todo,in_progress,2026-09-04 09:43
+HEL-0010,E06,P1,Memory controller assertions,in_progress,in_review,2026-09-04 13:29
+HEL-0010,E06,P1,Memory controller assertions,in_review,done,2026-09-07 16:45
+HEL-0011,E06,P1,Ecc error injection,todo,in_progress,2026-09-08 10:04
+HEL-0011,E06,P1,Ecc error injection,in_progress,in_review,2026-09-10 16:10
+HEL-0008,E06,P3,Heat spreader options,in_progress,in_review,2026-09-14 14:51
+HEL-0011,E06,P1,Ecc error injection,in_review,done,2026-09-14 15:53
+HEL-0008,E06,P3,Heat spreader options,in_review,done,2026-09-15 11:26
+HEL-0012,E06,P1,Ddr phy training sequence,todo,in_progress,2026-09-15 15:25
+HEL-0012,E06,P1,Ddr phy training sequence,in_progress,in_review,2026-09-15 17:07
+HEL-0013,E06,P3,Die-attach thermal model,todo,in_progress,2026-09-16 12:26
+HEL-0012,E06,P1,Ddr phy training sequence,in_review,done,2026-09-16 14:11
+HEL-0014,E06,P1,Memory controller assertions,todo,in_progress,2026-09-17 10:42
+HEL-0014,E06,P1,Memory controller assertions,in_progress,in_review,2026-09-17 12:23
+HEL-0014,E06,P1,Memory controller assertions,in_review,done,2026-09-18 14:53
+HEL-0015,E06,P1,Ddr phy training sequence,todo,in_progress,2026-09-18 15:24
+HEL-0015,E06,P1,Ddr phy training sequence,in_progress,in_review,2026-09-21 13:35
+HEL-0013,E06,P3,Die-attach thermal model,in_progress,in_review,2026-09-21 15:58
+HEL-0015,E06,P1,Ddr phy training sequence,in_review,done,2026-09-22 09:53
+HEL-0016,E06,P1,Read-leveling testbench,todo,in_progress,2026-09-25 11:04
+HEL-0016,E06,P1,Read-leveling testbench,in_progress,in_review,2026-09-25 15:51
+HEL-0016,E06,P1,Read-leveling testbench,in_review,done,2026-09-28 11:19
+HEL-0017,E06,P1,Memory controller assertions,todo,in_progress,2026-09-30 11:58
+HEL-0017,E06,P1,Memory controller assertions,in_progress,in_review,2026-09-30 14:38
+HEL-0017,E06,P1,Memory controller assertions,in_review,done,2026-10-01 13:32
+HEL-0018,E06,P1,Read-leveling testbench,todo,in_progress,2026-10-01 15:31
+HEL-0018,E06,P1,Read-leveling testbench,in_progress,in_review,2026-10-01 16:50
+HEL-0018,E06,P1,Read-leveling testbench,in_review,done,2026-10-05 12:31
+HEL-0019,E06,P1,Refresh timing coverage,todo,in_progress,2026-10-05 14:25
+HEL-0019,E06,P1,Refresh timing coverage,in_progress,in_review,2026-10-05 15:36
+HEL-0019,E06,P1,Refresh timing coverage,in_review,done,2026-10-06 15:59
+HEL-0020,E06,P1,Refresh timing coverage,todo,in_progress,2026-10-07 13:25
+HEL-0020,E06,P1,Refresh timing coverage,in_progress,in_review,2026-10-07 17:14
+HEL-0020,E06,P1,Refresh timing coverage,in_review,done,2026-10-08 17:10
+HEL-0021,E06,P1,Ecc error injection,todo,in_progress,2026-10-12 13:55
+HEL-0013,E06,P3,Die-attach thermal model,in_review,done,2026-10-13 11:03
+HEL-0021,E06,P1,Ecc error injection,in_progress,in_review,2026-10-13 12:30
+HEL-0022,E06,P3,Hotspot measurement,todo,in_progress,2026-10-14 09:29
+HEL-0021,E06,P1,Ecc error injection,in_review,done,2026-10-15 13:20
+HEL-0022,E06,P3,Hotspot measurement,in_progress,in_review,2026-10-15 16:52
+HEL-0023,E06,P1,Ddr phy training sequence,todo,in_progress,2026-10-16 13:10
+HEL-0022,E06,P3,Hotspot measurement,in_review,done,2026-10-19 10:27
+HEL-0024,E06,P3,Interposer stress model,todo,in_progress,2026-10-19 12:13
+HEL-0023,E06,P1,Ddr phy training sequence,in_progress,in_review,2026-10-20 15:06
+HEL-0023,E06,P1,Ddr phy training sequence,in_review,done,2026-10-20 16:31
+HEL-0025,E06,P1,Read-leveling testbench,todo,in_progress,2026-10-22 09:33
+HEL-0025,E06,P1,Read-leveling testbench,in_progress,in_review,2026-10-22 15:02
+HEL-0024,E06,P3,Interposer stress model,in_progress,in_review,2026-10-26 16:02
+HEL-0024,E06,P3,Interposer stress model,in_review,done,2026-10-27 15:33
+HEL-0025,E06,P1,Read-leveling testbench,in_review,done,2026-10-29 12:31
+HEL-0026,E06,P1,Memory controller assertions,todo,in_progress,2026-10-29 16:21
+HEL-0027,E06,P3,Hotspot measurement,todo,in_progress,2026-10-30 11:42
+HEL-0026,E06,P1,Memory controller assertions,in_progress,in_review,2026-11-02 11:43
+HEL-0026,E06,P1,Memory controller assertions,in_review,done,2026-11-02 16:41
+HEL-0028,E06,P1,Refresh timing coverage,todo,in_progress,2026-11-03 09:50
+HEL-0028,E06,P1,Refresh timing coverage,in_progress,in_review,2026-11-03 10:11
+HEL-0028,E06,P1,Refresh timing coverage,in_review,done,2026-11-03 16:51
+HEL-0029,E06,P1,Memory controller assertions,todo,in_progress,2026-11-04 15:09
+HEL-0029,E06,P1,Memory controller assertions,in_progress,in_review,2026-11-05 13:54
+HEL-0029,E06,P1,Memory controller assertions,in_review,done,2026-11-10 10:53
+HEL-0030,E06,P1,Ecc error injection,todo,in_progress,2026-11-12 09:46
+HEL-0030,E06,P1,Ecc error injection,in_progress,in_review,2026-11-12 15:47
+HEL-0027,E06,P3,Hotspot measurement,in_progress,in_review,2026-11-13 15:21
+HEL-0030,E06,P1,Ecc error injection,in_review,done,2026-11-16 10:50
+HEL-0031,E06,P1,Read-leveling testbench,todo,in_progress,2026-11-16 13:46
+HEL-0031,E06,P1,Read-leveling testbench,in_progress,in_review,2026-11-16 15:47
+HEL-0031,E06,P1,Read-leveling testbench,in_review,done,2026-11-17 10:17
+HEL-0027,E06,P3,Hotspot measurement,in_review,done,2026-11-17 14:42
+HEL-0032,E06,P1,Memory controller assertions,todo,in_progress,2026-11-18 10:35
+HEL-0033,E06,P3,Interposer stress model,todo,in_progress,2026-11-20 13:20
+HEL-0032,E06,P1,Memory controller assertions,in_progress,in_review,2026-11-20 16:30
+HEL-0032,E06,P1,Memory controller assertions,in_review,done,2026-11-24 10:55
+HEL-0034,E06,P1,Memory controller assertions,todo,in_progress,2026-11-24 14:39
+HEL-0034,E06,P1,Memory controller assertions,in_progress,in_review,2026-11-26 11:26
+HEL-0034,E06,P1,Memory controller assertions,in_review,done,2026-11-26 14:34
+HEL-0035,E06,P1,Ecc error injection,todo,in_progress,2026-11-27 15:06
+HEL-0035,E06,P1,Ecc error injection,in_progress,in_review,2026-11-27 17:35
+HEL-0035,E06,P1,Ecc error injection,in_review,done,2026-11-30 09:56
+HEL-0036,E06,P1,Refresh timing coverage,todo,in_progress,2026-11-30 16:52
+HEL-0033,E06,P3,Interposer stress model,in_progress,in_review,2026-12-01 16:41
+HEL-0036,E06,P1,Refresh timing coverage,in_progress,in_review,2026-12-03 11:15
+HEL-0036,E06,P1,Refresh timing coverage,in_review,done,2026-12-03 17:27
+HEL-0037,E06,P1,Ecc error injection,todo,in_progress,2026-12-04 16:48
+HEL-0037,E06,P1,Ecc error injection,in_progress,in_review,2026-12-07 14:41
+HEL-0037,E06,P1,Ecc error injection,in_review,done,2026-12-09 15:40
+HEL-0038,E06,P1,Write-leveling checks,todo,in_progress,2026-12-10 10:06
+HEL-0038,E06,P1,Write-leveling checks,in_progress,in_review,2026-12-10 15:35
+HEL-0038,E06,P1,Write-leveling checks,in_review,done,2026-12-11 13:35
+HEL-0039,E06,P1,Memory controller assertions,todo,in_progress,2026-12-11 15:11
+HEL-0039,E06,P1,Memory controller assertions,in_progress,in_review,2026-12-14 10:33
+HEL-0039,E06,P1,Memory controller assertions,in_review,done,2026-12-15 14:26
+HEL-0040,E06,P1,Refresh timing coverage,todo,in_progress,2026-12-15 16:10
+HEL-0040,E06,P1,Refresh timing coverage,in_progress,in_review,2026-12-16 13:14
+HEL-0040,E06,P1,Refresh timing coverage,in_review,done,2026-12-16 17:08
+HEL-0041,E06,P1,Ecc error injection,todo,in_progress,2026-12-17 12:34
+HEL-0041,E06,P1,Ecc error injection,in_progress,in_review,2026-12-18 10:44
+HEL-0041,E06,P1,Ecc error injection,in_review,done,2026-12-18 16:59
+HEL-0033,E06,P3,Interposer stress model,in_review,done,2026-12-21 10:22
+HEL-0042,E06,P1,Refresh timing coverage,todo,in_progress,2026-12-23 10:45
+HEL-0042,E06,P1,Refresh timing coverage,in_progress,in_review,2026-12-23 16:33
+HEL-0043,E06,P3,Hotspot measurement,todo,in_progress,2026-12-24 09:46
+HEL-0044,E07,P1,Memory controller assertions,todo,in_progress,2026-07-01 11:07
+HEL-0044,E07,P1,Memory controller assertions,in_progress,in_review,2026-07-02 12:00
+HEL-0044,E07,P1,Memory controller assertions,in_review,done,2026-07-07 13:25
+HEL-0045,E07,P1,Memory controller assertions,todo,in_progress,2026-07-10 14:23
+HEL-0046,E07,P2,Scheduler cost model,todo,in_progress,2026-08-03 11:48
+HEL-0045,E07,P1,Memory controller assertions,in_progress,in_review,2026-08-04 11:00
+HEL-0045,E07,P1,Memory controller assertions,in_review,done,2026-08-05 08:42
+HEL-0047,E07,P1,Ddr phy training sequence,todo,in_progress,2026-08-06 09:08
+HEL-0047,E07,P1,Ddr phy training sequence,in_progress,in_review,2026-08-06 14:59
+HEL-0047,E07,P1,Ddr phy training sequence,in_review,done,2026-08-07 08:48
+HEL-0048,E07,P1,Ecc error injection,todo,in_progress,2026-08-10 13:36
+HEL-0048,E07,P1,Ecc error injection,in_progress,in_review,2026-08-11 12:33
+HEL-0048,E07,P1,Ecc error injection,in_review,done,2026-08-12 13:41
+HEL-0049,E07,P1,Write-leveling checks,todo,in_progress,2026-08-13 15:25
+HEL-0049,E07,P1,Write-leveling checks,in_progress,in_review,2026-08-14 10:35
+HEL-0049,E07,P1,Write-leveling checks,in_review,done,2026-08-17 09:39
+HEL-0050,E07,P1,Ecc error injection,todo,in_progress,2026-08-18 10:40
+HEL-0050,E07,P1,Ecc error injection,in_progress,in_review,2026-08-18 11:58
+HEL-0050,E07,P1,Ecc error injection,in_review,done,2026-08-18 13:48
+HEL-0051,E07,P1,Write-leveling checks,todo,in_progress,2026-08-21 15:41
+HEL-0051,E07,P1,Write-leveling checks,in_progress,in_review,2026-08-27 10:25
+HEL-0051,E07,P1,Write-leveling checks,in_review,done,2026-08-27 10:45
+HEL-0052,E07,P1,Refresh timing coverage,todo,in_progress,2026-08-28 14:37
+HEL-0052,E07,P1,Refresh timing coverage,in_progress,in_review,2026-08-31 09:06
+HEL-0052,E07,P1,Refresh timing coverage,in_review,done,2026-09-02 09:54
+HEL-0053,E07,P1,Memory controller assertions,todo,in_progress,2026-09-03 10:07
+HEL-0053,E07,P1,Memory controller assertions,in_progress,in_review,2026-09-03 13:44
+HEL-0053,E07,P1,Memory controller assertions,in_review,done,2026-09-04 10:56
+HEL-0054,E07,P1,Refresh timing coverage,todo,in_progress,2026-09-07 15:20
+HEL-0054,E07,P1,Refresh timing coverage,in_progress,in_review,2026-09-09 10:32
+HEL-0054,E07,P1,Refresh timing coverage,in_review,done,2026-09-10 14:21
+HEL-0055,E07,P1,Refresh timing coverage,todo,in_progress,2026-09-11 09:16
+HEL-0055,E07,P1,Refresh timing coverage,in_progress,in_review,2026-09-15 09:02
+HEL-0046,E07,P2,Scheduler cost model,in_progress,in_review,2026-09-15 14:43
+HEL-0046,E07,P2,Scheduler cost model,in_review,done,2026-09-17 11:13
+HEL-0056,E07,P2,Loop tiling pass,todo,in_progress,2026-09-18 09:08
+HEL-0056,E07,P2,Loop tiling pass,in_progress,in_review,2026-09-18 14:10
+HEL-0055,E07,P1,Refresh timing coverage,in_review,done,2026-09-21 14:27
+HEL-0057,E07,P1,Read-leveling testbench,todo,in_progress,2026-09-22 08:54
+HEL-0057,E07,P1,Read-leveling testbench,in_progress,in_review,2026-09-28 13:45
+HEL-0057,E07,P1,Read-leveling testbench,in_review,done,2026-09-30 15:12
+HEL-0058,E07,P1,Ecc error injection,todo,in_progress,2026-10-02 08:48
+HEL-0058,E07,P1,Ecc error injection,in_progress,in_review,2026-10-02 15:27
+HEL-0058,E07,P1,Ecc error injection,in_review,done,2026-10-05 12:01
+HEL-0059,E07,P1,Read-leveling testbench,todo,in_progress,2026-10-06 11:36
+HEL-0059,E07,P1,Read-leveling testbench,in_progress,in_review,2026-10-06 14:26
+HEL-0059,E07,P1,Read-leveling testbench,in_review,done,2026-10-07 08:35
+HEL-0060,E07,P1,Ddr phy training sequence,todo,in_progress,2026-10-07 12:18
+HEL-0056,E07,P2,Loop tiling pass,in_review,done,2026-10-08 12:46
+HEL-0060,E07,P1,Ddr phy training sequence,in_progress,in_review,2026-10-08 14:59
+HEL-0060,E07,P1,Ddr phy training sequence,in_review,done,2026-10-09 12:50
+HEL-0061,E07,P1,Ecc error injection,todo,in_progress,2026-10-14 10:44
+HEL-0062,E07,P2,Loop tiling pass,todo,in_progress,2026-10-15 10:38
+HEL-0061,E07,P1,Ecc error injection,in_progress,in_review,2026-10-19 15:49
+HEL-0061,E07,P1,Ecc error injection,in_review,done,2026-10-21 10:19
+HEL-0063,E07,P1,Memory controller assertions,todo,in_progress,2026-10-22 08:32
+HEL-0063,E07,P1,Memory controller assertions,in_progress,in_review,2026-10-22 13:47
+HEL-0063,E07,P1,Memory controller assertions,in_review,done,2026-10-23 10:57
+HEL-0064,E07,P1,Memory controller assertions,todo,in_progress,2026-10-26 09:09
+HEL-0064,E07,P1,Memory controller assertions,in_progress,in_review,2026-10-27 15:01
+HEL-0064,E07,P1,Memory controller assertions,in_review,done,2026-10-28 12:34
+HEL-0065,E07,P1,Ecc error injection,todo,in_progress,2026-11-03 08:19
+HEL-0065,E07,P1,Ecc error injection,in_progress,in_review,2026-11-04 11:54
+HEL-0065,E07,P1,Ecc error injection,in_review,done,2026-11-04 13:47
+HEL-0066,E07,P1,Memory controller assertions,todo,in_progress,2026-11-06 10:48
+HEL-0062,E07,P2,Loop tiling pass,in_progress,in_review,2026-11-06 12:29
+HEL-0066,E07,P1,Memory controller assertions,in_progress,in_review,2026-11-06 15:28
+HEL-0066,E07,P1,Memory controller assertions,in_review,done,2026-11-11 14:56
+HEL-0067,E07,P1,Refresh timing coverage,todo,in_progress,2026-11-16 14:27
+HEL-0067,E07,P1,Refresh timing coverage,in_progress,in_review,2026-11-17 11:02
+HEL-0067,E07,P1,Refresh timing coverage,in_review,done,2026-11-18 09:03
+HEL-0068,E07,P1,Write-leveling checks,todo,in_progress,2026-11-19 09:17
+HEL-0068,E07,P1,Write-leveling checks,in_progress,in_review,2026-11-19 15:01
+HEL-0068,E07,P1,Write-leveling checks,in_review,done,2026-11-20 11:30
+HEL-0069,E07,P1,Ddr phy training sequence,todo,in_progress,2026-11-23 10:31
+HEL-0069,E07,P1,Ddr phy training sequence,in_progress,in_review,2026-11-24 09:20
+HEL-0069,E07,P1,Ddr phy training sequence,in_review,done,2026-11-25 12:34
+HEL-0070,E07,P1,Refresh timing coverage,todo,in_progress,2026-11-26 09:04
+HEL-0070,E07,P1,Refresh timing coverage,in_progress,in_review,2026-11-26 14:56
+HEL-0070,E07,P1,Refresh timing coverage,in_review,done,2026-12-01 08:21
+HEL-0071,E07,P1,Memory controller assertions,todo,in_progress,2026-12-02 09:50
+HEL-0071,E07,P1,Memory controller assertions,in_progress,in_review,2026-12-02 13:13
+HEL-0071,E07,P1,Memory controller assertions,in_review,done,2026-12-03 09:25
+HEL-0062,E07,P2,Loop tiling pass,in_review,done,2026-12-03 14:51
+HEL-0072,E07,P1,Memory controller assertions,todo,in_progress,2026-12-07 12:40
+HEL-0072,E07,P1,Memory controller assertions,in_progress,in_review,2026-12-08 11:50
+HEL-0073,E07,P2,Loop tiling pass,todo,in_progress,2026-12-11 15:01
+HEL-0072,E07,P1,Memory controller assertions,in_review,done,2026-12-14 12:15
+HEL-0074,E07,P1,Ddr phy training sequence,todo,in_progress,2026-12-14 13:56
+HEL-0074,E07,P1,Ddr phy training sequence,in_progress,in_review,2026-12-16 09:51
+HEL-0074,E07,P1,Ddr phy training sequence,in_review,done,2026-12-16 15:22
+HEL-0075,E07,P1,Ddr phy training sequence,todo,in_progress,2026-12-17 08:25
+HEL-0075,E07,P1,Ddr phy training sequence,in_progress,in_review,2026-12-23 15:35
+HEL-0073,E07,P2,Loop tiling pass,in_progress,in_review,2026-12-24 08:39
+HEL-0075,E07,P1,Ddr phy training sequence,in_review,done,2026-12-24 12:01
+HEL-0076,E07,P1,Memory controller assertions,todo,in_progress,2026-12-28 11:04
+HEL-0076,E07,P1,Memory controller assertions,in_progress,in_review,2026-12-29 12:39
+HEL-0076,E07,P1,Memory controller assertions,in_review,done,2026-12-31 10:04
+HEL-0077,E07,P1,Ddr phy training sequence,todo,in_progress,2026-12-31 11:37
+HEL-0078,E08,P2,Simd intrinsics lowering,todo,in_progress,2026-07-01 13:19
+HEL-0078,E08,P2,Simd intrinsics lowering,in_progress,in_review,2026-07-03 11:05
+HEL-0078,E08,P2,Simd intrinsics lowering,in_review,done,2026-07-06 11:32
+HEL-0079,E08,P2,Scheduler cost model,todo,in_progress,2026-07-06 14:49
+HEL-0079,E08,P2,Scheduler cost model,in_progress,in_review,2026-07-07 10:37
+HEL-0079,E08,P2,Scheduler cost model,in_review,done,2026-07-08 15:09
+HEL-0080,E08,P2,Simd intrinsics lowering,todo,in_progress,2026-07-09 10:10
+HEL-0080,E08,P2,Simd intrinsics lowering,in_progress,in_review,2026-07-10 09:50
+HEL-0081,E08,P1,Ecc error injection,todo,in_progress,2026-07-14 14:10
+HEL-0080,E08,P2,Simd intrinsics lowering,in_review,done,2026-07-15 09:26
+HEL-0082,E08,P2,Vector register allocation,todo,in_progress,2026-07-15 11:49
+HEL-0082,E08,P2,Vector register allocation,in_progress,in_review,2026-07-15 16:49
+HEL-0082,E08,P2,Vector register allocation,in_review,done,2026-07-17 09:02
+HEL-0083,E08,P2,Loop tiling pass,todo,in_progress,2026-07-20 14:56
+HEL-0083,E08,P2,Loop tiling pass,in_progress,in_review,2026-07-21 12:06
+HEL-0083,E08,P2,Loop tiling pass,in_review,done,2026-07-21 15:56
+HEL-0084,E08,P2,Loop tiling pass,todo,in_progress,2026-07-22 08:53
+HEL-0084,E08,P2,Loop tiling pass,in_progress,in_review,2026-07-28 15:26
+HEL-0084,E08,P2,Loop tiling pass,in_review,done,2026-07-29 10:49
+HEL-0085,E08,P2,Instruction fusion,todo,in_progress,2026-07-29 12:02
+HEL-0085,E08,P2,Instruction fusion,in_progress,in_review,2026-08-03 14:14
+HEL-0085,E08,P2,Instruction fusion,in_review,done,2026-08-04 09:25
+HEL-0081,E08,P1,Ecc error injection,in_progress,in_review,2026-08-04 11:31
+HEL-0086,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-08-04 15:31
+HEL-0081,E08,P1,Ecc error injection,in_review,done,2026-08-05 11:23
+HEL-0086,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-08-07 11:34
+HEL-0086,E08,P2,Auto-vectoriser tests,in_review,done,2026-08-11 13:36
+HEL-0087,E08,P2,Loop tiling pass,todo,in_progress,2026-08-11 16:48
+HEL-0087,E08,P2,Loop tiling pass,in_progress,in_review,2026-08-12 09:21
+HEL-0087,E08,P2,Loop tiling pass,in_review,done,2026-08-12 10:55
+HEL-0088,E08,P2,Scheduler cost model,todo,in_progress,2026-08-12 13:33
+HEL-0089,E08,P1,Write-leveling checks,todo,in_progress,2026-08-13 15:16
+HEL-0088,E08,P2,Scheduler cost model,in_progress,in_review,2026-08-14 09:44
+HEL-0088,E08,P2,Scheduler cost model,in_review,done,2026-08-14 10:51
+HEL-0089,E08,P1,Write-leveling checks,in_progress,in_review,2026-08-17 11:32
+HEL-0090,E08,P2,Simd intrinsics lowering,todo,in_progress,2026-08-17 13:53
+HEL-0090,E08,P2,Simd intrinsics lowering,in_progress,in_review,2026-08-17 16:16
+HEL-0090,E08,P2,Simd intrinsics lowering,in_review,done,2026-08-18 09:37
+HEL-0091,E08,P2,Vector register allocation,todo,in_progress,2026-08-20 10:31
+HEL-0089,E08,P1,Write-leveling checks,in_review,done,2026-08-21 11:58
+HEL-0092,E08,P1,Memory controller assertions,todo,in_progress,2026-08-24 14:34
+HEL-0091,E08,P2,Vector register allocation,in_progress,in_review,2026-08-25 15:24
+HEL-0091,E08,P2,Vector register allocation,in_review,done,2026-08-27 09:06
+HEL-0093,E08,P2,Vector register allocation,todo,in_progress,2026-08-27 11:04
+HEL-0093,E08,P2,Vector register allocation,in_progress,in_review,2026-08-31 11:33
+HEL-0093,E08,P2,Vector register allocation,in_review,done,2026-09-02 12:59
+HEL-0094,E08,P2,Vector register allocation,todo,in_progress,2026-09-03 09:30
+HEL-0094,E08,P2,Vector register allocation,in_progress,in_review,2026-09-04 09:38
+HEL-0094,E08,P2,Vector register allocation,in_review,done,2026-09-04 15:45
+HEL-0095,E08,P2,Instruction fusion,todo,in_progress,2026-09-07 11:35
+HEL-0092,E08,P1,Memory controller assertions,in_progress,in_review,2026-09-08 09:59
+HEL-0092,E08,P1,Memory controller assertions,in_review,done,2026-09-08 13:12
+HEL-0095,E08,P2,Instruction fusion,in_progress,in_review,2026-09-10 11:21
+HEL-0095,E08,P2,Instruction fusion,in_review,done,2026-09-14 11:54
+HEL-0096,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-09-15 09:45
+HEL-0096,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-09-15 11:21
+HEL-0096,E08,P2,Auto-vectoriser tests,in_review,done,2026-09-16 12:58
+HEL-0097,E08,P2,Vector register allocation,todo,in_progress,2026-09-16 16:31
+HEL-0097,E08,P2,Vector register allocation,in_progress,in_review,2026-09-17 09:34
+HEL-0097,E08,P2,Vector register allocation,in_review,done,2026-09-17 15:24
+HEL-0098,E08,P2,Vector register allocation,todo,in_progress,2026-09-18 10:10
+HEL-0098,E08,P2,Vector register allocation,in_progress,in_review,2026-09-18 14:05
+HEL-0098,E08,P2,Vector register allocation,in_review,done,2026-09-22 12:29
+HEL-0099,E08,P2,Simd intrinsics lowering,todo,in_progress,2026-09-23 09:54
+HEL-0099,E08,P2,Simd intrinsics lowering,in_progress,in_review,2026-09-23 14:38
+HEL-0099,E08,P2,Simd intrinsics lowering,in_review,done,2026-09-23 15:40
+HEL-0100,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-09-24 14:27
+HEL-0100,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-09-25 09:31
+HEL-0100,E08,P2,Auto-vectoriser tests,in_review,done,2026-09-25 12:39
+HEL-0101,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-09-29 11:51
+HEL-0101,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-09-29 14:59
+HEL-0101,E08,P2,Auto-vectoriser tests,in_review,done,2026-09-30 14:31
+HEL-0102,E08,P1,Write-leveling checks,todo,in_progress,2026-10-01 16:41
+HEL-0103,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-10-02 15:31
+HEL-0103,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-10-07 13:42
+HEL-0103,E08,P2,Auto-vectoriser tests,in_review,done,2026-10-08 14:51
+HEL-0104,E08,P2,Instruction fusion,todo,in_progress,2026-10-12 12:46
+HEL-0104,E08,P2,Instruction fusion,in_progress,in_review,2026-10-13 10:27
+HEL-0104,E08,P2,Instruction fusion,in_review,done,2026-10-14 12:49
+HEL-0105,E08,P2,Simd intrinsics lowering,todo,in_progress,2026-10-14 16:20
+HEL-0105,E08,P2,Simd intrinsics lowering,in_progress,in_review,2026-10-16 11:08
+HEL-0105,E08,P2,Simd intrinsics lowering,in_review,done,2026-10-16 14:28
+HEL-0106,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-10-19 09:38
+HEL-0102,E08,P1,Write-leveling checks,in_progress,in_review,2026-10-19 15:16
+HEL-0106,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-10-19 16:50
+HEL-0106,E08,P2,Auto-vectoriser tests,in_review,done,2026-10-20 15:20
+HEL-0107,E08,P2,Scheduler cost model,todo,in_progress,2026-10-20 16:42
+HEL-0107,E08,P2,Scheduler cost model,in_progress,in_review,2026-10-21 09:47
+HEL-0107,E08,P2,Scheduler cost model,in_review,done,2026-10-21 11:02
+HEL-0102,E08,P1,Write-leveling checks,in_review,done,2026-10-23 10:33
+HEL-0108,E08,P2,Instruction fusion,todo,in_progress,2026-10-23 16:32
+HEL-0109,E08,P1,Refresh timing coverage,todo,in_progress,2026-10-26 11:38
+HEL-0108,E08,P2,Instruction fusion,in_progress,in_review,2026-10-26 16:01
+HEL-0108,E08,P2,Instruction fusion,in_review,done,2026-10-27 10:31
+HEL-0110,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-10-27 14:32
+HEL-0109,E08,P1,Refresh timing coverage,in_progress,in_review,2026-10-27 16:44
+HEL-0110,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-10-28 16:09
+HEL-0110,E08,P2,Auto-vectoriser tests,in_review,done,2026-10-29 10:09
+HEL-0111,E08,P2,Vector register allocation,todo,in_progress,2026-10-30 11:07
+HEL-0109,E08,P1,Refresh timing coverage,in_review,done,2026-11-03 11:31
+HEL-0111,E08,P2,Vector register allocation,in_progress,in_review,2026-11-03 14:17
+HEL-0112,E08,P1,Write-leveling checks,todo,in_progress,2026-11-04 12:16
+HEL-0111,E08,P2,Vector register allocation,in_review,done,2026-11-06 10:47
+HEL-0113,E08,P2,Instruction fusion,todo,in_progress,2026-11-09 09:04
+HEL-0113,E08,P2,Instruction fusion,in_progress,in_review,2026-11-11 10:01
+HEL-0113,E08,P2,Instruction fusion,in_review,done,2026-11-11 10:36
+HEL-0114,E08,P2,Vector register allocation,todo,in_progress,2026-11-11 13:03
+HEL-0114,E08,P2,Vector register allocation,in_progress,in_review,2026-11-12 10:09
+HEL-0114,E08,P2,Vector register allocation,in_review,done,2026-11-12 12:42
+HEL-0115,E08,P2,Vector register allocation,todo,in_progress,2026-11-12 15:24
+HEL-0112,E08,P1,Write-leveling checks,in_progress,in_review,2026-11-13 10:05
+HEL-0112,E08,P1,Write-leveling checks,in_review,done,2026-11-13 15:08
+HEL-0115,E08,P2,Vector register allocation,in_progress,in_review,2026-11-16 13:44
+HEL-0115,E08,P2,Vector register allocation,in_review,done,2026-11-17 09:07
+HEL-0116,E08,P2,Loop tiling pass,todo,in_progress,2026-11-17 15:52
+HEL-0116,E08,P2,Loop tiling pass,in_progress,in_review,2026-11-18 11:10
+HEL-0116,E08,P2,Loop tiling pass,in_review,done,2026-11-19 12:39
+HEL-0117,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-11-19 15:18
+HEL-0117,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-11-19 17:06
+HEL-0117,E08,P2,Auto-vectoriser tests,in_review,done,2026-11-20 09:56
+HEL-0118,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-11-23 14:48
+HEL-0118,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-11-24 09:26
+HEL-0118,E08,P2,Auto-vectoriser tests,in_review,done,2026-11-24 12:22
+HEL-0119,E08,P2,Loop tiling pass,todo,in_progress,2026-11-25 10:07
+HEL-0120,E08,P1,Ecc error injection,todo,in_progress,2026-11-25 11:34
+HEL-0120,E08,P1,Ecc error injection,in_progress,in_review,2026-11-25 14:32
+HEL-0119,E08,P2,Loop tiling pass,in_progress,in_review,2026-11-26 11:22
+HEL-0119,E08,P2,Loop tiling pass,in_review,done,2026-11-27 11:14
+HEL-0120,E08,P1,Ecc error injection,in_review,done,2026-11-27 14:04
+HEL-0121,E08,P2,Auto-vectoriser tests,todo,in_progress,2026-11-27 16:12
+HEL-0121,E08,P2,Auto-vectoriser tests,in_progress,in_review,2026-11-30 09:19
+HEL-0121,E08,P2,Auto-vectoriser tests,in_review,done,2026-11-30 13:13
+HEL-0122,E08,P2,Vector register allocation,todo,in_progress,2026-12-01 14:19
+HEL-0122,E08,P2,Vector register allocation,in_progress,in_review,2026-12-03 11:07
+HEL-0122,E08,P2,Vector register allocation,in_review,done,2026-12-04 09:55
+HEL-0123,E08,P2,Vector register allocation,todo,in_progress,2026-12-04 11:04
+HEL-0123,E08,P2,Vector register allocation,in_progress,in_review,2026-12-08 13:59
+HEL-0123,E08,P2,Vector register allocation,in_review,done,2026-12-09 17:04
+HEL-0124,E08,P2,Vector register allocation,todo,in_progress,2026-12-10 09:06
+HEL-0124,E08,P2,Vector register allocation,in_progress,in_review,2026-12-11 14:23
+HEL-0124,E08,P2,Vector register allocation,in_review,done,2026-12-11 15:43
+HEL-0125,E08,P2,Vector register allocation,todo,in_progress,2026-12-14 15:53
+HEL-0125,E08,P2,Vector register allocation,in_progress,in_review,2026-12-15 14:16
+HEL-0125,E08,P2,Vector register allocation,in_review,done,2026-12-18 09:45
+HEL-0126,E08,P1,Memory controller assertions,todo,in_progress,2026-12-23 10:14
+HEL-0126,E08,P1,Memory controller assertions,in_progress,in_review,2026-12-24 11:41
+HEL-0127,E08,P2,Vector register allocation,todo,in_progress,2026-12-24 15:46
+HEL-0128,E09,P3,Hotspot measurement,todo,in_progress,2026-07-02 10:26
+HEL-0128,E09,P3,Hotspot measurement,in_progress,in_review,2026-07-02 14:34
+HEL-0128,E09,P3,Hotspot measurement,in_review,done,2026-07-03 11:57
+HEL-0129,E09,P3,Interposer stress model,todo,in_progress,2026-07-03 15:22
+HEL-0129,E09,P3,Interposer stress model,in_progress,in_review,2026-07-08 15:07
+HEL-0129,E09,P3,Interposer stress model,in_review,done,2026-07-14 15:15
+HEL-0130,E09,P1,Write-leveling checks,todo,in_progress,2026-07-15 10:28
+HEL-0131,E09,P3,Interposer stress model,todo,in_progress,2026-07-16 12:43
+HEL-0131,E09,P3,Interposer stress model,in_progress,in_review,2026-07-16 14:32
+HEL-0131,E09,P3,Interposer stress model,in_review,done,2026-07-17 13:49
+HEL-0132,E09,P3,Hotspot measurement,todo,in_progress,2026-07-20 13:12
+HEL-0132,E09,P3,Hotspot measurement,in_progress,in_review,2026-07-20 14:20
+HEL-0130,E09,P1,Write-leveling checks,in_progress,in_review,2026-07-21 14:37
+HEL-0132,E09,P3,Hotspot measurement,in_review,done,2026-07-21 14:44
+HEL-0133,E09,P3,Thermal via layout,todo,in_progress,2026-07-22 11:46
+HEL-0133,E09,P3,Thermal via layout,in_progress,in_review,2026-08-18 11:34
+HEL-0133,E09,P3,Thermal via layout,in_review,done,2026-08-19 09:53
+HEL-0134,E09,P3,Hotspot measurement,todo,in_progress,2026-08-19 15:13
+HEL-0130,E09,P1,Write-leveling checks,in_review,done,2026-08-20 10:57
+HEL-0134,E09,P3,Hotspot measurement,in_progress,in_review,2026-08-20 14:51
+HEL-0134,E09,P3,Hotspot measurement,in_review,done,2026-08-21 11:52
+HEL-0135,E09,P3,Warpage simulation,todo,in_progress,2026-08-24 14:44
+HEL-0135,E09,P3,Warpage simulation,in_progress,in_review,2026-08-25 11:06
+HEL-0135,E09,P3,Warpage simulation,in_review,done,2026-08-26 09:33
+HEL-0136,E09,P1,Memory controller assertions,todo,in_progress,2026-08-26 15:47
+HEL-0137,E09,P3,Heat spreader options,todo,in_progress,2026-08-27 11:26
+HEL-0137,E09,P3,Heat spreader options,in_progress,in_review,2026-08-28 09:49
+HEL-0137,E09,P3,Heat spreader options,in_review,done,2026-08-28 14:42
+HEL-0138,E09,P3,Hotspot measurement,todo,in_progress,2026-09-02 11:16
+HEL-0138,E09,P3,Hotspot measurement,in_progress,in_review,2026-09-02 15:42
+HEL-0138,E09,P3,Hotspot measurement,in_review,done,2026-09-03 12:08
+HEL-0139,E09,P3,Heat spreader options,todo,in_progress,2026-09-03 14:55
+HEL-0139,E09,P3,Heat spreader options,in_progress,in_review,2026-09-04 11:23
+HEL-0139,E09,P3,Heat spreader options,in_review,done,2026-09-04 14:00
+HEL-0140,E09,P3,Hotspot measurement,todo,in_progress,2026-09-07 13:16
+HEL-0140,E09,P3,Hotspot measurement,in_progress,in_review,2026-09-08 10:48
+HEL-0140,E09,P3,Hotspot measurement,in_review,done,2026-09-08 13:37
+HEL-0136,E09,P1,Memory controller assertions,in_progress,in_review,2026-09-09 10:24
+HEL-0141,E09,P3,Heat spreader options,todo,in_progress,2026-09-11 11:01
+HEL-0141,E09,P3,Heat spreader options,in_progress,in_review,2026-09-14 11:55
+HEL-0136,E09,P1,Memory controller assertions,in_review,done,2026-09-15 15:23
+HEL-0141,E09,P3,Heat spreader options,in_review,done,2026-09-17 11:07
+HEL-0142,E09,P3,Interposer stress model,todo,in_progress,2026-09-18 09:55
+HEL-0142,E09,P3,Interposer stress model,in_progress,in_review,2026-09-21 15:53
+HEL-0143,E09,P1,Refresh timing coverage,todo,in_progress,2026-09-22 10:14
+HEL-0142,E09,P3,Interposer stress model,in_review,done,2026-09-23 10:38
+HEL-0144,E09,P3,Warpage simulation,todo,in_progress,2026-09-23 15:44
+HEL-0143,E09,P1,Refresh timing coverage,in_progress,in_review,2026-09-29 09:59
+HEL-0144,E09,P3,Warpage simulation,in_progress,in_review,2026-09-30 11:39
+HEL-0144,E09,P3,Warpage simulation,in_review,done,2026-09-30 13:14
+HEL-0145,E09,P3,Thermal via layout,todo,in_progress,2026-10-01 11:40
+HEL-0145,E09,P3,Thermal via layout,in_progress,in_review,2026-10-01 14:03
+HEL-0145,E09,P3,Thermal via layout,in_review,done,2026-10-08 15:02
+HEL-0146,E09,P3,Interposer stress model,todo,in_progress,2026-10-09 10:35
+HEL-0146,E09,P3,Interposer stress model,in_progress,in_review,2026-10-13 13:20
+HEL-0146,E09,P3,Interposer stress model,in_review,done,2026-10-15 09:37
+HEL-0147,E09,P3,Die-attach thermal model,todo,in_progress,2026-10-15 16:07
+HEL-0147,E09,P3,Die-attach thermal model,in_progress,in_review,2026-10-16 11:19
+HEL-0143,E09,P1,Refresh timing coverage,in_review,done,2026-10-16 13:19
+HEL-0147,E09,P3,Die-attach thermal model,in_review,done,2026-10-16 14:50
+HEL-0148,E09,P3,Hotspot measurement,todo,in_progress,2026-10-19 14:09
+HEL-0148,E09,P3,Hotspot measurement,in_progress,in_review,2026-10-21 13:22
+HEL-0148,E09,P3,Hotspot measurement,in_review,done,2026-10-23 09:45
+HEL-0149,E09,P3,Die-attach thermal model,todo,in_progress,2026-10-23 13:20
+HEL-0149,E09,P3,Die-attach thermal model,in_progress,in_review,2026-10-23 14:34
+HEL-0150,E09,P1,Read-leveling testbench,todo,in_progress,2026-10-26 14:55
+HEL-0149,E09,P3,Die-attach thermal model,in_review,done,2026-10-27 09:44
+HEL-0151,E09,P3,Hotspot measurement,todo,in_progress,2026-10-27 11:32
+HEL-0151,E09,P3,Hotspot measurement,in_progress,in_review,2026-10-27 15:53
+HEL-0151,E09,P3,Hotspot measurement,in_review,done,2026-10-28 15:02
+HEL-0150,E09,P1,Read-leveling testbench,in_progress,in_review,2026-10-29 12:17
+HEL-0152,E09,P3,Interposer stress model,todo,in_progress,2026-11-02 14:26
+HEL-0150,E09,P1,Read-leveling testbench,in_review,done,2026-11-03 10:27
+HEL-0153,E09,P1,Ecc error injection,todo,in_progress,2026-11-03 15:34
+HEL-0152,E09,P3,Interposer stress model,in_progress,in_review,2026-11-11 09:59
+HEL-0153,E09,P1,Ecc error injection,in_progress,in_review,2026-11-12 13:00
+HEL-0152,E09,P3,Interposer stress model,in_review,done,2026-11-13 11:35
+HEL-0154,E09,P3,Heat spreader options,todo,in_progress,2026-11-16 10:05
+HEL-0154,E09,P3,Heat spreader options,in_progress,in_review,2026-11-16 14:44
+HEL-0154,E09,P3,Heat spreader options,in_review,done,2026-11-18 13:38
+HEL-0155,E09,P3,Interposer stress model,todo,in_progress,2026-11-19 12:40
+HEL-0155,E09,P3,Interposer stress model,in_progress,in_review,2026-11-20 11:13
+HEL-0155,E09,P3,Interposer stress model,in_review,done,2026-11-23 09:52
+HEL-0156,E09,P3,Interposer stress model,todo,in_progress,2026-11-24 13:42
+HEL-0156,E09,P3,Interposer stress model,in_progress,in_review,2026-11-27 14:35
+HEL-0156,E09,P3,Interposer stress model,in_review,done,2026-11-27 15:27
+HEL-0157,E09,P3,Interposer stress model,todo,in_progress,2026-11-30 12:35
+HEL-0157,E09,P3,Interposer stress model,in_progress,in_review,2026-12-01 11:34
+HEL-0157,E09,P3,Interposer stress model,in_review,done,2026-12-02 11:11
+HEL-0158,E09,P3,Interposer stress model,todo,in_progress,2026-12-02 14:51
+HEL-0158,E09,P3,Interposer stress model,in_progress,in_review,2026-12-03 13:55
+HEL-0158,E09,P3,Interposer stress model,in_review,done,2026-12-08 10:28
+HEL-0153,E09,P1,Ecc error injection,in_review,done,2026-12-08 11:35
+HEL-0159,E09,P3,Heat spreader options,todo,in_progress,2026-12-09 14:29
+HEL-0159,E09,P3,Heat spreader options,in_progress,in_review,2026-12-17 11:52
+HEL-0159,E09,P3,Heat spreader options,in_review,done,2026-12-18 09:53
+HEL-0160,E09,P3,Heat spreader options,todo,in_progress,2026-12-18 14:07
+HEL-0160,E09,P3,Heat spreader options,in_progress,in_review,2026-12-23 11:25
+HEL-0160,E09,P3,Heat spreader options,in_review,done,2026-12-24 12:18
+HEL-0161,E09,P3,Thermal via layout,todo,in_progress,2026-12-24 13:35
+HEL-0161,E09,P3,Thermal via layout,in_progress,in_review,2026-12-29 15:09
+HEL-0161,E09,P3,Thermal via layout,in_review,done,2026-12-30 10:04
+HEL-0162,E09,P3,Warpage simulation,todo,in_progress,2026-12-30 14:19
+HEL-0162,E09,P3,Warpage simulation,in_progress,in_review,2026-12-31 10:59
+HEL-0163,E10,P1,Read-leveling testbench,todo,in_progress,2026-07-06 08:54
+HEL-0163,E10,P1,Read-leveling testbench,in_progress,in_review,2026-07-06 11:46
+HEL-0163,E10,P1,Read-leveling testbench,in_review,done,2026-07-07 10:10
+HEL-0164,E10,P1,Refresh timing coverage,todo,in_progress,2026-07-07 15:50
+HEL-0164,E10,P1,Refresh timing coverage,in_progress,in_review,2026-07-08 10:53
+HEL-0165,E10,P3,Die-attach thermal model,todo,in_progress,2026-07-09 09:57
+HEL-0164,E10,P1,Refresh timing coverage,in_review,done,2026-07-10 14:11
+HEL-0166,E10,P1,Ecc error injection,todo,in_progress,2026-07-14 12:17
+HEL-0166,E10,P1,Ecc error injection,in_progress,in_review,2026-07-14 14:03
+HEL-0166,E10,P1,Ecc error injection,in_review,done,2026-07-15 16:29
+HEL-0165,E10,P3,Die-attach thermal model,in_progress,in_review,2026-07-16 09:25
+HEL-0167,E10,P1,Write-leveling checks,todo,in_progress,2026-07-16 12:44
+HEL-0167,E10,P1,Write-leveling checks,in_progress,in_review,2026-07-17 09:11
+HEL-0167,E10,P1,Write-leveling checks,in_review,done,2026-07-17 14:44
+HEL-0168,E10,P1,Write-leveling checks,todo,in_progress,2026-07-20 09:33
+HEL-0165,E10,P3,Die-attach thermal model,in_review,done,2026-07-22 12:12
+HEL-0168,E10,P1,Write-leveling checks,in_progress,in_review,2026-07-22 16:43
+HEL-0168,E10,P1,Write-leveling checks,in_review,done,2026-07-23 11:30
+HEL-0169,E10,P1,Memory controller assertions,todo,in_progress,2026-07-27 10:43
+HEL-0169,E10,P1,Memory controller assertions,in_progress,in_review,2026-07-27 15:35
+HEL-0169,E10,P1,Memory controller assertions,in_review,done,2026-07-28 08:53
+HEL-0170,E10,P1,Write-leveling checks,todo,in_progress,2026-07-28 12:27
+HEL-0171,E10,P3,Warpage simulation,todo,in_progress,2026-07-29 10:08
+HEL-0170,E10,P1,Write-leveling checks,in_progress,in_review,2026-07-29 14:36
+HEL-0171,E10,P3,Warpage simulation,in_progress,in_review,2026-07-30 12:43
+HEL-0170,E10,P1,Write-leveling checks,in_review,done,2026-07-30 14:39
+HEL-0172,E10,P1,Refresh timing coverage,todo,in_progress,2026-07-31 11:55
+HEL-0172,E10,P1,Refresh timing coverage,in_progress,in_review,2026-08-03 10:28
+HEL-0172,E10,P1,Refresh timing coverage,in_review,done,2026-08-03 12:35
+HEL-0173,E10,P1,Ecc error injection,todo,in_progress,2026-08-03 14:01
+HEL-0173,E10,P1,Ecc error injection,in_progress,in_review,2026-08-04 12:08
+HEL-0173,E10,P1,Ecc error injection,in_review,done,2026-08-04 13:38
+HEL-0174,E10,P1,Refresh timing coverage,todo,in_progress,2026-08-04 15:16
+HEL-0174,E10,P1,Refresh timing coverage,in_progress,in_review,2026-08-06 15:40
+HEL-0171,E10,P3,Warpage simulation,in_review,done,2026-08-07 09:39
+HEL-0174,E10,P1,Refresh timing coverage,in_review,done,2026-08-07 11:16
+HEL-0175,E10,P3,Warpage simulation,todo,in_progress,2026-08-07 14:42
+HEL-0176,E10,P1,Refresh timing coverage,todo,in_progress,2026-08-10 12:11
+HEL-0176,E10,P1,Refresh timing coverage,in_progress,in_review,2026-08-11 08:27
+HEL-0176,E10,P1,Refresh timing coverage,in_review,done,2026-08-11 15:04
+HEL-0177,E10,P1,Write-leveling checks,todo,in_progress,2026-08-13 09:26
+HEL-0175,E10,P3,Warpage simulation,in_progress,in_review,2026-08-13 12:12
+HEL-0177,E10,P1,Write-leveling checks,in_progress,in_review,2026-08-14 12:13
+HEL-0175,E10,P3,Warpage simulation,in_review,done,2026-09-01 13:16
+HEL-0177,E10,P1,Write-leveling checks,in_review,done,2026-09-01 15:19
+HEL-0178,E10,P1,Refresh timing coverage,todo,in_progress,2026-09-02 12:48
+HEL-0178,E10,P1,Refresh timing coverage,in_progress,in_review,2026-09-03 10:33
+HEL-0178,E10,P1,Refresh timing coverage,in_review,done,2026-09-03 14:49
+HEL-0179,E10,P1,Read-leveling testbench,todo,in_progress,2026-09-04 11:40
+HEL-0179,E10,P1,Read-leveling testbench,in_progress,in_review,2026-09-04 16:15
+HEL-0179,E10,P1,Read-leveling testbench,in_review,done,2026-09-07 10:06
+HEL-0180,E10,P1,Ecc error injection,todo,in_progress,2026-09-08 09:45
+HEL-0180,E10,P1,Ecc error injection,in_progress,in_review,2026-09-08 16:43
+HEL-0180,E10,P1,Ecc error injection,in_review,done,2026-09-09 09:26
+HEL-0181,E10,P1,Memory controller assertions,todo,in_progress,2026-09-09 10:19
+HEL-0181,E10,P1,Memory controller assertions,in_progress,in_review,2026-09-09 12:36
+HEL-0182,E10,P3,Die-attach thermal model,todo,in_progress,2026-09-09 15:01
+HEL-0181,E10,P1,Memory controller assertions,in_review,done,2026-09-11 08:50
+HEL-0183,E10,P1,Read-leveling testbench,todo,in_progress,2026-09-14 15:22
+HEL-0182,E10,P3,Die-attach thermal model,in_progress,in_review,2026-09-15 09:18
+HEL-0183,E10,P1,Read-leveling testbench,in_progress,in_review,2026-09-16 15:12
+HEL-0183,E10,P1,Read-leveling testbench,in_review,done,2026-09-16 15:49
+HEL-0184,E10,P1,Ddr phy training sequence,todo,in_progress,2026-09-18 11:47
+HEL-0184,E10,P1,Ddr phy training sequence,in_progress,in_review,2026-09-21 09:59
+HEL-0184,E10,P1,Ddr phy training sequence,in_review,done,2026-09-21 12:06
+HEL-0185,E10,P1,Refresh timing coverage,todo,in_progress,2026-09-21 15:32
+HEL-0185,E10,P1,Refresh timing coverage,in_progress,in_review,2026-09-22 10:06
+HEL-0185,E10,P1,Refresh timing coverage,in_review,done,2026-09-22 13:36
+HEL-0186,E10,P1,Refresh timing coverage,todo,in_progress,2026-09-22 16:15
+HEL-0186,E10,P1,Refresh timing coverage,in_progress,in_review,2026-09-23 09:37
+HEL-0186,E10,P1,Refresh timing coverage,in_review,done,2026-09-24 08:44
+HEL-0187,E10,P1,Memory controller assertions,todo,in_progress,2026-09-24 11:08
+HEL-0187,E10,P1,Memory controller assertions,in_progress,in_review,2026-09-24 14:09
+HEL-0187,E10,P1,Memory controller assertions,in_review,done,2026-09-29 09:08
+HEL-0188,E10,P1,Ecc error injection,todo,in_progress,2026-09-30 09:02
+HEL-0188,E10,P1,Ecc error injection,in_progress,in_review,2026-09-30 16:12
+HEL-0188,E10,P1,Ecc error injection,in_review,done,2026-10-01 08:32
+HEL-0189,E10,P1,Write-leveling checks,todo,in_progress,2026-10-01 10:54
+HEL-0189,E10,P1,Write-leveling checks,in_progress,in_review,2026-10-07 10:32
+HEL-0189,E10,P1,Write-leveling checks,in_review,done,2026-10-12 12:23
+HEL-0190,E10,P1,Ecc error injection,todo,in_progress,2026-10-12 14:37
+HEL-0190,E10,P1,Ecc error injection,in_progress,in_review,2026-10-13 08:32
+HEL-0190,E10,P1,Ecc error injection,in_review,done,2026-10-14 11:20
+HEL-0182,E10,P3,Die-attach thermal model,in_review,done,2026-10-14 16:00
+HEL-0191,E10,P1,Ddr phy training sequence,todo,in_progress,2026-10-15 08:43
+HEL-0191,E10,P1,Ddr phy training sequence,in_progress,in_review,2026-10-15 12:45
+HEL-0191,E10,P1,Ddr phy training sequence,in_review,done,2026-10-15 15:21
+HEL-0192,E10,P1,Memory controller assertions,todo,in_progress,2026-10-16 14:07
+HEL-0193,E10,P3,Interposer stress model,todo,in_progress,2026-10-21 09:37
+HEL-0192,E10,P1,Memory controller assertions,in_progress,in_review,2026-10-21 13:54
+HEL-0192,E10,P1,Memory controller assertions,in_review,done,2026-10-22 13:14
+HEL-0193,E10,P3,Interposer stress model,in_progress,in_review,2026-10-23 12:58
+HEL-0194,E10,P1,Write-leveling checks,todo,in_progress,2026-10-23 15:30
+HEL-0194,E10,P1,Write-leveling checks,in_progress,in_review,2026-10-26 12:04
+HEL-0194,E10,P1,Write-leveling checks,in_review,done,2026-10-26 14:41
+HEL-0195,E10,P1,Ddr phy training sequence,todo,in_progress,2026-10-27 15:44
+HEL-0195,E10,P1,Ddr phy training sequence,in_progress,in_review,2026-10-28 14:48
+HEL-0195,E10,P1,Ddr phy training sequence,in_review,done,2026-10-29 09:16
+HEL-0196,E10,P1,Ecc error injection,todo,in_progress,2026-10-29 14:36
+HEL-0193,E10,P3,Interposer stress model,in_review,done,2026-10-30 09:21
+HEL-0196,E10,P1,Ecc error injection,in_progress,in_review,2026-11-03 09:39
+HEL-0196,E10,P1,Ecc error injection,in_review,done,2026-11-04 13:00
+HEL-0197,E10,P1,Ecc error injection,todo,in_progress,2026-11-04 16:29
+HEL-0197,E10,P1,Ecc error injection,in_progress,in_review,2026-11-05 11:31
+HEL-0197,E10,P1,Ecc error injection,in_review,done,2026-11-06 12:25
+HEL-0198,E10,P1,Write-leveling checks,todo,in_progress,2026-11-09 09:29
+HEL-0198,E10,P1,Write-leveling checks,in_progress,in_review,2026-11-12 13:20
+HEL-0198,E10,P1,Write-leveling checks,in_review,done,2026-11-13 13:12
+HEL-0199,E10,P1,Refresh timing coverage,todo,in_progress,2026-11-13 14:25
+HEL-0200,E10,P3,Warpage simulation,todo,in_progress,2026-11-16 12:25
+HEL-0199,E10,P1,Refresh timing coverage,in_progress,in_review,2026-11-17 09:26
+HEL-0199,E10,P1,Refresh timing coverage,in_review,done,2026-11-18 09:58
+HEL-0201,E10,P1,Refresh timing coverage,todo,in_progress,2026-11-18 14:48
+HEL-0201,E10,P1,Refresh timing coverage,in_progress,in_review,2026-11-23 09:05
+HEL-0201,E10,P1,Refresh timing coverage,in_review,done,2026-11-23 14:42
+HEL-0200,E10,P3,Warpage simulation,in_progress,in_review,2026-11-24 09:05
+HEL-0202,E10,P1,Refresh timing coverage,todo,in_progress,2026-11-26 09:43
+HEL-0202,E10,P1,Refresh timing coverage,in_progress,in_review,2026-11-30 09:49
+HEL-0202,E10,P1,Refresh timing coverage,in_review,done,2026-11-30 16:04
+HEL-0203,E10,P1,Ddr phy training sequence,todo,in_progress,2026-12-01 11:19
+HEL-0203,E10,P1,Ddr phy training sequence,in_progress,in_review,2026-12-01 15:52
+HEL-0203,E10,P1,Ddr phy training sequence,in_review,done,2026-12-02 12:43
+HEL-0204,E10,P1,Read-leveling testbench,todo,in_progress,2026-12-04 08:51
+HEL-0204,E10,P1,Read-leveling testbench,in_progress,in_review,2026-12-04 16:01
+HEL-0204,E10,P1,Read-leveling testbench,in_review,done,2026-12-07 15:40
+HEL-0205,E10,P1,Ecc error injection,todo,in_progress,2026-12-08 12:58
+HEL-0205,E10,P1,Ecc error injection,in_progress,in_review,2026-12-08 16:27
+HEL-0205,E10,P1,Ecc error injection,in_review,done,2026-12-09 15:51
+HEL-0206,E10,P1,Read-leveling testbench,todo,in_progress,2026-12-11 15:13
+HEL-0206,E10,P1,Read-leveling testbench,in_progress,in_review,2026-12-14 09:12
+HEL-0206,E10,P1,Read-leveling testbench,in_review,done,2026-12-16 16:29
+HEL-0207,E10,P1,Refresh timing coverage,todo,in_progress,2026-12-21 10:29
+HEL-0207,E10,P1,Refresh timing coverage,in_progress,in_review,2026-12-23 12:36
+HEL-0208,E11,P1,Ddr phy training sequence,todo,in_progress,2026-07-01 14:45
+HEL-0209,E11,P2,Instruction fusion,todo,in_progress,2026-07-02 11:26
+HEL-0209,E11,P2,Instruction fusion,in_progress,in_review,2026-07-03 15:25
+HEL-0208,E11,P1,Ddr phy training sequence,in_progress,in_review,2026-07-08 09:30
+HEL-0209,E11,P2,Instruction fusion,in_review,done,2026-07-08 13:53
+HEL-0208,E11,P1,Ddr phy training sequence,in_review,done,2026-07-08 15:32
+HEL-0210,E11,P1,Ecc error injection,todo,in_progress,2026-07-10 09:15
+HEL-0211,E11,P2,Simd intrinsics lowering,todo,in_progress,2026-07-14 16:02
+HEL-0210,E11,P1,Ecc error injection,in_progress,in_review,2026-07-15 09:44
+HEL-0210,E11,P1,Ecc error injection,in_review,done,2026-07-15 12:08
+HEL-0211,E11,P2,Simd intrinsics lowering,in_progress,in_review,2026-07-15 15:46
+HEL-0212,E11,P1,Ecc error injection,todo,in_progress,2026-07-16 11:55
+HEL-0212,E11,P1,Ecc error injection,in_progress,in_review,2026-07-20 11:01
+HEL-0212,E11,P1,Ecc error injection,in_review,done,2026-07-21 10:37
+HEL-0213,E11,P1,Write-leveling checks,todo,in_progress,2026-07-23 14:27
+HEL-0213,E11,P1,Write-leveling checks,in_progress,in_review,2026-07-24 09:16
+HEL-0213,E11,P1,Write-leveling checks,in_review,done,2026-07-24 12:35
+HEL-0214,E11,P1,Read-leveling testbench,todo,in_progress,2026-07-27 09:22
+HEL-0214,E11,P1,Read-leveling testbench,in_progress,in_review,2026-07-28 16:32
+HEL-0214,E11,P1,Read-leveling testbench,in_review,done,2026-07-30 10:40
+HEL-0211,E11,P2,Simd intrinsics lowering,in_review,done,2026-07-31 13:08
+HEL-0215,E11,P1,Ecc error injection,todo,in_progress,2026-08-04 11:11
+HEL-0215,E11,P1,Ecc error injection,in_progress,in_review,2026-08-04 12:25
+HEL-0215,E11,P1,Ecc error injection,in_review,done,2026-08-05 16:23
+HEL-0216,E11,P2,Vector register allocation,todo,in_progress,2026-08-07 12:54
+HEL-0216,E11,P2,Vector register allocation,in_progress,in_review,2026-08-07 14:13
+HEL-0217,E11,P1,Ddr phy training sequence,todo,in_progress,2026-08-10 15:46
+HEL-0217,E11,P1,Ddr phy training sequence,in_progress,in_review,2026-08-12 14:40
+HEL-0217,E11,P1,Ddr phy training sequence,in_review,done,2026-08-13 16:31
+HEL-0218,E11,P1,Memory controller assertions,todo,in_progress,2026-08-14 09:48
+HEL-0218,E11,P1,Memory controller assertions,in_progress,in_review,2026-08-31 15:42
+HEL-0218,E11,P1,Memory controller assertions,in_review,done,2026-09-01 17:06
+HEL-0219,E11,P1,Ecc error injection,todo,in_progress,2026-09-03 10:58
+HEL-0219,E11,P1,Ecc error injection,in_progress,in_review,2026-09-03 16:34
+HEL-0219,E11,P1,Ecc error injection,in_review,done,2026-09-07 09:26
+HEL-0220,E11,P1,Ddr phy training sequence,todo,in_progress,2026-09-08 10:03
+HEL-0220,E11,P1,Ddr phy training sequence,in_progress,in_review,2026-09-08 15:44
+HEL-0216,E11,P2,Vector register allocation,in_review,done,2026-09-09 14:22
+HEL-0220,E11,P1,Ddr phy training sequence,in_review,done,2026-09-10 12:39
+HEL-0221,E11,P1,Write-leveling checks,todo,in_progress,2026-09-10 15:30
+HEL-0221,E11,P1,Write-leveling checks,in_progress,in_review,2026-09-11 10:06
+HEL-0221,E11,P1,Write-leveling checks,in_review,done,2026-09-11 14:54
+HEL-0222,E11,P1,Read-leveling testbench,todo,in_progress,2026-09-14 10:36
+HEL-0222,E11,P1,Read-leveling testbench,in_progress,in_review,2026-09-14 15:33
+HEL-0222,E11,P1,Read-leveling testbench,in_review,done,2026-09-15 10:19
+HEL-0223,E11,P1,Memory controller assertions,todo,in_progress,2026-09-15 12:11
+HEL-0223,E11,P1,Memory controller assertions,in_progress,in_review,2026-09-16 11:06
+HEL-0223,E11,P1,Memory controller assertions,in_review,done,2026-09-18 11:19
+HEL-0224,E11,P1,Write-leveling checks,todo,in_progress,2026-09-21 14:18
+HEL-0224,E11,P1,Write-leveling checks,in_progress,in_review,2026-09-22 10:37
+HEL-0224,E11,P1,Write-leveling checks,in_review,done,2026-09-23 17:00
+HEL-0225,E11,P1,Refresh timing coverage,todo,in_progress,2026-09-24 11:31
+HEL-0225,E11,P1,Refresh timing coverage,in_progress,in_review,2026-09-25 13:59
+HEL-0225,E11,P1,Refresh timing coverage,in_review,done,2026-09-28 15:24
+HEL-0226,E11,P2,Auto-vectoriser tests,todo,in_progress,2026-09-28 16:37
+HEL-0227,E11,P1,Read-leveling testbench,todo,in_progress,2026-09-29 12:00
+HEL-0227,E11,P1,Read-leveling testbench,in_progress,in_review,2026-09-29 12:52
+HEL-0227,E11,P1,Read-leveling testbench,in_review,done,2026-09-29 15:38
+HEL-0228,E11,P1,Memory controller assertions,todo,in_progress,2026-09-30 12:21
+HEL-0226,E11,P2,Auto-vectoriser tests,in_progress,in_review,2026-09-30 15:14
+HEL-0226,E11,P2,Auto-vectoriser tests,in_review,done,2026-10-02 09:38
+HEL-0228,E11,P1,Memory controller assertions,in_progress,in_review,2026-10-06 11:50
+HEL-0228,E11,P1,Memory controller assertions,in_review,done,2026-10-06 13:56
+HEL-0229,E11,P1,Refresh timing coverage,todo,in_progress,2026-10-07 11:08
+HEL-0229,E11,P1,Refresh timing coverage,in_progress,in_review,2026-10-07 15:21
+HEL-0229,E11,P1,Refresh timing coverage,in_review,done,2026-10-08 09:45
+HEL-0230,E11,P1,Ecc error injection,todo,in_progress,2026-10-08 14:20
+HEL-0231,E11,P2,Loop tiling pass,todo,in_progress,2026-10-08 15:37
+HEL-0230,E11,P1,Ecc error injection,in_progress,in_review,2026-10-09 10:10
+HEL-0230,E11,P1,Ecc error injection,in_review,done,2026-10-09 11:31
+HEL-0232,E11,P1,Ddr phy training sequence,todo,in_progress,2026-10-12 13:52
+HEL-0231,E11,P2,Loop tiling pass,in_progress,in_review,2026-10-13 13:17
+HEL-0232,E11,P1,Ddr phy training sequence,in_progress,in_review,2026-10-13 14:24
+HEL-0232,E11,P1,Ddr phy training sequence,in_review,done,2026-10-19 12:40
+HEL-0233,E11,P1,Memory controller assertions,todo,in_progress,2026-10-22 09:38
+HEL-0233,E11,P1,Memory controller assertions,in_progress,in_review,2026-10-22 13:56
+HEL-0233,E11,P1,Memory controller assertions,in_review,done,2026-10-22 16:31
+HEL-0234,E11,P1,Read-leveling testbench,todo,in_progress,2026-10-23 10:33
+HEL-0234,E11,P1,Read-leveling testbench,in_progress,in_review,2026-10-23 10:50
+HEL-0234,E11,P1,Read-leveling testbench,in_review,done,2026-10-23 15:00
+HEL-0235,E11,P1,Write-leveling checks,todo,in_progress,2026-10-23 15:44
+HEL-0235,E11,P1,Write-leveling checks,in_progress,in_review,2026-10-26 09:53
+HEL-0235,E11,P1,Write-leveling checks,in_review,done,2026-10-26 13:38
+HEL-0236,E11,P1,Write-leveling checks,todo,in_progress,2026-10-27 16:02
+HEL-0236,E11,P1,Write-leveling checks,in_progress,in_review,2026-10-28 14:39
+HEL-0236,E11,P1,Write-leveling checks,in_review,done,2026-10-30 11:38
+HEL-0237,E11,P1,Memory controller assertions,todo,in_progress,2026-11-03 16:01
+HEL-0237,E11,P1,Memory controller assertions,in_progress,in_review,2026-11-04 13:02
+HEL-0237,E11,P1,Memory controller assertions,in_review,done,2026-11-04 15:50
+HEL-0231,E11,P2,Loop tiling pass,in_review,done,2026-11-05 09:30
+HEL-0238,E11,P1,Write-leveling checks,todo,in_progress,2026-11-10 12:28
+HEL-0239,E11,P2,Auto-vectoriser tests,todo,in_progress,2026-11-10 14:37
+HEL-0238,E11,P1,Write-leveling checks,in_progress,in_review,2026-11-11 13:15
+HEL-0238,E11,P1,Write-leveling checks,in_review,done,2026-11-12 10:57
+HEL-0240,E11,P1,Read-leveling testbench,todo,in_progress,2026-11-12 14:31
+HEL-0240,E11,P1,Read-leveling testbench,in_progress,in_review,2026-11-13 16:29
+HEL-0240,E11,P1,Read-leveling testbench,in_review,done,2026-11-16 10:31
+HEL-0241,E11,P1,Refresh timing coverage,todo,in_progress,2026-11-16 15:33
+HEL-0239,E11,P2,Auto-vectoriser tests,in_progress,in_review,2026-11-19 09:10
+HEL-0241,E11,P1,Refresh timing coverage,in_progress,in_review,2026-11-19 12:13
+HEL-0241,E11,P1,Refresh timing coverage,in_review,done,2026-11-20 11:13
+HEL-0242,E11,P1,Refresh timing coverage,todo,in_progress,2026-11-23 10:30
+HEL-0242,E11,P1,Refresh timing coverage,in_progress,in_review,2026-11-24 15:48
+HEL-0242,E11,P1,Refresh timing coverage,in_review,done,2026-11-25 10:40
+HEL-0239,E11,P2,Auto-vectoriser tests,in_review,done,2026-11-27 13:33
+HEL-0243,E11,P1,Ddr phy training sequence,todo,in_progress,2026-11-27 14:48
+HEL-0243,E11,P1,Ddr phy training sequence,in_progress,in_review,2026-11-30 10:49
+HEL-0243,E11,P1,Ddr phy training sequence,in_review,done,2026-12-02 14:17
+HEL-0244,E11,P1,Refresh timing coverage,todo,in_progress,2026-12-02 16:31
+HEL-0244,E11,P1,Refresh timing coverage,in_progress,in_review,2026-12-04 13:10
+HEL-0245,E11,P2,Auto-vectoriser tests,todo,in_progress,2026-12-04 15:13
+HEL-0244,E11,P1,Refresh timing coverage,in_review,done,2026-12-04 16:27
+HEL-0246,E11,P1,Memory controller assertions,todo,in_progress,2026-12-07 10:54
+HEL-0246,E11,P1,Memory controller assertions,in_progress,in_review,2026-12-08 09:40
+HEL-0246,E11,P1,Memory controller assertions,in_review,done,2026-12-08 14:58
+HEL-0247,E11,P1,Memory controller assertions,todo,in_progress,2026-12-09 09:16
+HEL-0247,E11,P1,Memory controller assertions,in_progress,in_review,2026-12-09 16:04
+HEL-0247,E11,P1,Memory controller assertions,in_review,done,2026-12-10 10:38
+HEL-0248,E11,P1,Refresh timing coverage,todo,in_progress,2026-12-15 16:57
+HEL-0248,E11,P1,Refresh timing coverage,in_progress,in_review,2026-12-16 11:10
+HEL-0245,E11,P2,Auto-vectoriser tests,in_progress,in_review,2026-12-16 16:33
+HEL-0248,E11,P1,Refresh timing coverage,in_review,done,2026-12-18 16:49
+HEL-0249,E11,P1,Read-leveling testbench,todo,in_progress,2026-12-21 11:39
+HEL-0249,E11,P1,Read-leveling testbench,in_progress,in_review,2026-12-22 14:58
+HEL-0249,E11,P1,Read-leveling testbench,in_review,done,2026-12-23 09:08
+HEL-0245,E11,P2,Auto-vectoriser tests,in_review,done,2026-12-23 12:55
+HEL-0250,E11,P1,Ddr phy training sequence,todo,in_progress,2026-12-23 15:24
+HEL-0250,E11,P1,Ddr phy training sequence,in_progress,in_review,2026-12-23 16:20
+HEL-0250,E11,P1,Ddr phy training sequence,in_review,done,2026-12-24 14:58
+HEL-0251,E12,P1,Refresh timing coverage,todo,in_progress,2026-07-01 11:22
+HEL-0252,E12,P3,Die-attach thermal model,todo,in_progress,2026-07-06 11:15
+HEL-0252,E12,P3,Die-attach thermal model,in_progress,in_review,2026-07-06 11:37
+HEL-0251,E12,P1,Refresh timing coverage,in_progress,in_review,2026-07-09 09:32
+HEL-0251,E12,P1,Refresh timing coverage,in_review,done,2026-07-10 09:40
+HEL-0253,E12,P1,Write-leveling checks,todo,in_progress,2026-07-14 09:54
+HEL-0253,E12,P1,Write-leveling checks,in_progress,in_review,2026-07-14 11:31
+HEL-0253,E12,P1,Write-leveling checks,in_review,done,2026-07-15 14:24
+HEL-0254,E12,P1,Read-leveling testbench,todo,in_progress,2026-07-17 12:12
+HEL-0252,E12,P3,Die-attach thermal model,in_review,done,2026-07-20 10:12
+HEL-0254,E12,P1,Read-leveling testbench,in_progress,in_review,2026-07-21 11:07
+HEL-0254,E12,P1,Read-leveling testbench,in_review,done,2026-07-21 13:31
+HEL-0255,E12,P1,Memory controller assertions,todo,in_progress,2026-07-21 16:08
+HEL-0255,E12,P1,Memory controller assertions,in_progress,in_review,2026-07-24 11:37
+HEL-0255,E12,P1,Memory controller assertions,in_review,done,2026-07-24 13:46
+HEL-0256,E12,P1,Ecc error injection,todo,in_progress,2026-07-27 16:48
+HEL-0256,E12,P1,Ecc error injection,in_progress,in_review,2026-07-28 15:50
+HEL-0256,E12,P1,Ecc error injection,in_review,done,2026-07-29 10:36
+HEL-0257,E12,P1,Ecc error injection,todo,in_progress,2026-07-29 12:59
+HEL-0257,E12,P1,Ecc error injection,in_progress,in_review,2026-07-29 14:58
+HEL-0257,E12,P1,Ecc error injection,in_review,done,2026-07-31 14:38
+HEL-0258,E12,P1,Refresh timing coverage,todo,in_progress,2026-08-04 13:56
+HEL-0258,E12,P1,Refresh timing coverage,in_progress,in_review,2026-08-05 10:25
+HEL-0258,E12,P1,Refresh timing coverage,in_review,done,2026-08-05 13:30
+HEL-0259,E12,P3,Hotspot measurement,todo,in_progress,2026-08-05 15:58
+HEL-0260,E12,P1,Write-leveling checks,todo,in_progress,2026-08-06 10:37
+HEL-0260,E12,P1,Write-leveling checks,in_progress,in_review,2026-08-06 17:20
+HEL-0260,E12,P1,Write-leveling checks,in_review,done,2026-08-07 09:49
+HEL-0259,E12,P3,Hotspot measurement,in_progress,in_review,2026-08-07 13:26
+HEL-0261,E12,P1,Write-leveling checks,todo,in_progress,2026-08-07 16:01
+HEL-0259,E12,P3,Hotspot measurement,in_review,done,2026-08-17 16:55
+HEL-0261,E12,P1,Write-leveling checks,in_progress,in_review,2026-08-18 10:39
+HEL-0262,E12,P3,Die-attach thermal model,todo,in_progress,2026-08-18 16:42
+HEL-0262,E12,P3,Die-attach thermal model,in_progress,in_review,2026-08-19 13:07
+HEL-0261,E12,P1,Write-leveling checks,in_review,done,2026-08-20 10:58
+HEL-0263,E12,P1,Write-leveling checks,todo,in_progress,2026-08-20 16:21
+HEL-0263,E12,P1,Write-leveling checks,in_progress,in_review,2026-08-21 09:27
+HEL-0263,E12,P1,Write-leveling checks,in_review,done,2026-08-21 11:28
+HEL-0264,E12,P1,Refresh timing coverage,todo,in_progress,2026-08-21 16:09
+HEL-0264,E12,P1,Refresh timing coverage,in_progress,in_review,2026-08-24 10:06
+HEL-0264,E12,P1,Refresh timing coverage,in_review,done,2026-08-24 15:58
+HEL-0265,E12,P1,Read-leveling testbench,todo,in_progress,2026-08-25 10:06
+HEL-0265,E12,P1,Read-leveling testbench,in_progress,in_review,2026-08-25 16:57
+HEL-0265,E12,P1,Read-leveling testbench,in_review,done,2026-08-26 17:27
+HEL-0266,E12,P1,Ecc error injection,todo,in_progress,2026-08-28 11:52
+HEL-0266,E12,P1,Ecc error injection,in_progress,in_review,2026-09-01 15:46
+HEL-0266,E12,P1,Ecc error injection,in_review,done,2026-09-02 09:53
+HEL-0262,E12,P3,Die-attach thermal model,in_review,done,2026-09-02 12:47
+HEL-0267,E12,P1,Ecc error injection,todo,in_progress,2026-09-02 16:50
+HEL-0268,E12,P3,Heat spreader options,todo,in_progress,2026-09-03 11:06
+HEL-0267,E12,P1,Ecc error injection,in_progress,in_review,2026-09-03 13:10
+HEL-0267,E12,P1,Ecc error injection,in_review,done,2026-09-04 11:08
+HEL-0269,E12,P1,Read-leveling testbench,todo,in_progress,2026-09-07 15:37
+HEL-0269,E12,P1,Read-leveling testbench,in_progress,in_review,2026-09-07 17:29
+HEL-0269,E12,P1,Read-leveling testbench,in_review,done,2026-09-08 11:08
+HEL-0270,E12,P1,Memory controller assertions,todo,in_progress,2026-09-08 16:19
+HEL-0270,E12,P1,Memory controller assertions,in_progress,in_review,2026-09-09 10:00
+HEL-0270,E12,P1,Memory controller assertions,in_review,done,2026-09-10 11:01
+HEL-0271,E12,P1,Write-leveling checks,todo,in_progress,2026-09-10 14:04
+HEL-0271,E12,P1,Write-leveling checks,in_progress,in_review,2026-09-10 16:32
+HEL-0271,E12,P1,Write-leveling checks,in_review,done,2026-09-11 14:24
+HEL-0272,E12,P1,Ddr phy training sequence,todo,in_progress,2026-09-14 17:14
+HEL-0272,E12,P1,Ddr phy training sequence,in_progress,in_review,2026-09-15 15:41
+HEL-0272,E12,P1,Ddr phy training sequence,in_review,done,2026-09-17 09:16
+HEL-0273,E12,P1,Refresh timing coverage,todo,in_progress,2026-09-17 12:50
+HEL-0273,E12,P1,Refresh timing coverage,in_progress,in_review,2026-09-18 14:55
+HEL-0268,E12,P3,Heat spreader options,in_progress,in_review,2026-09-21 14:02
+HEL-0273,E12,P1,Refresh timing coverage,in_review,done,2026-09-21 16:40
+HEL-0274,E12,P1,Ecc error injection,todo,in_progress,2026-09-22 11:51
+HEL-0274,E12,P1,Ecc error injection,in_progress,in_review,2026-09-22 15:36
+HEL-0274,E12,P1,Ecc error injection,in_review,done,2026-09-24 10:50
+HEL-0275,E12,P1,Read-leveling testbench,todo,in_progress,2026-09-24 15:30
+HEL-0275,E12,P1,Read-leveling testbench,in_progress,in_review,2026-09-25 12:26
+HEL-0268,E12,P3,Heat spreader options,in_review,done,2026-09-28 14:38
+HEL-0275,E12,P1,Read-leveling testbench,in_review,done,2026-09-29 13:37
+HEL-0276,E12,P1,Memory controller assertions,todo,in_progress,2026-09-30 10:51
+HEL-0276,E12,P1,Memory controller assertions,in_progress,in_review,2026-10-01 11:33
+HEL-0276,E12,P1,Memory controller assertions,in_review,done,2026-10-01 16:27
+HEL-0277,E12,P1,Write-leveling checks,todo,in_progress,2026-10-02 14:27
+HEL-0278,E12,P3,Hotspot measurement,todo,in_progress,2026-10-02 15:51
+HEL-0277,E12,P1,Write-leveling checks,in_progress,in_review,2026-10-05 09:47
+HEL-0278,E12,P3,Hotspot measurement,in_progress,in_review,2026-10-05 13:54
+HEL-0278,E12,P3,Hotspot measurement,in_review,done,2026-10-05 16:51
+HEL-0277,E12,P1,Write-leveling checks,in_review,done,2026-10-06 10:47
+HEL-0279,E12,P1,Refresh timing coverage,todo,in_progress,2026-10-06 14:39
+HEL-0279,E12,P1,Refresh timing coverage,in_progress,in_review,2026-10-07 11:39
+HEL-0279,E12,P1,Refresh timing coverage,in_review,done,2026-10-08 16:07
+HEL-0280,E12,P1,Ecc error injection,todo,in_progress,2026-10-09 14:17
+HEL-0280,E12,P1,Ecc error injection,in_progress,in_review,2026-10-13 11:41
+HEL-0280,E12,P1,Ecc error injection,in_review,done,2026-10-14 10:29
+HEL-0281,E12,P1,Ddr phy training sequence,todo,in_progress,2026-10-15 10:25
+HEL-0281,E12,P1,Ddr phy training sequence,in_progress,in_review,2026-10-15 11:35
+HEL-0282,E12,P3,Hotspot measurement,todo,in_progress,2026-10-16 10:57
+HEL-0281,E12,P1,Ddr phy training sequence,in_review,done,2026-10-16 12:47
+HEL-0283,E12,P1,Write-leveling checks,todo,in_progress,2026-10-19 09:54
+HEL-0283,E12,P1,Write-leveling checks,in_progress,in_review,2026-10-19 13:58
+HEL-0283,E12,P1,Write-leveling checks,in_review,done,2026-10-19 16:46
+HEL-0284,E12,P1,Read-leveling testbench,todo,in_progress,2026-10-20 10:51
+HEL-0284,E12,P1,Read-leveling testbench,in_progress,in_review,2026-10-20 14:00
+HEL-0284,E12,P1,Read-leveling testbench,in_review,done,2026-10-21 16:52
+HEL-0285,E12,P1,Ddr phy training sequence,todo,in_progress,2026-10-27 15:15
+HEL-0285,E12,P1,Ddr phy training sequence,in_progress,in_review,2026-10-28 15:41
+HEL-0285,E12,P1,Ddr phy training sequence,in_review,done,2026-10-29 12:51
+HEL-0286,E12,P1,Read-leveling testbench,todo,in_progress,2026-10-30 09:30
+HEL-0286,E12,P1,Read-leveling testbench,in_progress,in_review,2026-10-30 16:11
+HEL-0286,E12,P1,Read-leveling testbench,in_review,done,2026-11-02 10:54
+HEL-0287,E12,P1,Ddr phy training sequence,todo,in_progress,2026-11-02 13:08
+HEL-0287,E12,P1,Ddr phy training sequence,in_progress,in_review,2026-11-03 11:46
+HEL-0287,E12,P1,Ddr phy training sequence,in_review,done,2026-11-03 15:19
+HEL-0288,E12,P1,Read-leveling testbench,todo,in_progress,2026-11-04 15:42
+HEL-0288,E12,P1,Read-leveling testbench,in_progress,in_review,2026-11-05 10:30
+HEL-0288,E12,P1,Read-leveling testbench,in_review,done,2026-11-06 10:21
+HEL-0289,E12,P1,Ecc error injection,todo,in_progress,2026-11-06 13:56
+HEL-0282,E12,P3,Hotspot measurement,in_progress,in_review,2026-11-09 11:20
+HEL-0289,E12,P1,Ecc error injection,in_progress,in_review,2026-11-09 13:42
+HEL-0289,E12,P1,Ecc error injection,in_review,done,2026-11-10 10:07
+HEL-0290,E12,P1,Memory controller assertions,todo,in_progress,2026-11-11 09:59
+HEL-0290,E12,P1,Memory controller assertions,in_progress,in_review,2026-11-12 09:34
+HEL-0290,E12,P1,Memory controller assertions,in_review,done,2026-11-12 12:03
+HEL-0291,E12,P1,Refresh timing coverage,todo,in_progress,2026-11-13 09:54
+HEL-0291,E12,P1,Refresh timing coverage,in_progress,in_review,2026-11-13 17:26
+HEL-0291,E12,P1,Refresh timing coverage,in_review,done,2026-11-16 11:12
+HEL-0292,E12,P1,Refresh timing coverage,todo,in_progress,2026-11-17 09:31
+HEL-0292,E12,P1,Refresh timing coverage,in_progress,in_review,2026-11-18 12:35
+HEL-0292,E12,P1,Refresh timing coverage,in_review,done,2026-11-23 11:22
+HEL-0293,E12,P1,Memory controller assertions,todo,in_progress,2026-11-23 16:13
+HEL-0293,E12,P1,Memory controller assertions,in_progress,in_review,2026-11-24 10:47
+HEL-0293,E12,P1,Memory controller assertions,in_review,done,2026-11-24 15:03
+HEL-0294,E12,P1,Memory controller assertions,todo,in_progress,2026-11-24 16:39
+HEL-0294,E12,P1,Memory controller assertions,in_progress,in_review,2026-11-27 11:32
+HEL-0294,E12,P1,Memory controller assertions,in_review,done,2026-11-30 10:31
+HEL-0295,E12,P1,Ddr phy training sequence,todo,in_progress,2026-12-02 09:47
+HEL-0295,E12,P1,Ddr phy training sequence,in_progress,in_review,2026-12-02 15:10
+HEL-0282,E12,P3,Hotspot measurement,in_review,done,2026-12-04 09:55
+HEL-0296,E12,P3,Die-attach thermal model,todo,in_progress,2026-12-04 14:49
+HEL-0295,E12,P1,Ddr phy training sequence,in_review,done,2026-12-08 09:46
+HEL-0297,E12,P1,Refresh timing coverage,todo,in_progress,2026-12-08 16:06
+HEL-0296,E12,P3,Die-attach thermal model,in_progress,in_review,2026-12-09 12:39
+HEL-0296,E12,P3,Die-attach thermal model,in_review,done,2026-12-10 10:36
+HEL-0297,E12,P1,Refresh timing coverage,in_progress,in_review,2026-12-15 11:47
+HEL-0297,E12,P1,Refresh timing coverage,in_review,done,2026-12-16 12:16
+HEL-0298,E12,P1,Read-leveling testbench,todo,in_progress,2026-12-17 13:35
+HEL-0299,E12,P3,Die-attach thermal model,todo,in_progress,2026-12-17 15:37
+HEL-0299,E12,P3,Die-attach thermal model,in_progress,in_review,2026-12-18 09:38
+HEL-0299,E12,P3,Die-attach thermal model,in_review,done,2026-12-18 12:00
+HEL-0298,E12,P1,Read-leveling testbench,in_progress,in_review,2026-12-18 14:27
+HEL-0298,E12,P1,Read-leveling testbench,in_review,done,2026-12-21 15:20
+HEL-0300,E12,P3,Thermal via layout,todo,in_progress,2026-12-22 11:27
+HEL-0301,E12,P1,Ddr phy training sequence,todo,in_progress,2026-12-23 11:34
+HEL-0301,E12,P1,Ddr phy training sequence,in_progress,in_review,2026-12-23 14:44
+HEL-0301,E12,P1,Ddr phy training sequence,in_review,done,2026-12-24 14:52
+HEL-0302,E12,P1,Read-leveling testbench,todo,in_progress,2026-12-28 16:38
+HEL-0302,E12,P1,Read-leveling testbench,in_progress,in_review,2026-12-29 16:45
+HEL-0302,E12,P1,Read-leveling testbench,in_review,done,2026-12-30 14:25
+HEL-0303,E12,P1,Refresh timing coverage,todo,in_progress,2026-12-30 16:36
+HEL-0304,E13,P1,Write-leveling checks,todo,in_progress,2026-07-02 11:24
+HEL-0304,E13,P1,Write-leveling checks,in_progress,in_review,2026-07-08 14:30
+HEL-0304,E13,P1,Write-leveling checks,in_review,done,2026-07-09 12:14
+HEL-0305,E13,P1,Read-leveling testbench,todo,in_progress,2026-07-09 13:39
+HEL-0305,E13,P1,Read-leveling testbench,in_progress,in_review,2026-07-10 09:43
+HEL-0305,E13,P1,Read-leveling testbench,in_review,done,2026-07-10 13:54
+HEL-0306,E13,P1,Write-leveling checks,todo,in_progress,2026-07-13 10:17
+HEL-0306,E13,P1,Write-leveling checks,in_progress,in_review,2026-07-13 13:03
+HEL-0306,E13,P1,Write-leveling checks,in_review,done,2026-07-14 12:18
+HEL-0307,E13,P1,Read-leveling testbench,todo,in_progress,2026-07-15 08:41
+HEL-0307,E13,P1,Read-leveling testbench,in_progress,in_review,2026-07-15 13:32
+HEL-0307,E13,P1,Read-leveling testbench,in_review,done,2026-07-17 11:41
+HEL-0308,E13,P1,Write-leveling checks,todo,in_progress,2026-07-17 14:39
+HEL-0308,E13,P1,Write-leveling checks,in_progress,in_review,2026-07-20 08:51
+HEL-0308,E13,P1,Write-leveling checks,in_review,done,2026-07-21 09:52
+HEL-0309,E13,P2,Vector register allocation,todo,in_progress,2026-07-22 10:10
+HEL-0310,E13,P1,Ecc error injection,todo,in_progress,2026-07-22 11:18
+HEL-0310,E13,P1,Ecc error injection,in_progress,in_review,2026-07-23 09:36
+HEL-0310,E13,P1,Ecc error injection,in_review,done,2026-07-24 13:26
+HEL-0311,E13,P1,Refresh timing coverage,todo,in_progress,2026-08-17 11:05
+HEL-0311,E13,P1,Refresh timing coverage,in_progress,in_review,2026-08-18 09:32
+HEL-0311,E13,P1,Refresh timing coverage,in_review,done,2026-08-19 13:29
+HEL-0309,E13,P2,Vector register allocation,in_progress,in_review,2026-08-20 09:54
+HEL-0312,E13,P1,Ecc error injection,todo,in_progress,2026-08-20 14:50
+HEL-0312,E13,P1,Ecc error injection,in_progress,in_review,2026-08-24 10:19
+HEL-0312,E13,P1,Ecc error injection,in_review,done,2026-08-25 08:51
+HEL-0313,E13,P1,Refresh timing coverage,todo,in_progress,2026-08-26 08:39
+HEL-0309,E13,P2,Vector register allocation,in_review,done,2026-08-27 11:26
+HEL-0313,E13,P1,Refresh timing coverage,in_progress,in_review,2026-08-28 08:38
+HEL-0313,E13,P1,Refresh timing coverage,in_review,done,2026-08-28 11:27
+HEL-0314,E13,P2,Loop tiling pass,todo,in_progress,2026-08-28 13:09
+HEL-0315,E13,P1,Ecc error injection,todo,in_progress,2026-09-01 09:32
+HEL-0314,E13,P2,Loop tiling pass,in_progress,in_review,2026-09-02 10:33
+HEL-0315,E13,P1,Ecc error injection,in_progress,in_review,2026-09-02 12:18
+HEL-0315,E13,P1,Ecc error injection,in_review,done,2026-09-04 10:29
+HEL-0314,E13,P2,Loop tiling pass,in_review,done,2026-09-07 11:33
+HEL-0316,E13,P1,Memory controller assertions,todo,in_progress,2026-09-07 13:11
+HEL-0316,E13,P1,Memory controller assertions,in_progress,in_review,2026-09-08 13:27
+HEL-0316,E13,P1,Memory controller assertions,in_review,done,2026-09-09 12:26
+HEL-0317,E13,P1,Ddr phy training sequence,todo,in_progress,2026-09-15 10:03
+HEL-0317,E13,P1,Ddr phy training sequence,in_progress,in_review,2026-09-16 09:38
+HEL-0317,E13,P1,Ddr phy training sequence,in_review,done,2026-09-17 12:15
+HEL-0318,E13,P2,Vector register allocation,todo,in_progress,2026-09-18 10:44
+HEL-0318,E13,P2,Vector register allocation,in_progress,in_review,2026-09-23 08:57
+HEL-0319,E13,P1,Ddr phy training sequence,todo,in_progress,2026-09-23 12:53
+HEL-0318,E13,P2,Vector register allocation,in_review,done,2026-09-25 10:24
+HEL-0319,E13,P1,Ddr phy training sequence,in_progress,in_review,2026-09-28 10:31
+HEL-0319,E13,P1,Ddr phy training sequence,in_review,done,2026-09-29 12:30
+HEL-0320,E13,P1,Memory controller assertions,todo,in_progress,2026-09-30 11:11
+HEL-0320,E13,P1,Memory controller assertions,in_progress,in_review,2026-09-30 12:00
+HEL-0320,E13,P1,Memory controller assertions,in_review,done,2026-10-02 08:54
+HEL-0321,E13,P1,Read-leveling testbench,todo,in_progress,2026-10-06 11:05
+HEL-0321,E13,P1,Read-leveling testbench,in_progress,in_review,2026-10-07 13:59
+HEL-0321,E13,P1,Read-leveling testbench,in_review,done,2026-10-12 11:32
+HEL-0322,E13,P1,Write-leveling checks,todo,in_progress,2026-10-14 12:24
+HEL-0322,E13,P1,Write-leveling checks,in_progress,in_review,2026-10-15 09:09
+HEL-0322,E13,P1,Write-leveling checks,in_review,done,2026-10-19 09:45
+HEL-0323,E13,P1,Ddr phy training sequence,todo,in_progress,2026-10-21 10:36
+HEL-0323,E13,P1,Ddr phy training sequence,in_progress,in_review,2026-10-22 13:25
+HEL-0323,E13,P1,Ddr phy training sequence,in_review,done,2026-10-23 09:18
+HEL-0324,E13,P1,Memory controller assertions,todo,in_progress,2026-10-23 10:51
+HEL-0324,E13,P1,Memory controller assertions,in_progress,in_review,2026-10-26 12:21
+HEL-0324,E13,P1,Memory controller assertions,in_review,done,2026-10-27 13:06
+HEL-0325,E13,P1,Ddr phy training sequence,todo,in_progress,2026-10-28 10:15
+HEL-0325,E13,P1,Ddr phy training sequence,in_progress,in_review,2026-10-28 13:47
+HEL-0325,E13,P1,Ddr phy training sequence,in_review,done,2026-10-29 11:22
+HEL-0326,E13,P1,Ddr phy training sequence,todo,in_progress,2026-11-02 10:15
+HEL-0327,E13,P2,Loop tiling pass,todo,in_progress,2026-11-03 09:12
+HEL-0326,E13,P1,Ddr phy training sequence,in_progress,in_review,2026-11-04 09:11
+HEL-0326,E13,P1,Ddr phy training sequence,in_review,done,2026-11-04 12:38
+HEL-0328,E13,P1,Refresh timing coverage,todo,in_progress,2026-11-09 10:35
+HEL-0328,E13,P1,Refresh timing coverage,in_progress,in_review,2026-11-09 14:07
+HEL-0328,E13,P1,Refresh timing coverage,in_review,done,2026-11-10 09:34
+HEL-0329,E13,P1,Read-leveling testbench,todo,in_progress,2026-11-10 11:34
+HEL-0329,E13,P1,Read-leveling testbench,in_progress,in_review,2026-11-11 10:07
+HEL-0329,E13,P1,Read-leveling testbench,in_review,done,2026-11-11 12:21
+HEL-0330,E13,P1,Refresh timing coverage,todo,in_progress,2026-11-13 12:04
+HEL-0327,E13,P2,Loop tiling pass,in_progress,in_review,2026-11-16 09:26
+HEL-0330,E13,P1,Refresh timing coverage,in_progress,in_review,2026-11-16 11:12
+HEL-0330,E13,P1,Refresh timing coverage,in_review,done,2026-11-18 10:42
+HEL-0331,E13,P1,Write-leveling checks,todo,in_progress,2026-11-18 12:41
+HEL-0327,E13,P2,Loop tiling pass,in_review,done,2026-11-19 10:58
+HEL-0331,E13,P1,Write-leveling checks,in_progress,in_review,2026-11-19 13:49
+HEL-0331,E13,P1,Write-leveling checks,in_review,done,2026-11-20 09:26
+HEL-0332,E13,P1,Ddr phy training sequence,todo,in_progress,2026-11-24 09:16
+HEL-0332,E13,P1,Ddr phy training sequence,in_progress,in_review,2026-11-24 12:15
+HEL-0332,E13,P1,Ddr phy training sequence,in_review,done,2026-11-24 14:33
+HEL-0333,E13,P1,Ddr phy training sequence,todo,in_progress,2026-11-25 11:24
+HEL-0333,E13,P1,Ddr phy training sequence,in_progress,in_review,2026-11-25 14:11
+HEL-0333,E13,P1,Ddr phy training sequence,in_review,done,2026-11-27 08:43
+HEL-0334,E13,P1,Read-leveling testbench,todo,in_progress,2026-11-27 09:54
+HEL-0334,E13,P1,Read-leveling testbench,in_progress,in_review,2026-12-01 12:57
+HEL-0334,E13,P1,Read-leveling testbench,in_review,done,2026-12-03 10:08
+HEL-0335,E13,P1,Write-leveling checks,todo,in_progress,2026-12-04 09:59
+HEL-0335,E13,P1,Write-leveling checks,in_progress,in_review,2026-12-04 13:31
+HEL-0335,E13,P1,Write-leveling checks,in_review,done,2026-12-08 09:08
+HEL-0336,E13,P1,Ecc error injection,todo,in_progress,2026-12-10 09:10
+HEL-0336,E13,P1,Ecc error injection,in_progress,in_review,2026-12-10 10:54
+HEL-0336,E13,P1,Ecc error injection,in_review,done,2026-12-14 11:15
+HEL-0337,E13,P2,Scheduler cost model,todo,in_progress,2026-12-15 09:22
+HEL-0338,E13,P1,Ddr phy training sequence,todo,in_progress,2026-12-16 08:16
+HEL-0338,E13,P1,Ddr phy training sequence,in_progress,in_review,2026-12-17 08:59
+HEL-0338,E13,P1,Ddr phy training sequence,in_review,done,2026-12-18 13:05
+HEL-0337,E13,P2,Scheduler cost model,in_progress,in_review,2026-12-21 09:55
+HEL-0339,E13,P1,Ddr phy training sequence,todo,in_progress,2026-12-23 11:30
+HEL-0339,E13,P1,Ddr phy training sequence,in_progress,in_review,2026-12-24 11:55
+HEL-0340,E14,P1,Write-leveling checks,todo,in_progress,2026-07-01 10:41
+HEL-0340,E14,P1,Write-leveling checks,in_progress,in_review,2026-07-02 14:30
+HEL-0340,E14,P1,Write-leveling checks,in_review,done,2026-07-03 09:20
+HEL-0341,E14,P1,Refresh timing coverage,todo,in_progress,2026-07-03 10:54
+HEL-0341,E14,P1,Refresh timing coverage,in_progress,in_review,2026-07-03 13:43
+HEL-0342,E14,P3,Thermal via layout,todo,in_progress,2026-07-06 09:34
+HEL-0341,E14,P1,Refresh timing coverage,in_review,done,2026-07-07 12:47
+HEL-0343,E14,P1,Read-leveling testbench,todo,in_progress,2026-07-08 11:49
+HEL-0343,E14,P1,Read-leveling testbench,in_progress,in_review,2026-07-08 14:41
+HEL-0343,E14,P1,Read-leveling testbench,in_review,done,2026-07-10 11:41
+HEL-0344,E14,P1,Ecc error injection,todo,in_progress,2026-07-13 12:01
+HEL-0344,E14,P1,Ecc error injection,in_progress,in_review,2026-07-14 08:50
+HEL-0344,E14,P1,Ecc error injection,in_review,done,2026-07-14 11:40
+HEL-0345,E14,P1,Write-leveling checks,todo,in_progress,2026-07-16 16:08
+HEL-0345,E14,P1,Write-leveling checks,in_progress,in_review,2026-07-17 11:58
+HEL-0345,E14,P1,Write-leveling checks,in_review,done,2026-07-21 11:09
+HEL-0346,E14,P1,Memory controller assertions,todo,in_progress,2026-07-24 10:46
+HEL-0342,E14,P3,Thermal via layout,in_progress,in_review,2026-07-27 11:33
+HEL-0346,E14,P1,Memory controller assertions,in_progress,in_review,2026-07-28 11:42
+HEL-0342,E14,P3,Thermal via layout,in_review,done,2026-07-28 14:48
+HEL-0346,E14,P1,Memory controller assertions,in_review,done,2026-08-03 14:10
+HEL-0347,E14,P1,Ddr phy training sequence,todo,in_progress,2026-08-03 14:45
+HEL-0347,E14,P1,Ddr phy training sequence,in_progress,in_review,2026-08-04 10:25
+HEL-0347,E14,P1,Ddr phy training sequence,in_review,done,2026-08-04 16:09
+HEL-0348,E14,P1,Memory controller assertions,todo,in_progress,2026-08-05 09:31
+HEL-0348,E14,P1,Memory controller assertions,in_progress,in_review,2026-08-05 11:14
+HEL-0348,E14,P1,Memory controller assertions,in_review,done,2026-08-06 11:42
+HEL-0349,E14,P1,Memory controller assertions,todo,in_progress,2026-08-07 12:46
+HEL-0349,E14,P1,Memory controller assertions,in_progress,in_review,2026-08-17 13:43
+HEL-0349,E14,P1,Memory controller assertions,in_review,done,2026-08-19 10:34
+HEL-0350,E14,P1,Refresh timing coverage,todo,in_progress,2026-08-19 12:32
+HEL-0351,E14,P3,Hotspot measurement,todo,in_progress,2026-08-21 14:49
+HEL-0350,E14,P1,Refresh timing coverage,in_progress,in_review,2026-08-25 12:34
+HEL-0350,E14,P1,Refresh timing coverage,in_review,done,2026-08-26 14:53
+HEL-0352,E14,P1,Ddr phy training sequence,todo,in_progress,2026-08-27 09:41
+HEL-0352,E14,P1,Ddr phy training sequence,in_progress,in_review,2026-08-27 15:21
+HEL-0352,E14,P1,Ddr phy training sequence,in_review,done,2026-09-01 11:47
+HEL-0353,E14,P1,Write-leveling checks,todo,in_progress,2026-09-02 15:32
+HEL-0351,E14,P3,Hotspot measurement,in_progress,in_review,2026-09-03 15:32
+HEL-0351,E14,P3,Hotspot measurement,in_review,done,2026-09-07 11:41
+HEL-0353,E14,P1,Write-leveling checks,in_progress,in_review,2026-09-07 13:16
+HEL-0353,E14,P1,Write-leveling checks,in_review,done,2026-09-10 09:26
+HEL-0354,E14,P1,Write-leveling checks,todo,in_progress,2026-09-11 09:33
+HEL-0355,E14,P3,Thermal via layout,todo,in_progress,2026-09-11 14:23
+HEL-0354,E14,P1,Write-leveling checks,in_progress,in_review,2026-09-17 13:29
+HEL-0354,E14,P1,Write-leveling checks,in_review,done,2026-09-18 10:23
+HEL-0356,E14,P1,Write-leveling checks,todo,in_progress,2026-09-21 15:39
+HEL-0356,E14,P1,Write-leveling checks,in_progress,in_review,2026-09-22 11:49
+HEL-0356,E14,P1,Write-leveling checks,in_review,done,2026-09-23 09:27
+HEL-0357,E14,P1,Write-leveling checks,todo,in_progress,2026-09-23 12:24
+HEL-0357,E14,P1,Write-leveling checks,in_progress,in_review,2026-09-23 14:08
+HEL-0357,E14,P1,Write-leveling checks,in_review,done,2026-09-29 14:12
+HEL-0358,E14,P1,Memory controller assertions,todo,in_progress,2026-09-30 11:18
+HEL-0355,E14,P3,Thermal via layout,in_progress,in_review,2026-10-01 15:48
+HEL-0358,E14,P1,Memory controller assertions,in_progress,in_review,2026-10-02 14:42
+HEL-0358,E14,P1,Memory controller assertions,in_review,done,2026-10-06 11:12
+HEL-0359,E14,P1,Write-leveling checks,todo,in_progress,2026-10-07 14:23
+HEL-0355,E14,P3,Thermal via layout,in_review,done,2026-10-08 10:48
+HEL-0359,E14,P1,Write-leveling checks,in_progress,in_review,2026-10-08 12:51
+HEL-0359,E14,P1,Write-leveling checks,in_review,done,2026-10-08 14:44
+HEL-0360,E14,P3,Interposer stress model,todo,in_progress,2026-10-09 09:16
+HEL-0361,E14,P1,Ecc error injection,todo,in_progress,2026-10-09 15:24
+HEL-0361,E14,P1,Ecc error injection,in_progress,in_review,2026-10-12 15:58
+HEL-0361,E14,P1,Ecc error injection,in_review,done,2026-10-13 11:48
+HEL-0362,E14,P1,Refresh timing coverage,todo,in_progress,2026-10-13 14:05
+HEL-0362,E14,P1,Refresh timing coverage,in_progress,in_review,2026-10-13 16:18
+HEL-0362,E14,P1,Refresh timing coverage,in_review,done,2026-10-15 10:35
+HEL-0363,E14,P1,Read-leveling testbench,todo,in_progress,2026-10-15 12:00
+HEL-0363,E14,P1,Read-leveling testbench,in_progress,in_review,2026-10-15 14:30
+HEL-0363,E14,P1,Read-leveling testbench,in_review,done,2026-10-16 09:11
+HEL-0364,E14,P1,Memory controller assertions,todo,in_progress,2026-10-20 09:42
+HEL-0364,E14,P1,Memory controller assertions,in_progress,in_review,2026-10-20 15:37
+HEL-0364,E14,P1,Memory controller assertions,in_review,done,2026-10-21 14:10
+HEL-0365,E14,P1,Refresh timing coverage,todo,in_progress,2026-10-23 12:04
+HEL-0365,E14,P1,Refresh timing coverage,in_progress,in_review,2026-10-26 13:41
+HEL-0360,E14,P3,Interposer stress model,in_progress,in_review,2026-10-26 15:48
+HEL-0360,E14,P3,Interposer stress model,in_review,done,2026-10-27 12:18
+HEL-0365,E14,P1,Refresh timing coverage,in_review,done,2026-10-28 09:31
+HEL-0366,E14,P1,Write-leveling checks,todo,in_progress,2026-10-28 15:14
+HEL-0366,E14,P1,Write-leveling checks,in_progress,in_review,2026-10-29 11:04
+HEL-0366,E14,P1,Write-leveling checks,in_review,done,2026-10-30 10:11
+HEL-0367,E14,P1,Memory controller assertions,todo,in_progress,2026-10-30 11:00
+HEL-0367,E14,P1,Memory controller assertions,in_progress,in_review,2026-10-30 14:50
+HEL-0367,E14,P1,Memory controller assertions,in_review,done,2026-11-03 10:20
+HEL-0368,E14,P3,Heat spreader options,todo,in_progress,2026-11-04 14:37
+HEL-0369,E14,P1,Write-leveling checks,todo,in_progress,2026-11-05 10:04
+HEL-0369,E14,P1,Write-leveling checks,in_progress,in_review,2026-11-05 11:56
+HEL-0369,E14,P1,Write-leveling checks,in_review,done,2026-11-06 10:51
+HEL-0370,E14,P1,Read-leveling testbench,todo,in_progress,2026-11-06 15:31
+HEL-0370,E14,P1,Read-leveling testbench,in_progress,in_review,2026-11-09 10:26
+HEL-0370,E14,P1,Read-leveling testbench,in_review,done,2026-11-12 15:40
+HEL-0368,E14,P3,Heat spreader options,in_progress,in_review,2026-11-17 08:56
+HEL-0371,E14,P1,Ddr phy training sequence,todo,in_progress,2026-11-17 13:46
+HEL-0371,E14,P1,Ddr phy training sequence,in_progress,in_review,2026-11-17 14:56
+HEL-0371,E14,P1,Ddr phy training sequence,in_review,done,2026-11-18 11:57
+HEL-0372,E14,P1,Memory controller assertions,todo,in_progress,2026-11-19 13:51
+HEL-0372,E14,P1,Memory controller assertions,in_progress,in_review,2026-11-20 11:18
+HEL-0368,E14,P3,Heat spreader options,in_review,done,2026-11-20 13:11
+HEL-0372,E14,P1,Memory controller assertions,in_review,done,2026-11-25 13:42
+HEL-0373,E14,P1,Ddr phy training sequence,todo,in_progress,2026-11-26 11:10
+HEL-0373,E14,P1,Ddr phy training sequence,in_progress,in_review,2026-11-27 13:02
+HEL-0373,E14,P1,Ddr phy training sequence,in_review,done,2026-11-30 10:40
+HEL-0374,E14,P1,Ddr phy training sequence,todo,in_progress,2026-11-30 12:24
+HEL-0374,E14,P1,Ddr phy training sequence,in_progress,in_review,2026-12-01 10:04
+HEL-0374,E14,P1,Ddr phy training sequence,in_review,done,2026-12-01 15:18
+HEL-0375,E14,P3,Warpage simulation,todo,in_progress,2026-12-03 16:03
+HEL-0376,E14,P1,Ddr phy training sequence,todo,in_progress,2026-12-07 14:52
+HEL-0376,E14,P1,Ddr phy training sequence,in_progress,in_review,2026-12-09 09:25
+HEL-0376,E14,P1,Ddr phy training sequence,in_review,done,2026-12-11 15:11
+HEL-0377,E14,P1,Ddr phy training sequence,todo,in_progress,2026-12-14 11:33
+HEL-0377,E14,P1,Ddr phy training sequence,in_progress,in_review,2026-12-14 14:51
+HEL-0375,E14,P3,Warpage simulation,in_progress,in_review,2026-12-15 11:12
+HEL-0377,E14,P1,Ddr phy training sequence,in_review,done,2026-12-16 09:35
+HEL-0378,E14,P1,Ddr phy training sequence,todo,in_progress,2026-12-23 11:05
+HEL-0378,E14,P1,Ddr phy training sequence,in_progress,in_review,2026-12-23 13:36
+HEL-0378,E14,P1,Ddr phy training sequence,in_review,done,2026-12-24 11:17
+HEL-0379,E14,P1,Ecc error injection,todo,in_progress,2026-12-24 15:40
+HEL-0379,E14,P1,Ecc error injection,in_progress,in_review,2026-12-28 12:34
+HEL-0379,E14,P1,Ecc error injection,in_review,done,2026-12-29 11:25
+HEL-0380,E14,P1,Write-leveling checks,todo,in_progress,2026-12-29 12:43
+HEL-0380,E14,P1,Write-leveling checks,in_progress,in_review,2026-12-30 10:12
+HEL-0380,E14,P1,Write-leveling checks,in_review,done,2026-12-30 14:10
+HEL-0381,E14,P1,Ecc error injection,todo,in_progress,2026-12-30 15:01
+HEL-0375,E14,P3,Warpage simulation,in_review,done,2026-12-31 12:12
+HEL-0382,E15,P1,Read-leveling testbench,todo,in_progress,2026-07-01 11:30
+HEL-0382,E15,P1,Read-leveling testbench,in_progress,in_review,2026-07-02 10:12
+HEL-0382,E15,P1,Read-leveling testbench,in_review,done,2026-07-02 12:02
+HEL-0383,E15,P1,Refresh timing coverage,todo,in_progress,2026-07-02 15:52
+HEL-0383,E15,P1,Refresh timing coverage,in_progress,in_review,2026-07-03 10:38
+HEL-0383,E15,P1,Refresh timing coverage,in_review,done,2026-07-03 16:50
+HEL-0384,E15,P1,Refresh timing coverage,todo,in_progress,2026-07-06 10:06
+HEL-0385,E15,P2,Vector register allocation,todo,in_progress,2026-07-06 13:22
+HEL-0384,E15,P1,Refresh timing coverage,in_progress,in_review,2026-07-06 16:05
+HEL-0384,E15,P1,Refresh timing coverage,in_review,done,2026-07-08 10:20
+HEL-0386,E15,P1,Refresh timing coverage,todo,in_progress,2026-07-08 14:54
+HEL-0386,E15,P1,Refresh timing coverage,in_progress,in_review,2026-07-09 14:29
+HEL-0386,E15,P1,Refresh timing coverage,in_review,done,2026-07-09 15:08
+HEL-0385,E15,P2,Vector register allocation,in_progress,in_review,2026-07-10 16:20
+HEL-0387,E15,P1,Ddr phy training sequence,todo,in_progress,2026-07-13 11:53
+HEL-0385,E15,P2,Vector register allocation,in_review,done,2026-07-13 13:45
+HEL-0388,E15,P2,Loop tiling pass,todo,in_progress,2026-07-13 15:54
+HEL-0387,E15,P1,Ddr phy training sequence,in_progress,in_review,2026-07-14 10:10
+HEL-0387,E15,P1,Ddr phy training sequence,in_review,done,2026-07-15 10:38
+HEL-0389,E15,P1,Ecc error injection,todo,in_progress,2026-07-15 12:51
+HEL-0389,E15,P1,Ecc error injection,in_progress,in_review,2026-07-16 10:17
+HEL-0389,E15,P1,Ecc error injection,in_review,done,2026-07-20 13:05
+HEL-0390,E15,P1,Ddr phy training sequence,todo,in_progress,2026-07-22 13:02
+HEL-0390,E15,P1,Ddr phy training sequence,in_progress,in_review,2026-07-22 15:38
+HEL-0390,E15,P1,Ddr phy training sequence,in_review,done,2026-07-23 10:42
+HEL-0391,E15,P1,Read-leveling testbench,todo,in_progress,2026-07-27 11:07
+HEL-0391,E15,P1,Read-leveling testbench,in_progress,in_review,2026-07-27 12:28
+HEL-0391,E15,P1,Read-leveling testbench,in_review,done,2026-07-28 11:12
+HEL-0392,E15,P1,Read-leveling testbench,todo,in_progress,2026-07-28 14:52
+HEL-0392,E15,P1,Read-leveling testbench,in_progress,in_review,2026-07-29 13:18
+HEL-0392,E15,P1,Read-leveling testbench,in_review,done,2026-07-29 17:19
+HEL-0388,E15,P2,Loop tiling pass,in_progress,in_review,2026-07-30 12:16
+HEL-0393,E15,P1,Refresh timing coverage,todo,in_progress,2026-07-30 14:22
+HEL-0393,E15,P1,Refresh timing coverage,in_progress,in_review,2026-07-31 14:47
+HEL-0388,E15,P2,Loop tiling pass,in_review,done,2026-08-04 11:15
+HEL-0394,E15,P2,Scheduler cost model,todo,in_progress,2026-08-05 09:44
+HEL-0393,E15,P1,Refresh timing coverage,in_review,done,2026-08-06 15:41
+HEL-0395,E15,P1,Write-leveling checks,todo,in_progress,2026-08-07 14:27
+HEL-0395,E15,P1,Write-leveling checks,in_progress,in_review,2026-08-10 15:05
+HEL-0395,E15,P1,Write-leveling checks,in_review,done,2026-08-11 12:13
+HEL-0396,E15,P1,Read-leveling testbench,todo,in_progress,2026-08-13 16:03
+HEL-0396,E15,P1,Read-leveling testbench,in_progress,in_review,2026-08-14 14:09
+HEL-0394,E15,P2,Scheduler cost model,in_progress,in_review,2026-08-14 16:37
+HEL-0396,E15,P1,Read-leveling testbench,in_review,done,2026-08-17 15:35
+HEL-0397,E15,P1,Read-leveling testbench,todo,in_progress,2026-08-18 11:10
+HEL-0397,E15,P1,Read-leveling testbench,in_progress,in_review,2026-08-18 13:04
+HEL-0397,E15,P1,Read-leveling testbench,in_review,done,2026-08-18 14:50
+HEL-0398,E15,P1,Ecc error injection,todo,in_progress,2026-08-19 09:22
+HEL-0394,E15,P2,Scheduler cost model,in_review,done,2026-08-19 14:36
+HEL-0398,E15,P1,Ecc error injection,in_progress,in_review,2026-08-20 12:48
+HEL-0399,E15,P2,Auto-vectoriser tests,todo,in_progress,2026-08-20 15:13
+HEL-0398,E15,P1,Ecc error injection,in_review,done,2026-08-21 17:08
+HEL-0399,E15,P2,Auto-vectoriser tests,in_progress,in_review,2026-08-26 10:36
+HEL-0400,E15,P1,Ddr phy training sequence,todo,in_progress,2026-08-26 11:21
+HEL-0400,E15,P1,Ddr phy training sequence,in_progress,in_review,2026-08-26 16:01
+HEL-0400,E15,P1,Ddr phy training sequence,in_review,done,2026-09-01 12:59
+HEL-0401,E15,P1,Ecc error injection,todo,in_progress,2026-09-01 15:56
+HEL-0401,E15,P1,Ecc error injection,in_progress,in_review,2026-09-02 15:05
+HEL-0401,E15,P1,Ecc error injection,in_review,done,2026-09-03 13:13
+HEL-0402,E15,P1,Ddr phy training sequence,todo,in_progress,2026-09-03 15:55
+HEL-0402,E15,P1,Ddr phy training sequence,in_progress,in_review,2026-09-10 14:30
+HEL-0402,E15,P1,Ddr phy training sequence,in_review,done,2026-09-10 16:06
+HEL-0403,E15,P1,Ecc error injection,todo,in_progress,2026-09-11 10:50
+HEL-0403,E15,P1,Ecc error injection,in_progress,in_review,2026-09-11 14:08
+HEL-0399,E15,P2,Auto-vectoriser tests,in_review,done,2026-09-15 10:31
+HEL-0403,E15,P1,Ecc error injection,in_review,done,2026-09-22 12:39
+HEL-0404,E15,P1,Ddr phy training sequence,todo,in_progress,2026-09-22 17:05
+HEL-0404,E15,P1,Ddr phy training sequence,in_progress,in_review,2026-09-23 13:24
+HEL-0404,E15,P1,Ddr phy training sequence,in_review,done,2026-09-25 14:01
+HEL-0405,E15,P1,Write-leveling checks,todo,in_progress,2026-09-29 09:59
+HEL-0406,E15,P2,Simd intrinsics lowering,todo,in_progress,2026-09-29 12:18
+HEL-0405,E15,P1,Write-leveling checks,in_progress,in_review,2026-09-29 16:36
+HEL-0406,E15,P2,Simd intrinsics lowering,in_progress,in_review,2026-09-30 17:22
+HEL-0405,E15,P1,Write-leveling checks,in_review,done,2026-10-02 11:18
+HEL-0407,E15,P1,Refresh timing coverage,todo,in_progress,2026-10-02 17:40
+HEL-0407,E15,P1,Refresh timing coverage,in_progress,in_review,2026-10-06 16:02
+HEL-0406,E15,P2,Simd intrinsics lowering,in_review,done,2026-10-07 09:58
+HEL-0408,E15,P2,Vector register allocation,todo,in_progress,2026-10-07 17:23
+HEL-0407,E15,P1,Refresh timing coverage,in_review,done,2026-10-09 15:07
+HEL-0409,E15,P1,Ecc error injection,todo,in_progress,2026-10-12 14:52
+HEL-0409,E15,P1,Ecc error injection,in_progress,in_review,2026-10-13 16:08
+HEL-0409,E15,P1,Ecc error injection,in_review,done,2026-10-14 16:02
+HEL-0410,E15,P1,Read-leveling testbench,todo,in_progress,2026-10-14 16:47
+HEL-0410,E15,P1,Read-leveling testbench,in_progress,in_review,2026-10-15 09:50
+HEL-0410,E15,P1,Read-leveling testbench,in_review,done,2026-10-16 11:14
+HEL-0411,E15,P1,Ddr phy training sequence,todo,in_progress,2026-10-19 13:45
+HEL-0411,E15,P1,Ddr phy training sequence,in_progress,in_review,2026-10-20 10:24
+HEL-0411,E15,P1,Ddr phy training sequence,in_review,done,2026-10-20 13:33
+HEL-0412,E15,P1,Refresh timing coverage,todo,in_progress,2026-10-20 16:40
+HEL-0412,E15,P1,Refresh timing coverage,in_progress,in_review,2026-10-21 13:48
+HEL-0412,E15,P1,Refresh timing coverage,in_review,done,2026-10-21 14:29
+HEL-0413,E15,P1,Read-leveling testbench,todo,in_progress,2026-10-22 09:41
+HEL-0413,E15,P1,Read-leveling testbench,in_progress,in_review,2026-10-22 14:55
+HEL-0413,E15,P1,Read-leveling testbench,in_review,done,2026-10-22 15:43
+HEL-0414,E15,P1,Refresh timing coverage,todo,in_progress,2026-10-26 11:14
+HEL-0414,E15,P1,Refresh timing coverage,in_progress,in_review,2026-10-26 12:32
+HEL-0414,E15,P1,Refresh timing coverage,in_review,done,2026-10-26 17:11
+HEL-0415,E15,P1,Refresh timing coverage,todo,in_progress,2026-10-27 11:35
+HEL-0415,E15,P1,Refresh timing coverage,in_progress,in_review,2026-10-27 13:20
+HEL-0408,E15,P2,Vector register allocation,in_progress,in_review,2026-10-27 16:55
+HEL-0408,E15,P2,Vector register allocation,in_review,done,2026-10-28 11:24
+HEL-0415,E15,P1,Refresh timing coverage,in_review,done,2026-10-28 13:10
+HEL-0416,E15,P1,Refresh timing coverage,todo,in_progress,2026-10-30 10:35
+HEL-0417,E15,P2,Simd intrinsics lowering,todo,in_progress,2026-10-30 12:35
+HEL-0417,E15,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-02 09:53
+HEL-0416,E15,P1,Refresh timing coverage,in_progress,in_review,2026-11-02 12:34
+HEL-0416,E15,P1,Refresh timing coverage,in_review,done,2026-11-02 17:18
+HEL-0418,E15,P1,Write-leveling checks,todo,in_progress,2026-11-03 09:59
+HEL-0418,E15,P1,Write-leveling checks,in_progress,in_review,2026-11-04 10:06
+HEL-0418,E15,P1,Write-leveling checks,in_review,done,2026-11-04 14:34
+HEL-0419,E15,P1,Refresh timing coverage,todo,in_progress,2026-11-06 09:37
+HEL-0419,E15,P1,Refresh timing coverage,in_progress,in_review,2026-11-06 15:28
+HEL-0419,E15,P1,Refresh timing coverage,in_review,done,2026-11-09 10:11
+HEL-0420,E15,P1,Ecc error injection,todo,in_progress,2026-11-09 11:42
+HEL-0420,E15,P1,Ecc error injection,in_progress,in_review,2026-11-09 14:40
+HEL-0420,E15,P1,Ecc error injection,in_review,done,2026-11-11 11:34
+HEL-0421,E15,P1,Ddr phy training sequence,todo,in_progress,2026-11-11 13:15
+HEL-0421,E15,P1,Ddr phy training sequence,in_progress,in_review,2026-11-12 11:10
+HEL-0417,E15,P2,Simd intrinsics lowering,in_review,done,2026-11-12 15:59
+HEL-0421,E15,P1,Ddr phy training sequence,in_review,done,2026-11-16 14:06
+HEL-0422,E15,P1,Refresh timing coverage,todo,in_progress,2026-11-17 13:44
+HEL-0422,E15,P1,Refresh timing coverage,in_progress,in_review,2026-11-17 16:46
+HEL-0422,E15,P1,Refresh timing coverage,in_review,done,2026-11-18 12:05
+HEL-0423,E15,P2,Instruction fusion,todo,in_progress,2026-11-18 14:28
+HEL-0424,E15,P1,Memory controller assertions,todo,in_progress,2026-11-18 17:01
+HEL-0424,E15,P1,Memory controller assertions,in_progress,in_review,2026-11-19 13:01
+HEL-0424,E15,P1,Memory controller assertions,in_review,done,2026-11-20 10:48
+HEL-0423,E15,P2,Instruction fusion,in_progress,in_review,2026-11-20 17:27
+HEL-0425,E15,P1,Ddr phy training sequence,todo,in_progress,2026-11-23 16:56
+HEL-0425,E15,P1,Ddr phy training sequence,in_progress,in_review,2026-11-24 10:52
+HEL-0425,E15,P1,Ddr phy training sequence,in_review,done,2026-11-24 14:10
+HEL-0426,E15,P1,Write-leveling checks,todo,in_progress,2026-11-25 10:18
+HEL-0426,E15,P1,Write-leveling checks,in_progress,in_review,2026-11-30 15:10
+HEL-0423,E15,P2,Instruction fusion,in_review,done,2026-12-01 11:02
+HEL-0426,E15,P1,Write-leveling checks,in_review,done,2026-12-01 15:06
+HEL-0427,E15,P1,Ecc error injection,todo,in_progress,2026-12-02 13:30
+HEL-0427,E15,P1,Ecc error injection,in_progress,in_review,2026-12-03 11:01
+HEL-0427,E15,P1,Ecc error injection,in_review,done,2026-12-04 10:04
+HEL-0428,E15,P1,Refresh timing coverage,todo,in_progress,2026-12-04 14:19
+HEL-0428,E15,P1,Refresh timing coverage,in_progress,in_review,2026-12-07 12:13
+HEL-0429,E15,P2,Scheduler cost model,todo,in_progress,2026-12-08 09:18
+HEL-0428,E15,P1,Refresh timing coverage,in_review,done,2026-12-10 10:21
+HEL-0430,E15,P1,Refresh timing coverage,todo,in_progress,2026-12-10 10:52
+HEL-0430,E15,P1,Refresh timing coverage,in_progress,in_review,2026-12-11 09:55
+HEL-0430,E15,P1,Refresh timing coverage,in_review,done,2026-12-14 17:01
+HEL-0431,E15,P1,Read-leveling testbench,todo,in_progress,2026-12-15 13:22
+HEL-0429,E15,P2,Scheduler cost model,in_progress,in_review,2026-12-16 12:11
+HEL-0431,E15,P1,Read-leveling testbench,in_progress,in_review,2026-12-17 14:02
+HEL-0431,E15,P1,Read-leveling testbench,in_review,done,2026-12-21 13:11
+HEL-0432,E15,P1,Write-leveling checks,todo,in_progress,2026-12-23 10:26
+HEL-0432,E15,P1,Write-leveling checks,in_progress,in_review,2026-12-23 17:11
+HEL-0433,E16,P2,Loop tiling pass,todo,in_progress,2026-07-01 09:29
+HEL-0433,E16,P2,Loop tiling pass,in_progress,in_review,2026-07-02 15:07
+HEL-0433,E16,P2,Loop tiling pass,in_review,done,2026-07-07 10:31
+HEL-0434,E16,P2,Simd intrinsics lowering,todo,in_progress,2026-07-07 15:53
+HEL-0434,E16,P2,Simd intrinsics lowering,in_progress,in_review,2026-07-08 12:07
+HEL-0434,E16,P2,Simd intrinsics lowering,in_review,done,2026-07-10 14:04
+HEL-0435,E16,P2,Vector register allocation,todo,in_progress,2026-07-13 11:53
+HEL-0435,E16,P2,Vector register allocation,in_progress,in_review,2026-07-14 13:43
+HEL-0435,E16,P2,Vector register allocation,in_review,done,2026-07-15 09:31
+HEL-0436,E16,P2,Instruction fusion,todo,in_progress,2026-07-15 15:48
+HEL-0436,E16,P2,Instruction fusion,in_progress,in_review,2026-07-16 14:07
+HEL-0437,E16,P1,Read-leveling testbench,todo,in_progress,2026-07-17 10:27
+HEL-0436,E16,P2,Instruction fusion,in_review,done,2026-07-17 16:00
+HEL-0438,E16,P2,Auto-vectoriser tests,todo,in_progress,2026-07-20 15:48
+HEL-0438,E16,P2,Auto-vectoriser tests,in_progress,in_review,2026-07-23 15:18
+HEL-0437,E16,P1,Read-leveling testbench,in_progress,in_review,2026-07-24 13:29
+HEL-0438,E16,P2,Auto-vectoriser tests,in_review,done,2026-07-27 09:31
+HEL-0437,E16,P1,Read-leveling testbench,in_review,done,2026-07-29 08:37
+HEL-0439,E16,P2,Loop tiling pass,todo,in_progress,2026-07-29 14:31
+HEL-0439,E16,P2,Loop tiling pass,in_progress,in_review,2026-07-30 11:55
+HEL-0439,E16,P2,Loop tiling pass,in_review,done,2026-07-31 12:47
+HEL-0440,E16,P2,Vector register allocation,todo,in_progress,2026-08-04 13:29
+HEL-0440,E16,P2,Vector register allocation,in_progress,in_review,2026-08-04 15:52
+HEL-0440,E16,P2,Vector register allocation,in_review,done,2026-08-05 10:32
+HEL-0441,E16,P2,Auto-vectoriser tests,todo,in_progress,2026-08-07 13:58
+HEL-0441,E16,P2,Auto-vectoriser tests,in_progress,in_review,2026-08-10 10:05
+HEL-0441,E16,P2,Auto-vectoriser tests,in_review,done,2026-08-10 11:01
+HEL-0442,E16,P2,Simd intrinsics lowering,todo,in_progress,2026-08-10 14:50
+HEL-0442,E16,P2,Simd intrinsics lowering,in_progress,in_review,2026-08-11 13:04
+HEL-0442,E16,P2,Simd intrinsics lowering,in_review,done,2026-08-11 15:52
+HEL-0443,E16,P2,Loop tiling pass,todo,in_progress,2026-08-12 11:22
+HEL-0443,E16,P2,Loop tiling pass,in_progress,in_review,2026-08-13 08:16
+HEL-0443,E16,P2,Loop tiling pass,in_review,done,2026-08-17 16:04
+HEL-0444,E16,P2,Instruction fusion,todo,in_progress,2026-08-18 14:18
+HEL-0444,E16,P2,Instruction fusion,in_progress,in_review,2026-08-19 15:47
+HEL-0444,E16,P2,Instruction fusion,in_review,done,2026-08-20 13:26
+HEL-0445,E16,P2,Vector register allocation,todo,in_progress,2026-08-20 15:09
+HEL-0446,E16,P1,Ddr phy training sequence,todo,in_progress,2026-08-25 09:38
+HEL-0445,E16,P2,Vector register allocation,in_progress,in_review,2026-08-25 12:02
+HEL-0446,E16,P1,Ddr phy training sequence,in_progress,in_review,2026-08-25 16:12
+HEL-0445,E16,P2,Vector register allocation,in_review,done,2026-08-26 13:49
+HEL-0447,E16,P2,Scheduler cost model,todo,in_progress,2026-08-28 09:43
+HEL-0447,E16,P2,Scheduler cost model,in_progress,in_review,2026-08-31 13:11
+HEL-0447,E16,P2,Scheduler cost model,in_review,done,2026-09-02 13:42
+HEL-0448,E16,P2,Auto-vectoriser tests,todo,in_progress,2026-09-02 15:56
+HEL-0448,E16,P2,Auto-vectoriser tests,in_progress,in_review,2026-09-03 13:27
+HEL-0448,E16,P2,Auto-vectoriser tests,in_review,done,2026-09-03 15:27
+HEL-0449,E16,P2,Instruction fusion,todo,in_progress,2026-09-04 10:02
+HEL-0449,E16,P2,Instruction fusion,in_progress,in_review,2026-09-04 12:19
+HEL-0449,E16,P2,Instruction fusion,in_review,done,2026-09-07 11:47
+HEL-0450,E16,P2,Simd intrinsics lowering,todo,in_progress,2026-09-10 14:55
+HEL-0450,E16,P2,Simd intrinsics lowering,in_progress,in_review,2026-09-10 16:10
+HEL-0450,E16,P2,Simd intrinsics lowering,in_review,done,2026-09-11 13:52
+HEL-0446,E16,P1,Ddr phy training sequence,in_review,done,2026-09-14 10:55
+HEL-0451,E16,P2,Loop tiling pass,todo,in_progress,2026-09-15 10:14
+HEL-0452,E16,P1,Refresh timing coverage,todo,in_progress,2026-09-15 14:50
+HEL-0451,E16,P2,Loop tiling pass,in_progress,in_review,2026-09-16 09:41
+HEL-0451,E16,P2,Loop tiling pass,in_review,done,2026-09-17 10:07
+HEL-0453,E16,P2,Loop tiling pass,todo,in_progress,2026-09-18 08:52
+HEL-0453,E16,P2,Loop tiling pass,in_progress,in_review,2026-09-18 09:55
+HEL-0453,E16,P2,Loop tiling pass,in_review,done,2026-09-18 13:26
+HEL-0454,E16,P2,Auto-vectoriser tests,todo,in_progress,2026-09-21 13:21
+HEL-0454,E16,P2,Auto-vectoriser tests,in_progress,in_review,2026-09-25 09:34
+HEL-0454,E16,P2,Auto-vectoriser tests,in_review,done,2026-09-29 13:50
+HEL-0455,E16,P2,Auto-vectoriser tests,todo,in_progress,2026-09-29 15:47
+HEL-0455,E16,P2,Auto-vectoriser tests,in_progress,in_review,2026-10-01 08:49
+HEL-0455,E16,P2,Auto-vectoriser tests,in_review,done,2026-10-01 12:24
+HEL-0456,E16,P2,Loop tiling pass,todo,in_progress,2026-10-05 13:00
+HEL-0452,E16,P1,Refresh timing coverage,in_progress,in_review,2026-10-05 14:46
+HEL-0456,E16,P2,Loop tiling pass,in_progress,in_review,2026-10-07 12:02
+HEL-0456,E16,P2,Loop tiling pass,in_review,done,2026-10-09 11:10
+HEL-0457,E16,P2,Loop tiling pass,todo,in_progress,2026-10-12 15:34
+HEL-0452,E16,P1,Refresh timing coverage,in_review,done,2026-10-13 11:15
+HEL-0457,E16,P2,Loop tiling pass,in_progress,in_review,2026-10-13 15:01
+HEL-0457,E16,P2,Loop tiling pass,in_review,done,2026-10-14 11:52
+HEL-0458,E16,P2,Scheduler cost model,todo,in_progress,2026-10-14 14:16
+HEL-0458,E16,P2,Scheduler cost model,in_progress,in_review,2026-10-16 11:10
+HEL-0458,E16,P2,Scheduler cost model,in_review,done,2026-10-19 08:35
+HEL-0459,E16,P2,Vector register allocation,todo,in_progress,2026-10-20 11:43
+HEL-0459,E16,P2,Vector register allocation,in_progress,in_review,2026-10-21 11:50
+HEL-0459,E16,P2,Vector register allocation,in_review,done,2026-10-23 10:30
+HEL-0460,E16,P2,Simd intrinsics lowering,todo,in_progress,2026-10-23 14:54
+HEL-0460,E16,P2,Simd intrinsics lowering,in_progress,in_review,2026-10-26 09:52
+HEL-0460,E16,P2,Simd intrinsics lowering,in_review,done,2026-10-28 15:07
+HEL-0461,E16,P2,Loop tiling pass,todo,in_progress,2026-10-29 09:44
+HEL-0461,E16,P2,Loop tiling pass,in_progress,in_review,2026-10-29 16:22
+HEL-0462,E16,P1,Ddr phy training sequence,todo,in_progress,2026-10-30 08:46
+HEL-0461,E16,P2,Loop tiling pass,in_review,done,2026-10-30 16:32
+HEL-0463,E16,P2,Scheduler cost model,todo,in_progress,2026-11-02 11:47
+HEL-0463,E16,P2,Scheduler cost model,in_progress,in_review,2026-11-03 10:14
+HEL-0462,E16,P1,Ddr phy training sequence,in_progress,in_review,2026-11-03 12:58
+HEL-0463,E16,P2,Scheduler cost model,in_review,done,2026-11-06 08:41
+HEL-0464,E16,P2,Instruction fusion,todo,in_progress,2026-11-11 12:27
+HEL-0464,E16,P2,Instruction fusion,in_progress,in_review,2026-11-12 12:09
+HEL-0464,E16,P2,Instruction fusion,in_review,done,2026-11-12 14:20
+HEL-0462,E16,P1,Ddr phy training sequence,in_review,done,2026-11-13 16:17
+HEL-0465,E16,P2,Loop tiling pass,todo,in_progress,2026-11-16 10:24
+HEL-0465,E16,P2,Loop tiling pass,in_progress,in_review,2026-11-16 12:55
+HEL-0465,E16,P2,Loop tiling pass,in_review,done,2026-11-16 15:59
+HEL-0466,E16,P2,Instruction fusion,todo,in_progress,2026-11-18 10:14
+HEL-0466,E16,P2,Instruction fusion,in_progress,in_review,2026-11-18 13:34
+HEL-0467,E16,P1,Memory controller assertions,todo,in_progress,2026-11-19 10:29
+HEL-0466,E16,P2,Instruction fusion,in_review,done,2026-11-20 15:46
+HEL-0468,E16,P2,Loop tiling pass,todo,in_progress,2026-11-23 15:36
+HEL-0468,E16,P2,Loop tiling pass,in_progress,in_review,2026-11-24 08:35
+HEL-0468,E16,P2,Loop tiling pass,in_review,done,2026-11-25 16:18
+HEL-0469,E16,P2,Simd intrinsics lowering,todo,in_progress,2026-11-30 11:49
+HEL-0469,E16,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-30 15:29
+HEL-0469,E16,P2,Simd intrinsics lowering,in_review,done,2026-12-01 09:17
+HEL-0470,E16,P2,Scheduler cost model,todo,in_progress,2026-12-01 12:27
+HEL-0470,E16,P2,Scheduler cost model,in_progress,in_review,2026-12-02 08:23
+HEL-0470,E16,P2,Scheduler cost model,in_review,done,2026-12-03 09:27
+HEL-0471,E16,P2,Auto-vectoriser tests,todo,in_progress,2026-12-03 11:25
+HEL-0471,E16,P2,Auto-vectoriser tests,in_progress,in_review,2026-12-03 13:36
+HEL-0471,E16,P2,Auto-vectoriser tests,in_review,done,2026-12-04 08:20
+HEL-0472,E16,P2,Simd intrinsics lowering,todo,in_progress,2026-12-04 10:35
+HEL-0472,E16,P2,Simd intrinsics lowering,in_progress,in_review,2026-12-08 13:02
+HEL-0472,E16,P2,Simd intrinsics lowering,in_review,done,2026-12-09 09:53
+HEL-0473,E16,P2,Simd intrinsics lowering,todo,in_progress,2026-12-09 13:46
+HEL-0473,E16,P2,Simd intrinsics lowering,in_progress,in_review,2026-12-09 15:24
+HEL-0473,E16,P2,Simd intrinsics lowering,in_review,done,2026-12-10 09:24
+HEL-0474,E16,P2,Scheduler cost model,todo,in_progress,2026-12-11 10:23
+HEL-0474,E16,P2,Scheduler cost model,in_progress,in_review,2026-12-14 14:20
+HEL-0474,E16,P2,Scheduler cost model,in_review,done,2026-12-17 09:01
+HEL-0475,E16,P2,Scheduler cost model,todo,in_progress,2026-12-17 10:45
+HEL-0475,E16,P2,Scheduler cost model,in_progress,in_review,2026-12-18 15:16
+HEL-0475,E16,P2,Scheduler cost model,in_review,done,2026-12-22 09:27
+HEL-0476,E16,P2,Auto-vectoriser tests,todo,in_progress,2026-12-29 12:23
+HEL-0467,E16,P1,Memory controller assertions,in_progress,in_review,2026-12-31 11:06
+HEL-0476,E16,P2,Auto-vectoriser tests,in_progress,in_review,2026-12-31 12:12
+HEL-0477,E17,P2,Auto-vectoriser tests,todo,in_progress,2026-07-01 12:09
+HEL-0477,E17,P2,Auto-vectoriser tests,in_progress,in_review,2026-07-01 14:32
+HEL-0477,E17,P2,Auto-vectoriser tests,in_review,done,2026-07-02 11:50
+HEL-0478,E17,P2,Instruction fusion,todo,in_progress,2026-07-02 15:24
+HEL-0478,E17,P2,Instruction fusion,in_progress,in_review,2026-07-02 16:41
+HEL-0478,E17,P2,Instruction fusion,in_review,done,2026-07-06 09:42
+HEL-0479,E17,P2,Auto-vectoriser tests,todo,in_progress,2026-07-07 11:17
+HEL-0479,E17,P2,Auto-vectoriser tests,in_progress,in_review,2026-07-10 14:43
+HEL-0479,E17,P2,Auto-vectoriser tests,in_review,done,2026-07-10 16:41
+HEL-0480,E17,P2,Loop tiling pass,todo,in_progress,2026-07-13 09:38
+HEL-0480,E17,P2,Loop tiling pass,in_progress,in_review,2026-07-13 11:09
+HEL-0480,E17,P2,Loop tiling pass,in_review,done,2026-07-13 16:03
+HEL-0481,E17,P2,Loop tiling pass,todo,in_progress,2026-07-14 13:18
+HEL-0481,E17,P2,Loop tiling pass,in_progress,in_review,2026-07-14 15:11
+HEL-0482,E17,P1,Memory controller assertions,todo,in_progress,2026-07-16 13:20
+HEL-0481,E17,P2,Loop tiling pass,in_review,done,2026-07-17 11:26
+HEL-0482,E17,P1,Memory controller assertions,in_progress,in_review,2026-08-10 14:59
+HEL-0482,E17,P1,Memory controller assertions,in_review,done,2026-08-12 09:24
+HEL-0483,E17,P2,Auto-vectoriser tests,todo,in_progress,2026-08-12 15:00
+HEL-0483,E17,P2,Auto-vectoriser tests,in_progress,in_review,2026-08-13 12:30
+HEL-0483,E17,P2,Auto-vectoriser tests,in_review,done,2026-08-14 09:09
+HEL-0484,E17,P2,Scheduler cost model,todo,in_progress,2026-08-14 14:22
+HEL-0484,E17,P2,Scheduler cost model,in_progress,in_review,2026-08-17 13:22
+HEL-0484,E17,P2,Scheduler cost model,in_review,done,2026-08-18 14:46
+HEL-0485,E17,P2,Loop tiling pass,todo,in_progress,2026-08-18 16:07
+HEL-0485,E17,P2,Loop tiling pass,in_progress,in_review,2026-08-19 12:36
+HEL-0485,E17,P2,Loop tiling pass,in_review,done,2026-08-19 16:10
+HEL-0486,E17,P2,Simd intrinsics lowering,todo,in_progress,2026-08-21 09:24
+HEL-0486,E17,P2,Simd intrinsics lowering,in_progress,in_review,2026-08-21 12:13
+HEL-0487,E17,P1,Ddr phy training sequence,todo,in_progress,2026-08-21 15:20
+HEL-0486,E17,P2,Simd intrinsics lowering,in_review,done,2026-08-24 14:57
+HEL-0487,E17,P1,Ddr phy training sequence,in_progress,in_review,2026-08-25 10:13
+HEL-0488,E17,P2,Simd intrinsics lowering,todo,in_progress,2026-08-25 16:06
+HEL-0488,E17,P2,Simd intrinsics lowering,in_progress,in_review,2026-08-26 10:59
+HEL-0488,E17,P2,Simd intrinsics lowering,in_review,done,2026-08-26 14:06
+HEL-0489,E17,P2,Instruction fusion,todo,in_progress,2026-08-27 09:48
+HEL-0487,E17,P1,Ddr phy training sequence,in_review,done,2026-09-02 14:35
+HEL-0490,E17,P1,Ecc error injection,todo,in_progress,2026-09-04 14:42
+HEL-0489,E17,P2,Instruction fusion,in_progress,in_review,2026-09-07 10:31
+HEL-0489,E17,P2,Instruction fusion,in_review,done,2026-09-08 11:52
+HEL-0490,E17,P1,Ecc error injection,in_progress,in_review,2026-09-09 08:53
+HEL-0491,E17,P2,Auto-vectoriser tests,todo,in_progress,2026-09-09 13:06
+HEL-0491,E17,P2,Auto-vectoriser tests,in_progress,in_review,2026-09-09 15:10
+HEL-0491,E17,P2,Auto-vectoriser tests,in_review,done,2026-09-10 10:20
+HEL-0492,E17,P2,Instruction fusion,todo,in_progress,2026-09-10 12:44
+HEL-0492,E17,P2,Instruction fusion,in_progress,in_review,2026-09-10 14:19
+HEL-0492,E17,P2,Instruction fusion,in_review,done,2026-09-11 11:48
+HEL-0493,E17,P2,Scheduler cost model,todo,in_progress,2026-09-11 13:28
+HEL-0493,E17,P2,Scheduler cost model,in_progress,in_review,2026-09-16 11:31
+HEL-0493,E17,P2,Scheduler cost model,in_review,done,2026-09-17 09:22
+HEL-0494,E17,P2,Vector register allocation,todo,in_progress,2026-09-17 13:18
+HEL-0494,E17,P2,Vector register allocation,in_progress,in_review,2026-09-18 12:17
+HEL-0494,E17,P2,Vector register allocation,in_review,done,2026-09-22 13:20
+HEL-0495,E17,P2,Instruction fusion,todo,in_progress,2026-09-24 09:17
+HEL-0495,E17,P2,Instruction fusion,in_progress,in_review,2026-09-24 12:25
+HEL-0495,E17,P2,Instruction fusion,in_review,done,2026-09-24 14:21
+HEL-0496,E17,P2,Instruction fusion,todo,in_progress,2026-09-25 10:26
+HEL-0496,E17,P2,Instruction fusion,in_progress,in_review,2026-09-25 12:27
+HEL-0496,E17,P2,Instruction fusion,in_review,done,2026-09-25 16:32
+HEL-0497,E17,P2,Vector register allocation,todo,in_progress,2026-09-28 10:01
+HEL-0497,E17,P2,Vector register allocation,in_progress,in_review,2026-10-02 09:41
+HEL-0490,E17,P1,Ecc error injection,in_review,done,2026-10-05 10:21
+HEL-0497,E17,P2,Vector register allocation,in_review,done,2026-10-06 14:41
+HEL-0498,E17,P2,Vector register allocation,todo,in_progress,2026-10-08 15:25
+HEL-0498,E17,P2,Vector register allocation,in_progress,in_review,2026-10-09 11:44
+HEL-0499,E17,P1,Refresh timing coverage,todo,in_progress,2026-10-13 09:37
+HEL-0498,E17,P2,Vector register allocation,in_review,done,2026-10-13 11:42
+HEL-0500,E17,P2,Vector register allocation,todo,in_progress,2026-10-13 14:48
+HEL-0500,E17,P2,Vector register allocation,in_progress,in_review,2026-10-15 15:51
+HEL-0500,E17,P2,Vector register allocation,in_review,done,2026-10-15 17:12
+HEL-0501,E17,P2,Auto-vectoriser tests,todo,in_progress,2026-10-16 12:41
+HEL-0499,E17,P1,Refresh timing coverage,in_progress,in_review,2026-10-16 14:10
+HEL-0501,E17,P2,Auto-vectoriser tests,in_progress,in_review,2026-10-16 16:34
+HEL-0501,E17,P2,Auto-vectoriser tests,in_review,done,2026-10-19 14:47
+HEL-0502,E17,P2,Vector register allocation,todo,in_progress,2026-10-22 10:01
+HEL-0502,E17,P2,Vector register allocation,in_progress,in_review,2026-10-23 14:41
+HEL-0502,E17,P2,Vector register allocation,in_review,done,2026-10-23 15:27
+HEL-0503,E17,P2,Scheduler cost model,todo,in_progress,2026-10-26 09:22
+HEL-0503,E17,P2,Scheduler cost model,in_progress,in_review,2026-10-27 13:28
+HEL-0503,E17,P2,Scheduler cost model,in_review,done,2026-10-27 15:34
+HEL-0499,E17,P1,Refresh timing coverage,in_review,done,2026-10-28 15:42
+HEL-0504,E17,P2,Instruction fusion,todo,in_progress,2026-10-30 09:02
+HEL-0505,E17,P1,Ddr phy training sequence,todo,in_progress,2026-11-02 12:06
+HEL-0504,E17,P2,Instruction fusion,in_progress,in_review,2026-11-03 10:42
+HEL-0505,E17,P1,Ddr phy training sequence,in_progress,in_review,2026-11-03 11:44
+HEL-0504,E17,P2,Instruction fusion,in_review,done,2026-11-03 14:09
+HEL-0506,E17,P2,Simd intrinsics lowering,todo,in_progress,2026-11-04 08:56
+HEL-0506,E17,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-05 10:03
+HEL-0505,E17,P1,Ddr phy training sequence,in_review,done,2026-11-06 14:51
+HEL-0506,E17,P2,Simd intrinsics lowering,in_review,done,2026-11-09 11:45
+HEL-0507,E17,P2,Loop tiling pass,todo,in_progress,2026-11-09 15:32
+HEL-0507,E17,P2,Loop tiling pass,in_progress,in_review,2026-11-10 10:58
+HEL-0507,E17,P2,Loop tiling pass,in_review,done,2026-11-11 08:51
+HEL-0508,E17,P2,Instruction fusion,todo,in_progress,2026-11-11 15:28
+HEL-0508,E17,P2,Instruction fusion,in_progress,in_review,2026-11-12 10:57
+HEL-0508,E17,P2,Instruction fusion,in_review,done,2026-11-13 09:05
+HEL-0509,E17,P2,Instruction fusion,todo,in_progress,2026-11-16 12:12
+HEL-0509,E17,P2,Instruction fusion,in_progress,in_review,2026-11-17 16:59
+HEL-0509,E17,P2,Instruction fusion,in_review,done,2026-11-18 12:44
+HEL-0510,E17,P1,Ecc error injection,todo,in_progress,2026-11-19 14:07
+HEL-0510,E17,P1,Ecc error injection,in_progress,in_review,2026-11-19 16:08
+HEL-0511,E17,P2,Instruction fusion,todo,in_progress,2026-11-20 14:42
+HEL-0511,E17,P2,Instruction fusion,in_progress,in_review,2026-11-23 13:04
+HEL-0511,E17,P2,Instruction fusion,in_review,done,2026-11-24 11:00
+HEL-0512,E17,P2,Loop tiling pass,todo,in_progress,2026-11-24 12:06
+HEL-0512,E17,P2,Loop tiling pass,in_progress,in_review,2026-11-26 10:40
+HEL-0512,E17,P2,Loop tiling pass,in_review,done,2026-11-26 12:21
+HEL-0513,E17,P2,Instruction fusion,todo,in_progress,2026-11-27 09:53
+HEL-0513,E17,P2,Instruction fusion,in_progress,in_review,2026-12-02 14:20
+HEL-0510,E17,P1,Ecc error injection,in_review,done,2026-12-04 12:06
+HEL-0513,E17,P2,Instruction fusion,in_review,done,2026-12-07 11:43
+HEL-0514,E17,P2,Simd intrinsics lowering,todo,in_progress,2026-12-09 10:10
+HEL-0514,E17,P2,Simd intrinsics lowering,in_progress,in_review,2026-12-10 10:01
+HEL-0514,E17,P2,Simd intrinsics lowering,in_review,done,2026-12-10 13:34
+HEL-0515,E17,P2,Auto-vectoriser tests,todo,in_progress,2026-12-11 10:41
+HEL-0515,E17,P2,Auto-vectoriser tests,in_progress,in_review,2026-12-11 16:23
+HEL-0516,E17,P1,Refresh timing coverage,todo,in_progress,2026-12-17 09:15
+HEL-0515,E17,P2,Auto-vectoriser tests,in_review,done,2026-12-17 14:00
+HEL-0517,E17,P2,Vector register allocation,todo,in_progress,2026-12-18 11:26
+HEL-0517,E17,P2,Vector register allocation,in_progress,in_review,2026-12-18 16:10
+HEL-0517,E17,P2,Vector register allocation,in_review,done,2026-12-21 12:10
+HEL-0518,E17,P2,Simd intrinsics lowering,todo,in_progress,2026-12-23 11:09
+HEL-0518,E17,P2,Simd intrinsics lowering,in_progress,in_review,2026-12-23 11:25
+HEL-0518,E17,P2,Simd intrinsics lowering,in_review,done,2026-12-29 09:27
+HEL-0519,E17,P2,Simd intrinsics lowering,todo,in_progress,2026-12-29 12:14
+HEL-0519,E17,P2,Simd intrinsics lowering,in_progress,in_review,2026-12-30 10:59
+HEL-0519,E17,P2,Simd intrinsics lowering,in_review,done,2026-12-30 14:03
+HEL-0520,E18,P1,Write-leveling checks,todo,in_progress,2026-07-01 09:38
+HEL-0521,E18,P2,Vector register allocation,todo,in_progress,2026-07-01 10:58
+HEL-0521,E18,P2,Vector register allocation,in_progress,in_review,2026-07-02 11:07
+HEL-0521,E18,P2,Vector register allocation,in_review,done,2026-07-03 11:28
+HEL-0522,E18,P2,Loop tiling pass,todo,in_progress,2026-07-06 11:46
+HEL-0522,E18,P2,Loop tiling pass,in_progress,in_review,2026-07-07 10:46
+HEL-0522,E18,P2,Loop tiling pass,in_review,done,2026-07-07 12:44
+HEL-0523,E18,P2,Simd intrinsics lowering,todo,in_progress,2026-07-07 13:51
+HEL-0523,E18,P2,Simd intrinsics lowering,in_progress,in_review,2026-07-08 09:35
+HEL-0523,E18,P2,Simd intrinsics lowering,in_review,done,2026-07-09 11:30
+HEL-0524,E18,P2,Vector register allocation,todo,in_progress,2026-07-13 09:37
+HEL-0520,E18,P1,Write-leveling checks,in_progress,in_review,2026-07-13 13:41
+HEL-0524,E18,P2,Vector register allocation,in_progress,in_review,2026-07-16 15:54
+HEL-0524,E18,P2,Vector register allocation,in_review,done,2026-07-17 15:16
+HEL-0520,E18,P1,Write-leveling checks,in_review,done,2026-07-20 09:47
+HEL-0525,E18,P2,Simd intrinsics lowering,todo,in_progress,2026-07-20 15:05
+HEL-0525,E18,P2,Simd intrinsics lowering,in_progress,in_review,2026-07-21 13:49
+HEL-0525,E18,P2,Simd intrinsics lowering,in_review,done,2026-07-24 09:35
+HEL-0526,E18,P2,Auto-vectoriser tests,todo,in_progress,2026-07-24 14:50
+HEL-0526,E18,P2,Auto-vectoriser tests,in_progress,in_review,2026-07-27 11:39
+HEL-0526,E18,P2,Auto-vectoriser tests,in_review,done,2026-07-30 15:02
+HEL-0527,E18,P2,Vector register allocation,todo,in_progress,2026-07-31 09:39
+HEL-0527,E18,P2,Vector register allocation,in_progress,in_review,2026-08-03 10:36
+HEL-0527,E18,P2,Vector register allocation,in_review,done,2026-08-03 14:12
+HEL-0528,E18,P2,Auto-vectoriser tests,todo,in_progress,2026-08-04 13:48
+HEL-0529,E18,P1,Write-leveling checks,todo,in_progress,2026-08-05 14:54
+HEL-0528,E18,P2,Auto-vectoriser tests,in_progress,in_review,2026-08-07 10:54
+HEL-0528,E18,P2,Auto-vectoriser tests,in_review,done,2026-08-07 12:17
+HEL-0529,E18,P1,Write-leveling checks,in_progress,in_review,2026-08-24 12:11
+HEL-0530,E18,P2,Scheduler cost model,todo,in_progress,2026-08-27 14:02
+HEL-0530,E18,P2,Scheduler cost model,in_progress,in_review,2026-08-28 10:28
+HEL-0530,E18,P2,Scheduler cost model,in_review,done,2026-08-31 15:11
+HEL-0531,E18,P2,Simd intrinsics lowering,todo,in_progress,2026-09-01 10:55
+HEL-0531,E18,P2,Simd intrinsics lowering,in_progress,in_review,2026-09-02 15:39
+HEL-0531,E18,P2,Simd intrinsics lowering,in_review,done,2026-09-03 10:40
+HEL-0532,E18,P2,Simd intrinsics lowering,todo,in_progress,2026-09-03 15:22
+HEL-0532,E18,P2,Simd intrinsics lowering,in_progress,in_review,2026-09-04 11:18
+HEL-0532,E18,P2,Simd intrinsics lowering,in_review,done,2026-09-04 14:55
+HEL-0533,E18,P2,Simd intrinsics lowering,todo,in_progress,2026-09-09 12:04
+HEL-0533,E18,P2,Simd intrinsics lowering,in_progress,in_review,2026-09-09 15:02
+HEL-0533,E18,P2,Simd intrinsics lowering,in_review,done,2026-09-10 15:39
+HEL-0534,E18,P2,Instruction fusion,todo,in_progress,2026-09-11 12:52
+HEL-0529,E18,P1,Write-leveling checks,in_review,done,2026-09-14 14:08
+HEL-0535,E18,P1,Ecc error injection,todo,in_progress,2026-09-15 15:09
+HEL-0534,E18,P2,Instruction fusion,in_progress,in_review,2026-09-17 12:00
+HEL-0534,E18,P2,Instruction fusion,in_review,done,2026-09-18 10:49
+HEL-0536,E18,P2,Scheduler cost model,todo,in_progress,2026-09-21 11:31
+HEL-0536,E18,P2,Scheduler cost model,in_progress,in_review,2026-09-24 10:05
+HEL-0536,E18,P2,Scheduler cost model,in_review,done,2026-09-24 15:33
+HEL-0537,E18,P2,Auto-vectoriser tests,todo,in_progress,2026-09-30 14:12
+HEL-0537,E18,P2,Auto-vectoriser tests,in_progress,in_review,2026-10-06 13:43
+HEL-0537,E18,P2,Auto-vectoriser tests,in_review,done,2026-10-07 12:24
+HEL-0538,E18,P2,Scheduler cost model,todo,in_progress,2026-10-07 14:48
+HEL-0538,E18,P2,Scheduler cost model,in_progress,in_review,2026-10-08 12:40
+HEL-0535,E18,P1,Ecc error injection,in_progress,in_review,2026-10-08 15:37
+HEL-0538,E18,P2,Scheduler cost model,in_review,done,2026-10-09 12:24
+HEL-0539,E18,P2,Scheduler cost model,todo,in_progress,2026-10-13 14:46
+HEL-0539,E18,P2,Scheduler cost model,in_progress,in_review,2026-10-14 14:59
+HEL-0539,E18,P2,Scheduler cost model,in_review,done,2026-10-16 11:56
+HEL-0540,E18,P2,Simd intrinsics lowering,todo,in_progress,2026-10-19 13:25
+HEL-0540,E18,P2,Simd intrinsics lowering,in_progress,in_review,2026-10-20 14:19
+HEL-0540,E18,P2,Simd intrinsics lowering,in_review,done,2026-10-21 09:34
+HEL-0541,E18,P2,Loop tiling pass,todo,in_progress,2026-10-23 10:42
+HEL-0535,E18,P1,Ecc error injection,in_review,done,2026-10-23 12:16
+HEL-0542,E18,P1,Write-leveling checks,todo,in_progress,2026-10-26 12:12
+HEL-0542,E18,P1,Write-leveling checks,in_progress,in_review,2026-10-26 13:40
+HEL-0542,E18,P1,Write-leveling checks,in_review,done,2026-10-27 12:33
+HEL-0541,E18,P2,Loop tiling pass,in_progress,in_review,2026-10-28 13:55
+HEL-0543,E18,P1,Write-leveling checks,todo,in_progress,2026-10-29 12:51
+HEL-0541,E18,P2,Loop tiling pass,in_review,done,2026-10-29 14:28
+HEL-0544,E18,P2,Instruction fusion,todo,in_progress,2026-10-30 10:25
+HEL-0544,E18,P2,Instruction fusion,in_progress,in_review,2026-11-02 12:55
+HEL-0544,E18,P2,Instruction fusion,in_review,done,2026-11-02 14:04
+HEL-0545,E18,P2,Simd intrinsics lowering,todo,in_progress,2026-11-06 11:17
+HEL-0545,E18,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-06 13:30
+HEL-0543,E18,P1,Write-leveling checks,in_progress,in_review,2026-11-06 14:09
+HEL-0545,E18,P2,Simd intrinsics lowering,in_review,done,2026-11-09 11:32
+HEL-0546,E18,P2,Simd intrinsics lowering,todo,in_progress,2026-11-09 15:40
+HEL-0543,E18,P1,Write-leveling checks,in_review,done,2026-11-12 13:51
+HEL-0547,E18,P1,Read-leveling testbench,todo,in_progress,2026-11-13 10:19
+HEL-0546,E18,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-13 14:31
+HEL-0546,E18,P2,Simd intrinsics lowering,in_review,done,2026-11-17 11:12
+HEL-0548,E18,P2,Auto-vectoriser tests,todo,in_progress,2026-11-17 13:22
+HEL-0548,E18,P2,Auto-vectoriser tests,in_progress,in_review,2026-11-18 14:46
+HEL-0548,E18,P2,Auto-vectoriser tests,in_review,done,2026-11-23 10:52
+HEL-0549,E18,P2,Loop tiling pass,todo,in_progress,2026-11-23 11:56
+HEL-0549,E18,P2,Loop tiling pass,in_progress,in_review,2026-11-24 11:26
+HEL-0549,E18,P2,Loop tiling pass,in_review,done,2026-11-25 15:10
+HEL-0550,E18,P2,Simd intrinsics lowering,todo,in_progress,2026-11-27 09:59
+HEL-0550,E18,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-30 11:38
+HEL-0547,E18,P1,Read-leveling testbench,in_progress,in_review,2026-12-01 15:39
+HEL-0547,E18,P1,Read-leveling testbench,in_review,done,2026-12-02 10:51
+HEL-0550,E18,P2,Simd intrinsics lowering,in_review,done,2026-12-02 14:50
+HEL-0551,E18,P2,Loop tiling pass,todo,in_progress,2026-12-03 09:56
+HEL-0552,E18,P1,Write-leveling checks,todo,in_progress,2026-12-03 11:58
+HEL-0552,E18,P1,Write-leveling checks,in_progress,in_review,2026-12-04 09:58
+HEL-0551,E18,P2,Loop tiling pass,in_progress,in_review,2026-12-04 14:43
+HEL-0551,E18,P2,Loop tiling pass,in_review,done,2026-12-07 15:41
+HEL-0553,E18,P2,Loop tiling pass,todo,in_progress,2026-12-10 11:26
+HEL-0552,E18,P1,Write-leveling checks,in_review,done,2026-12-11 11:54
+HEL-0553,E18,P2,Loop tiling pass,in_progress,in_review,2026-12-16 10:12
+HEL-0553,E18,P2,Loop tiling pass,in_review,done,2026-12-16 13:51
+HEL-0554,E18,P2,Auto-vectoriser tests,todo,in_progress,2026-12-16 15:17
+HEL-0555,E18,P1,Ecc error injection,todo,in_progress,2026-12-18 10:42
+HEL-0554,E18,P2,Auto-vectoriser tests,in_progress,in_review,2026-12-21 11:08
+HEL-0554,E18,P2,Auto-vectoriser tests,in_review,done,2026-12-23 09:18
+HEL-0556,E18,P2,Vector register allocation,todo,in_progress,2026-12-23 11:48
+HEL-0556,E18,P2,Vector register allocation,in_progress,in_review,2026-12-24 10:59
+HEL-0556,E18,P2,Vector register allocation,in_review,done,2026-12-28 10:33
+HEL-0557,E18,P2,Loop tiling pass,todo,in_progress,2026-12-28 14:10
+HEL-0557,E18,P2,Loop tiling pass,in_progress,in_review,2026-12-30 15:23
+HEL-0558,E19,P2,Instruction fusion,todo,in_progress,2026-07-01 10:09
+HEL-0558,E19,P2,Instruction fusion,in_progress,in_review,2026-07-06 10:19
+HEL-0558,E19,P2,Instruction fusion,in_review,done,2026-07-07 08:57
+HEL-0559,E19,P2,Vector register allocation,todo,in_progress,2026-07-08 09:35
+HEL-0559,E19,P2,Vector register allocation,in_progress,in_review,2026-07-08 13:23
+HEL-0559,E19,P2,Vector register allocation,in_review,done,2026-07-08 15:33
+HEL-0560,E19,P2,Scheduler cost model,todo,in_progress,2026-07-09 08:56
+HEL-0561,E19,P3,Thermal via layout,todo,in_progress,2026-07-10 11:15
+HEL-0560,E19,P2,Scheduler cost model,in_progress,in_review,2026-07-16 09:56
+HEL-0560,E19,P2,Scheduler cost model,in_review,done,2026-07-16 12:38
+HEL-0562,E19,P2,Vector register allocation,todo,in_progress,2026-07-20 09:49
+HEL-0562,E19,P2,Vector register allocation,in_progress,in_review,2026-07-20 12:21
+HEL-0561,E19,P3,Thermal via layout,in_progress,in_review,2026-07-20 14:03
+HEL-0562,E19,P2,Vector register allocation,in_review,done,2026-07-21 15:44
+HEL-0563,E19,P2,Instruction fusion,todo,in_progress,2026-07-22 13:07
+HEL-0563,E19,P2,Instruction fusion,in_progress,in_review,2026-07-24 10:05
+HEL-0561,E19,P3,Thermal via layout,in_review,done,2026-07-24 12:20
+HEL-0563,E19,P2,Instruction fusion,in_review,done,2026-07-27 12:22
+HEL-0564,E19,P2,Vector register allocation,todo,in_progress,2026-07-30 11:44
+HEL-0565,E19,P3,Thermal via layout,todo,in_progress,2026-07-31 13:21
+HEL-0564,E19,P2,Vector register allocation,in_progress,in_review,2026-07-31 15:00
+HEL-0564,E19,P2,Vector register allocation,in_review,done,2026-08-03 11:46
+HEL-0566,E19,P2,Loop tiling pass,todo,in_progress,2026-08-03 13:44
+HEL-0566,E19,P2,Loop tiling pass,in_progress,in_review,2026-08-04 12:31
+HEL-0566,E19,P2,Loop tiling pass,in_review,done,2026-08-05 10:53
+HEL-0567,E19,P2,Vector register allocation,todo,in_progress,2026-08-05 14:24
+HEL-0567,E19,P2,Vector register allocation,in_progress,in_review,2026-08-10 11:13
+HEL-0567,E19,P2,Vector register allocation,in_review,done,2026-08-10 14:06
+HEL-0568,E19,P2,Instruction fusion,todo,in_progress,2026-08-11 09:05
+HEL-0565,E19,P3,Thermal via layout,in_progress,in_review,2026-08-11 15:29
+HEL-0568,E19,P2,Instruction fusion,in_progress,in_review,2026-08-12 09:18
+HEL-0568,E19,P2,Instruction fusion,in_review,done,2026-08-13 09:30
+HEL-0569,E19,P2,Vector register allocation,todo,in_progress,2026-08-13 14:16
+HEL-0569,E19,P2,Vector register allocation,in_progress,in_review,2026-08-14 08:43
+HEL-0569,E19,P2,Vector register allocation,in_review,done,2026-08-14 11:44
+HEL-0570,E19,P2,Auto-vectoriser tests,todo,in_progress,2026-08-31 12:02
+HEL-0570,E19,P2,Auto-vectoriser tests,in_progress,in_review,2026-09-01 11:45
+HEL-0570,E19,P2,Auto-vectoriser tests,in_review,done,2026-09-02 09:49
+HEL-0571,E19,P2,Loop tiling pass,todo,in_progress,2026-09-02 12:03
+HEL-0565,E19,P3,Thermal via layout,in_review,done,2026-09-03 11:40
+HEL-0571,E19,P2,Loop tiling pass,in_progress,in_review,2026-09-08 13:17
+HEL-0572,E19,P3,Hotspot measurement,todo,in_progress,2026-09-09 11:23
+HEL-0571,E19,P2,Loop tiling pass,in_review,done,2026-09-09 15:19
+HEL-0573,E19,P2,Vector register allocation,todo,in_progress,2026-09-15 10:01
+HEL-0572,E19,P3,Hotspot measurement,in_progress,in_review,2026-09-15 11:27
+HEL-0573,E19,P2,Vector register allocation,in_progress,in_review,2026-09-16 08:38
+HEL-0573,E19,P2,Vector register allocation,in_review,done,2026-09-16 14:50
+HEL-0574,E19,P2,Vector register allocation,todo,in_progress,2026-09-18 08:50
+HEL-0574,E19,P2,Vector register allocation,in_progress,in_review,2026-09-21 11:37
+HEL-0574,E19,P2,Vector register allocation,in_review,done,2026-09-22 10:07
+HEL-0575,E19,P2,Loop tiling pass,todo,in_progress,2026-09-22 12:23
+HEL-0575,E19,P2,Loop tiling pass,in_progress,in_review,2026-09-23 08:41
+HEL-0575,E19,P2,Loop tiling pass,in_review,done,2026-09-24 13:40
+HEL-0576,E19,P2,Instruction fusion,todo,in_progress,2026-09-24 14:47
+HEL-0576,E19,P2,Instruction fusion,in_progress,in_review,2026-09-25 10:46
+HEL-0576,E19,P2,Instruction fusion,in_review,done,2026-09-29 09:15
+HEL-0577,E19,P2,Loop tiling pass,todo,in_progress,2026-09-29 12:33
+HEL-0577,E19,P2,Loop tiling pass,in_progress,in_review,2026-09-29 14:54
+HEL-0577,E19,P2,Loop tiling pass,in_review,done,2026-09-30 14:36
+HEL-0578,E19,P2,Vector register allocation,todo,in_progress,2026-10-01 15:19
+HEL-0578,E19,P2,Vector register allocation,in_progress,in_review,2026-10-02 08:55
+HEL-0578,E19,P2,Vector register allocation,in_review,done,2026-10-02 15:09
+HEL-0579,E19,P2,Scheduler cost model,todo,in_progress,2026-10-13 11:35
+HEL-0579,E19,P2,Scheduler cost model,in_progress,in_review,2026-10-16 08:42
+HEL-0579,E19,P2,Scheduler cost model,in_review,done,2026-10-20 11:24
+HEL-0580,E19,P2,Auto-vectoriser tests,todo,in_progress,2026-10-20 13:15
+HEL-0580,E19,P2,Auto-vectoriser tests,in_progress,in_review,2026-10-21 11:22
+HEL-0580,E19,P2,Auto-vectoriser tests,in_review,done,2026-10-22 10:35
+HEL-0581,E19,P2,Scheduler cost model,todo,in_progress,2026-10-23 10:09
+HEL-0581,E19,P2,Scheduler cost model,in_progress,in_review,2026-10-23 12:12
+HEL-0581,E19,P2,Scheduler cost model,in_review,done,2026-10-26 09:31
+HEL-0582,E19,P2,Vector register allocation,todo,in_progress,2026-10-26 11:20
+HEL-0572,E19,P3,Hotspot measurement,in_review,done,2026-10-27 10:04
+HEL-0582,E19,P2,Vector register allocation,in_progress,in_review,2026-11-03 14:37
+HEL-0582,E19,P2,Vector register allocation,in_review,done,2026-11-03 15:06
+HEL-0583,E19,P2,Simd intrinsics lowering,todo,in_progress,2026-11-04 11:40
+HEL-0583,E19,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-05 15:10
+HEL-0583,E19,P2,Simd intrinsics lowering,in_review,done,2026-11-09 14:23
+HEL-0584,E19,P2,Scheduler cost model,todo,in_progress,2026-11-11 15:49
+HEL-0584,E19,P2,Scheduler cost model,in_progress,in_review,2026-11-12 08:19
+HEL-0584,E19,P2,Scheduler cost model,in_review,done,2026-11-12 11:35
+HEL-0585,E19,P2,Simd intrinsics lowering,todo,in_progress,2026-11-17 11:34
+HEL-0585,E19,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-18 13:46
+HEL-0585,E19,P2,Simd intrinsics lowering,in_review,done,2026-11-19 11:48
+HEL-0586,E19,P2,Scheduler cost model,todo,in_progress,2026-11-20 12:03
+HEL-0586,E19,P2,Scheduler cost model,in_progress,in_review,2026-11-23 11:53
+HEL-0586,E19,P2,Scheduler cost model,in_review,done,2026-11-24 10:19
+HEL-0587,E19,P2,Loop tiling pass,todo,in_progress,2026-11-25 12:08
+HEL-0587,E19,P2,Loop tiling pass,in_progress,in_review,2026-11-26 09:16
+HEL-0587,E19,P2,Loop tiling pass,in_review,done,2026-11-26 14:32
+HEL-0588,E19,P3,Thermal via layout,todo,in_progress,2026-12-01 10:56
+HEL-0589,E19,P2,Scheduler cost model,todo,in_progress,2026-12-01 13:05
+HEL-0589,E19,P2,Scheduler cost model,in_progress,in_review,2026-12-03 09:33
+HEL-0589,E19,P2,Scheduler cost model,in_review,done,2026-12-03 13:13
+HEL-0590,E19,P2,Scheduler cost model,todo,in_progress,2026-12-04 10:51
+HEL-0590,E19,P2,Scheduler cost model,in_progress,in_review,2026-12-04 15:11
+HEL-0590,E19,P2,Scheduler cost model,in_review,done,2026-12-07 14:41
+HEL-0591,E19,P2,Loop tiling pass,todo,in_progress,2026-12-08 08:41
+HEL-0591,E19,P2,Loop tiling pass,in_progress,in_review,2026-12-08 10:40
+HEL-0591,E19,P2,Loop tiling pass,in_review,done,2026-12-08 14:23
+HEL-0592,E19,P2,Vector register allocation,todo,in_progress,2026-12-09 13:24
+HEL-0592,E19,P2,Vector register allocation,in_progress,in_review,2026-12-09 15:35
+HEL-0592,E19,P2,Vector register allocation,in_review,done,2026-12-10 09:07
+HEL-0588,E19,P3,Thermal via layout,in_progress,in_review,2026-12-10 10:19
+HEL-0593,E19,P2,Simd intrinsics lowering,todo,in_progress,2026-12-10 13:10
+HEL-0593,E19,P2,Simd intrinsics lowering,in_progress,in_review,2026-12-11 11:43
+HEL-0588,E19,P3,Thermal via layout,in_review,done,2026-12-11 15:03
+HEL-0593,E19,P2,Simd intrinsics lowering,in_review,done,2026-12-15 13:18
+HEL-0594,E19,P3,Interposer stress model,todo,in_progress,2026-12-16 11:45
+HEL-0595,E19,P2,Scheduler cost model,todo,in_progress,2026-12-17 14:48
+HEL-0595,E19,P2,Scheduler cost model,in_progress,in_review,2026-12-18 13:19
+HEL-0595,E19,P2,Scheduler cost model,in_review,done,2026-12-21 12:03
+HEL-0596,E19,P2,Instruction fusion,todo,in_progress,2026-12-22 09:05
+HEL-0594,E19,P3,Interposer stress model,in_progress,in_review,2026-12-24 14:46
+HEL-0596,E19,P2,Instruction fusion,in_progress,in_review,2026-12-28 09:38
+HEL-0594,E19,P3,Interposer stress model,in_review,done,2026-12-29 08:41
+HEL-0596,E19,P2,Instruction fusion,in_review,done,2026-12-30 11:49
+HEL-0597,E19,P3,Thermal via layout,todo,in_progress,2026-12-31 11:45
+HEL-0598,E19,P2,Instruction fusion,todo,in_progress,2026-12-31 15:28
+HEL-0599,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-07-01 12:17
+HEL-0599,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-07-02 08:59
+HEL-0600,E20,P1,Memory controller assertions,todo,in_progress,2026-07-03 16:08
+HEL-0599,E20,P2,Auto-vectoriser tests,in_review,done,2026-07-07 12:47
+HEL-0601,E20,P2,Loop tiling pass,todo,in_progress,2026-07-08 11:49
+HEL-0601,E20,P2,Loop tiling pass,in_progress,in_review,2026-07-09 16:12
+HEL-0601,E20,P2,Loop tiling pass,in_review,done,2026-07-10 10:24
+HEL-0602,E20,P2,Scheduler cost model,todo,in_progress,2026-07-10 15:06
+HEL-0602,E20,P2,Scheduler cost model,in_progress,in_review,2026-07-13 09:29
+HEL-0602,E20,P2,Scheduler cost model,in_review,done,2026-07-13 12:29
+HEL-0603,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-07-14 12:30
+HEL-0603,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-07-14 17:05
+HEL-0603,E20,P2,Auto-vectoriser tests,in_review,done,2026-07-16 10:46
+HEL-0604,E20,P2,Vector register allocation,todo,in_progress,2026-07-16 11:40
+HEL-0604,E20,P2,Vector register allocation,in_progress,in_review,2026-07-17 11:32
+HEL-0604,E20,P2,Vector register allocation,in_review,done,2026-07-17 16:01
+HEL-0605,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-07-20 11:58
+HEL-0605,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-07-20 16:20
+HEL-0605,E20,P2,Auto-vectoriser tests,in_review,done,2026-07-21 11:20
+HEL-0606,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-07-21 14:44
+HEL-0606,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-07-29 12:22
+HEL-0606,E20,P2,Auto-vectoriser tests,in_review,done,2026-07-30 13:42
+HEL-0607,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-07-30 15:29
+HEL-0600,E20,P1,Memory controller assertions,in_progress,in_review,2026-08-06 10:29
+HEL-0607,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-08-06 15:03
+HEL-0607,E20,P2,Auto-vectoriser tests,in_review,done,2026-08-07 09:44
+HEL-0608,E20,P2,Scheduler cost model,todo,in_progress,2026-08-07 10:37
+HEL-0608,E20,P2,Scheduler cost model,in_progress,in_review,2026-08-10 11:36
+HEL-0600,E20,P1,Memory controller assertions,in_review,done,2026-08-12 16:02
+HEL-0608,E20,P2,Scheduler cost model,in_review,done,2026-08-13 10:27
+HEL-0609,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-08-13 16:10
+HEL-0609,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-08-18 11:14
+HEL-0610,E20,P1,Write-leveling checks,todo,in_progress,2026-08-20 13:14
+HEL-0609,E20,P2,Auto-vectoriser tests,in_review,done,2026-08-21 12:00
+HEL-0611,E20,P2,Vector register allocation,todo,in_progress,2026-08-25 09:28
+HEL-0611,E20,P2,Vector register allocation,in_progress,in_review,2026-08-26 11:49
+HEL-0611,E20,P2,Vector register allocation,in_review,done,2026-08-26 13:26
+HEL-0612,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-08-28 09:34
+HEL-0612,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-08-28 10:51
+HEL-0610,E20,P1,Write-leveling checks,in_progress,in_review,2026-08-28 13:50
+HEL-0612,E20,P2,Auto-vectoriser tests,in_review,done,2026-08-31 10:22
+HEL-0613,E20,P2,Simd intrinsics lowering,todo,in_progress,2026-09-01 13:24
+HEL-0613,E20,P2,Simd intrinsics lowering,in_progress,in_review,2026-09-02 14:24
+HEL-0613,E20,P2,Simd intrinsics lowering,in_review,done,2026-09-03 10:07
+HEL-0614,E20,P2,Loop tiling pass,todo,in_progress,2026-09-03 11:51
+HEL-0614,E20,P2,Loop tiling pass,in_progress,in_review,2026-09-03 14:50
+HEL-0614,E20,P2,Loop tiling pass,in_review,done,2026-09-03 16:43
+HEL-0615,E20,P2,Loop tiling pass,todo,in_progress,2026-09-04 08:51
+HEL-0615,E20,P2,Loop tiling pass,in_progress,in_review,2026-09-04 13:37
+HEL-0615,E20,P2,Loop tiling pass,in_review,done,2026-09-04 16:07
+HEL-0616,E20,P2,Loop tiling pass,todo,in_progress,2026-09-07 10:45
+HEL-0616,E20,P2,Loop tiling pass,in_progress,in_review,2026-09-08 09:59
+HEL-0616,E20,P2,Loop tiling pass,in_review,done,2026-09-08 14:51
+HEL-0617,E20,P2,Loop tiling pass,todo,in_progress,2026-09-08 16:04
+HEL-0610,E20,P1,Write-leveling checks,in_review,done,2026-09-10 12:29
+HEL-0618,E20,P1,Memory controller assertions,todo,in_progress,2026-09-10 14:21
+HEL-0617,E20,P2,Loop tiling pass,in_progress,in_review,2026-09-10 16:08
+HEL-0618,E20,P1,Memory controller assertions,in_progress,in_review,2026-09-11 11:12
+HEL-0617,E20,P2,Loop tiling pass,in_review,done,2026-09-15 10:22
+HEL-0619,E20,P2,Scheduler cost model,todo,in_progress,2026-09-15 16:29
+HEL-0619,E20,P2,Scheduler cost model,in_progress,in_review,2026-09-17 11:52
+HEL-0619,E20,P2,Scheduler cost model,in_review,done,2026-09-21 14:54
+HEL-0620,E20,P2,Scheduler cost model,todo,in_progress,2026-09-22 15:35
+HEL-0618,E20,P1,Memory controller assertions,in_review,done,2026-09-23 09:57
+HEL-0620,E20,P2,Scheduler cost model,in_progress,in_review,2026-09-23 12:30
+HEL-0620,E20,P2,Scheduler cost model,in_review,done,2026-09-24 16:48
+HEL-0621,E20,P2,Scheduler cost model,todo,in_progress,2026-09-25 12:58
+HEL-0622,E20,P1,Refresh timing coverage,todo,in_progress,2026-09-28 09:09
+HEL-0621,E20,P2,Scheduler cost model,in_progress,in_review,2026-09-29 14:43
+HEL-0621,E20,P2,Scheduler cost model,in_review,done,2026-09-30 09:31
+HEL-0623,E20,P2,Loop tiling pass,todo,in_progress,2026-09-30 13:31
+HEL-0623,E20,P2,Loop tiling pass,in_progress,in_review,2026-10-02 13:04
+HEL-0623,E20,P2,Loop tiling pass,in_review,done,2026-10-05 15:35
+HEL-0624,E20,P2,Loop tiling pass,todo,in_progress,2026-10-07 08:54
+HEL-0624,E20,P2,Loop tiling pass,in_progress,in_review,2026-10-12 09:22
+HEL-0622,E20,P1,Refresh timing coverage,in_progress,in_review,2026-10-12 14:32
+HEL-0624,E20,P2,Loop tiling pass,in_review,done,2026-10-12 16:26
+HEL-0625,E20,P2,Instruction fusion,todo,in_progress,2026-10-13 10:55
+HEL-0625,E20,P2,Instruction fusion,in_progress,in_review,2026-10-14 11:15
+HEL-0625,E20,P2,Instruction fusion,in_review,done,2026-10-15 09:50
+HEL-0626,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-10-15 13:06
+HEL-0626,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-10-15 16:38
+HEL-0626,E20,P2,Auto-vectoriser tests,in_review,done,2026-10-16 11:43
+HEL-0627,E20,P2,Vector register allocation,todo,in_progress,2026-10-20 13:07
+HEL-0627,E20,P2,Vector register allocation,in_progress,in_review,2026-10-20 16:05
+HEL-0627,E20,P2,Vector register allocation,in_review,done,2026-10-21 13:23
+HEL-0628,E20,P2,Scheduler cost model,todo,in_progress,2026-10-21 16:49
+HEL-0628,E20,P2,Scheduler cost model,in_progress,in_review,2026-10-22 09:35
+HEL-0628,E20,P2,Scheduler cost model,in_review,done,2026-10-22 10:52
+HEL-0622,E20,P1,Refresh timing coverage,in_review,done,2026-10-23 14:41
+HEL-0629,E20,P1,Write-leveling checks,todo,in_progress,2026-10-23 15:29
+HEL-0630,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-10-28 14:34
+HEL-0629,E20,P1,Write-leveling checks,in_progress,in_review,2026-11-03 13:12
+HEL-0629,E20,P1,Write-leveling checks,in_review,done,2026-11-03 15:57
+HEL-0630,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-11-04 11:54
+HEL-0630,E20,P2,Auto-vectoriser tests,in_review,done,2026-11-05 14:55
+HEL-0631,E20,P2,Simd intrinsics lowering,todo,in_progress,2026-11-09 12:50
+HEL-0631,E20,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-10 15:47
+HEL-0631,E20,P2,Simd intrinsics lowering,in_review,done,2026-11-11 09:21
+HEL-0632,E20,P2,Simd intrinsics lowering,todo,in_progress,2026-11-11 15:23
+HEL-0632,E20,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-12 13:20
+HEL-0632,E20,P2,Simd intrinsics lowering,in_review,done,2026-11-13 10:52
+HEL-0633,E20,P2,Vector register allocation,todo,in_progress,2026-11-16 11:02
+HEL-0634,E20,P1,Memory controller assertions,todo,in_progress,2026-11-16 16:46
+HEL-0633,E20,P2,Vector register allocation,in_progress,in_review,2026-11-17 11:37
+HEL-0633,E20,P2,Vector register allocation,in_review,done,2026-11-17 13:37
+HEL-0635,E20,P2,Simd intrinsics lowering,todo,in_progress,2026-11-17 15:45
+HEL-0635,E20,P2,Simd intrinsics lowering,in_progress,in_review,2026-11-20 11:26
+HEL-0635,E20,P2,Simd intrinsics lowering,in_review,done,2026-11-20 13:19
+HEL-0636,E20,P2,Instruction fusion,todo,in_progress,2026-11-20 15:20
+HEL-0636,E20,P2,Instruction fusion,in_progress,in_review,2026-11-23 10:10
+HEL-0636,E20,P2,Instruction fusion,in_review,done,2026-11-23 11:51
+HEL-0634,E20,P1,Memory controller assertions,in_progress,in_review,2026-11-24 10:32
+HEL-0637,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-11-24 15:32
+HEL-0637,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-11-25 14:12
+HEL-0637,E20,P2,Auto-vectoriser tests,in_review,done,2026-11-26 14:35
+HEL-0638,E20,P2,Vector register allocation,todo,in_progress,2026-11-30 11:09
+HEL-0638,E20,P2,Vector register allocation,in_progress,in_review,2026-12-01 11:15
+HEL-0634,E20,P1,Memory controller assertions,in_review,done,2026-12-02 09:17
+HEL-0638,E20,P2,Vector register allocation,in_review,done,2026-12-02 14:25
+HEL-0639,E20,P2,Auto-vectoriser tests,todo,in_progress,2026-12-04 14:35
+HEL-0639,E20,P2,Auto-vectoriser tests,in_progress,in_review,2026-12-04 15:51
+HEL-0639,E20,P2,Auto-vectoriser tests,in_review,done,2026-12-08 10:23
+HEL-0640,E20,P2,Loop tiling pass,todo,in_progress,2026-12-11 09:36
+HEL-0641,E20,P1,Ecc error injection,todo,in_progress,2026-12-14 12:01
+HEL-0640,E20,P2,Loop tiling pass,in_progress,in_review,2026-12-15 12:23
+HEL-0640,E20,P2,Loop tiling pass,in_review,done,2026-12-15 13:46
+HEL-0642,E20,P2,Loop tiling pass,todo,in_progress,2026-12-17 15:54
+HEL-0641,E20,P1,Ecc error injection,in_progress,in_review,2026-12-17 16:35
+HEL-0641,E20,P1,Ecc error injection,in_review,done,2026-12-21 10:40
+HEL-0642,E20,P2,Loop tiling pass,in_progress,in_review,2026-12-21 14:28
+HEL-0642,E20,P2,Loop tiling pass,in_review,done,2026-12-22 15:53
+HEL-0643,E20,P2,Vector register allocation,todo,in_progress,2026-12-24 09:46
+HEL-0644,E21,P3,Thermal via layout,todo,in_progress,2026-07-02 11:00
+HEL-0644,E21,P3,Thermal via layout,in_progress,in_review,2026-07-03 09:57
+HEL-0644,E21,P3,Thermal via layout,in_review,done,2026-07-08 16:09
+HEL-0645,E21,P3,Thermal via layout,todo,in_progress,2026-07-09 10:33
+HEL-0645,E21,P3,Thermal via layout,in_progress,in_review,2026-07-09 16:45
+HEL-0646,E21,P1,Refresh timing coverage,todo,in_progress,2026-07-10 10:57
+HEL-0645,E21,P3,Thermal via layout,in_review,done,2026-07-10 16:58
+HEL-0647,E21,P3,Hotspot measurement,todo,in_progress,2026-07-13 11:07
+HEL-0647,E21,P3,Hotspot measurement,in_progress,in_review,2026-07-13 14:22
+HEL-0647,E21,P3,Hotspot measurement,in_review,done,2026-07-14 15:29
+HEL-0648,E21,P3,Heat spreader options,todo,in_progress,2026-07-15 11:18
+HEL-0648,E21,P3,Heat spreader options,in_progress,in_review,2026-07-16 14:21
+HEL-0648,E21,P3,Heat spreader options,in_review,done,2026-07-17 13:55
+HEL-0649,E21,P3,Warpage simulation,todo,in_progress,2026-07-21 15:25
+HEL-0649,E21,P3,Warpage simulation,in_progress,in_review,2026-07-23 10:16
+HEL-0649,E21,P3,Warpage simulation,in_review,done,2026-07-23 15:08
+HEL-0646,E21,P1,Refresh timing coverage,in_progress,in_review,2026-07-27 16:59
+HEL-0650,E21,P3,Die-attach thermal model,todo,in_progress,2026-07-28 13:07
+HEL-0650,E21,P3,Die-attach thermal model,in_progress,in_review,2026-07-29 09:50
+HEL-0646,E21,P1,Refresh timing coverage,in_review,done,2026-07-29 13:14
+HEL-0650,E21,P3,Die-attach thermal model,in_review,done,2026-07-29 14:00
+HEL-0651,E21,P1,Write-leveling checks,todo,in_progress,2026-07-31 10:42
+HEL-0651,E21,P1,Write-leveling checks,in_progress,in_review,2026-07-31 14:25
+HEL-0652,E21,P3,Heat spreader options,todo,in_progress,2026-08-03 09:44
+HEL-0652,E21,P3,Heat spreader options,in_progress,in_review,2026-08-03 13:43
+HEL-0652,E21,P3,Heat spreader options,in_review,done,2026-08-04 13:21
+HEL-0653,E21,P3,Die-attach thermal model,todo,in_progress,2026-08-05 16:27
+HEL-0653,E21,P3,Die-attach thermal model,in_progress,in_review,2026-08-06 10:03
+HEL-0651,E21,P1,Write-leveling checks,in_review,done,2026-08-06 15:48
+HEL-0653,E21,P3,Die-attach thermal model,in_review,done,2026-08-07 10:14
+HEL-0654,E21,P3,Thermal via layout,todo,in_progress,2026-08-07 16:02
+HEL-0655,E21,P1,Ddr phy training sequence,todo,in_progress,2026-08-10 13:41
+HEL-0654,E21,P3,Thermal via layout,in_progress,in_review,2026-08-12 11:20
+HEL-0655,E21,P1,Ddr phy training sequence,in_progress,in_review,2026-08-13 11:03
+HEL-0654,E21,P3,Thermal via layout,in_review,done,2026-08-13 16:41
+HEL-0656,E21,P3,Warpage simulation,todo,in_progress,2026-08-14 11:33
+HEL-0656,E21,P3,Warpage simulation,in_progress,in_review,2026-08-14 15:47
+HEL-0656,E21,P3,Warpage simulation,in_review,done,2026-09-07 11:46
+HEL-0657,E21,P3,Thermal via layout,todo,in_progress,2026-09-09 17:02
+HEL-0657,E21,P3,Thermal via layout,in_progress,in_review,2026-09-10 11:41
+HEL-0657,E21,P3,Thermal via layout,in_review,done,2026-09-10 16:28
+HEL-0658,E21,P3,Heat spreader options,todo,in_progress,2026-09-11 13:37
+HEL-0658,E21,P3,Heat spreader options,in_progress,in_review,2026-09-14 11:23
+HEL-0655,E21,P1,Ddr phy training sequence,in_review,done,2026-09-16 09:42
+HEL-0658,E21,P3,Heat spreader options,in_review,done,2026-09-16 11:17
+HEL-0659,E21,P3,Die-attach thermal model,todo,in_progress,2026-09-17 12:22
+HEL-0659,E21,P3,Die-attach thermal model,in_progress,in_review,2026-09-17 14:26
+HEL-0659,E21,P3,Die-attach thermal model,in_review,done,2026-09-18 13:51
+HEL-0660,E21,P1,Write-leveling checks,todo,in_progress,2026-09-21 14:58
+HEL-0661,E21,P3,Heat spreader options,todo,in_progress,2026-09-22 09:52
+HEL-0661,E21,P3,Heat spreader options,in_progress,in_review,2026-09-23 14:51
+HEL-0661,E21,P3,Heat spreader options,in_review,done,2026-09-23 16:13
+HEL-0662,E21,P3,Heat spreader options,todo,in_progress,2026-09-24 09:41
+HEL-0662,E21,P3,Heat spreader options,in_progress,in_review,2026-09-24 11:36
+HEL-0662,E21,P3,Heat spreader options,in_review,done,2026-09-24 16:01
+HEL-0663,E21,P3,Interposer stress model,todo,in_progress,2026-09-25 10:25
+HEL-0663,E21,P3,Interposer stress model,in_progress,in_review,2026-09-28 10:20
+HEL-0663,E21,P3,Interposer stress model,in_review,done,2026-09-28 14:47
+HEL-0660,E21,P1,Write-leveling checks,in_progress,in_review,2026-09-29 13:15
+HEL-0660,E21,P1,Write-leveling checks,in_review,done,2026-09-29 16:33
+HEL-0664,E21,P3,Heat spreader options,todo,in_progress,2026-10-01 16:28
+HEL-0665,E21,P1,Refresh timing coverage,todo,in_progress,2026-10-02 11:24
+HEL-0664,E21,P3,Heat spreader options,in_progress,in_review,2026-10-06 11:50
+HEL-0664,E21,P3,Heat spreader options,in_review,done,2026-10-06 14:42
+HEL-0666,E21,P3,Hotspot measurement,todo,in_progress,2026-10-06 17:07
+HEL-0666,E21,P3,Hotspot measurement,in_progress,in_review,2026-10-07 16:15
+HEL-0665,E21,P1,Refresh timing coverage,in_progress,in_review,2026-10-08 12:38
+HEL-0665,E21,P1,Refresh timing coverage,in_review,done,2026-10-08 14:00
+HEL-0666,E21,P3,Hotspot measurement,in_review,done,2026-10-08 15:56
+HEL-0667,E21,P3,Hotspot measurement,todo,in_progress,2026-10-15 15:36
+HEL-0668,E21,P1,Ecc error injection,todo,in_progress,2026-10-16 13:14
+HEL-0667,E21,P3,Hotspot measurement,in_progress,in_review,2026-10-20 10:43
+HEL-0667,E21,P3,Hotspot measurement,in_review,done,2026-10-20 16:43
+HEL-0669,E21,P3,Interposer stress model,todo,in_progress,2026-10-21 12:32
+HEL-0669,E21,P3,Interposer stress model,in_progress,in_review,2026-10-21 14:40
+HEL-0669,E21,P3,Interposer stress model,in_review,done,2026-10-22 10:31
+HEL-0670,E21,P3,Hotspot measurement,todo,in_progress,2026-10-22 13:31
+HEL-0670,E21,P3,Hotspot measurement,in_progress,in_review,2026-10-22 16:15
+HEL-0670,E21,P3,Hotspot measurement,in_review,done,2026-10-26 13:57
+HEL-0668,E21,P1,Ecc error injection,in_progress,in_review,2026-10-27 16:28
+HEL-0671,E21,P3,Interposer stress model,todo,in_progress,2026-10-28 17:36
+HEL-0671,E21,P3,Interposer stress model,in_progress,in_review,2026-10-29 11:00
+HEL-0671,E21,P3,Interposer stress model,in_review,done,2026-10-30 09:41
+HEL-0672,E21,P3,Interposer stress model,todo,in_progress,2026-10-30 16:52
+HEL-0672,E21,P3,Interposer stress model,in_progress,in_review,2026-11-03 11:19
+HEL-0672,E21,P3,Interposer stress model,in_review,done,2026-11-03 14:55
+HEL-0673,E21,P3,Thermal via layout,todo,in_progress,2026-11-04 10:36
+HEL-0668,E21,P1,Ecc error injection,in_review,done,2026-11-04 15:48
+HEL-0673,E21,P3,Thermal via layout,in_progress,in_review,2026-11-05 11:20
+HEL-0673,E21,P3,Thermal via layout,in_review,done,2026-11-05 14:55
+HEL-0674,E21,P1,Ecc error injection,todo,in_progress,2026-11-05 17:29
+HEL-0675,E21,P3,Warpage simulation,todo,in_progress,2026-11-06 14:05
+HEL-0675,E21,P3,Warpage simulation,in_progress,in_review,2026-11-09 16:36
+HEL-0675,E21,P3,Warpage simulation,in_review,done,2026-11-10 12:34
+HEL-0676,E21,P3,Thermal via layout,todo,in_progress,2026-11-12 15:36
+HEL-0676,E21,P3,Thermal via layout,in_progress,in_review,2026-11-12 16:41
+HEL-0676,E21,P3,Thermal via layout,in_review,done,2026-11-13 16:51
+HEL-0677,E21,P3,Thermal via layout,todo,in_progress,2026-11-16 11:12
+HEL-0677,E21,P3,Thermal via layout,in_progress,in_review,2026-11-17 11:48
+HEL-0674,E21,P1,Ecc error injection,in_progress,in_review,2026-11-18 11:53
+HEL-0677,E21,P3,Thermal via layout,in_review,done,2026-11-18 17:09
+HEL-0678,E21,P3,Hotspot measurement,todo,in_progress,2026-11-19 12:31
+HEL-0678,E21,P3,Hotspot measurement,in_progress,in_review,2026-11-19 16:47
+HEL-0674,E21,P1,Ecc error injection,in_review,done,2026-11-20 11:08
+HEL-0678,E21,P3,Hotspot measurement,in_review,done,2026-11-20 14:16
+HEL-0679,E21,P3,Interposer stress model,todo,in_progress,2026-11-23 12:20
+HEL-0679,E21,P3,Interposer stress model,in_progress,in_review,2026-11-24 09:41
+HEL-0679,E21,P3,Interposer stress model,in_review,done,2026-11-24 12:24
+HEL-0680,E21,P3,Die-attach thermal model,todo,in_progress,2026-11-24 15:15
+HEL-0680,E21,P3,Die-attach thermal model,in_progress,in_review,2026-11-25 10:15
+HEL-0680,E21,P3,Die-attach thermal model,in_review,done,2026-11-25 14:33
+HEL-0681,E21,P3,Heat spreader options,todo,in_progress,2026-11-25 17:28
+HEL-0681,E21,P3,Heat spreader options,in_progress,in_review,2026-11-26 11:08
+HEL-0682,E21,P1,Ecc error injection,todo,in_progress,2026-11-26 16:06
+HEL-0681,E21,P3,Heat spreader options,in_review,done,2026-11-27 11:21
+HEL-0683,E21,P3,Thermal via layout,todo,in_progress,2026-12-02 10:09
+HEL-0682,E21,P1,Ecc error injection,in_progress,in_review,2026-12-02 13:33
+HEL-0683,E21,P3,Thermal via layout,in_progress,in_review,2026-12-09 15:11
+HEL-0683,E21,P3,Thermal via layout,in_review,done,2026-12-10 10:09
+HEL-0682,E21,P1,Ecc error injection,in_review,done,2026-12-11 10:46
+HEL-0684,E21,P3,Hotspot measurement,todo,in_progress,2026-12-14 13:07
+HEL-0684,E21,P3,Hotspot measurement,in_progress,in_review,2026-12-16 17:07
+HEL-0684,E21,P3,Hotspot measurement,in_review,done,2026-12-21 11:38
+HEL-0685,E21,P3,Warpage simulation,todo,in_progress,2026-12-21 15:16
+HEL-0685,E21,P3,Warpage simulation,in_progress,in_review,2026-12-24 11:32
+HEL-0685,E21,P3,Warpage simulation,in_review,done,2026-12-24 17:39
+HEL-0686,E21,P1,Read-leveling testbench,todo,in_progress,2026-12-29 13:15
+HEL-0687,E21,P3,Warpage simulation,todo,in_progress,2026-12-29 16:53
+HEL-0687,E21,P3,Warpage simulation,in_progress,in_review,2026-12-30 14:21
+HEL-0687,E21,P3,Warpage simulation,in_review,done,2026-12-31 10:19
+HEL-0688,E22,P3,Interposer stress model,todo,in_progress,2026-07-27 09:13
+HEL-0688,E22,P3,Interposer stress model,in_progress,in_review,2026-07-27 11:11
+HEL-0688,E22,P3,Interposer stress model,in_review,done,2026-07-29 08:45
+HEL-0689,E22,P3,Hotspot measurement,todo,in_progress,2026-07-29 10:47
+HEL-0689,E22,P3,Hotspot measurement,in_progress,in_review,2026-07-30 15:03
+HEL-0689,E22,P3,Hotspot measurement,in_review,done,2026-07-31 09:51
+HEL-0690,E22,P3,Warpage simulation,todo,in_progress,2026-07-31 13:59
+HEL-0690,E22,P3,Warpage simulation,in_progress,in_review,2026-08-03 14:51
+HEL-0690,E22,P3,Warpage simulation,in_review,done,2026-08-04 14:43
+HEL-0691,E22,P3,Interposer stress model,todo,in_progress,2026-08-05 09:44
+HEL-0691,E22,P3,Interposer stress model,in_progress,in_review,2026-08-06 09:09
+HEL-0691,E22,P3,Interposer stress model,in_review,done,2026-08-06 10:24
+HEL-0692,E22,P3,Interposer stress model,todo,in_progress,2026-08-07 10:03
+HEL-0692,E22,P3,Interposer stress model,in_progress,in_review,2026-08-07 12:42
+HEL-0693,E22,P1,Write-leveling checks,todo,in_progress,2026-08-10 15:09
+HEL-0692,E22,P3,Interposer stress model,in_review,done,2026-08-11 15:25
+HEL-0694,E22,P3,Thermal via layout,todo,in_progress,2026-08-13 11:07
+HEL-0694,E22,P3,Thermal via layout,in_progress,in_review,2026-08-13 13:18
+HEL-0694,E22,P3,Thermal via layout,in_review,done,2026-08-17 12:06
+HEL-0695,E22,P3,Interposer stress model,todo,in_progress,2026-08-18 09:25
+HEL-0695,E22,P3,Interposer stress model,in_progress,in_review,2026-08-19 09:28
+HEL-0695,E22,P3,Interposer stress model,in_review,done,2026-08-19 10:30
+HEL-0696,E22,P3,Hotspot measurement,todo,in_progress,2026-08-19 14:55
+HEL-0696,E22,P3,Hotspot measurement,in_progress,in_review,2026-08-20 15:00
+HEL-0696,E22,P3,Hotspot measurement,in_review,done,2026-08-24 13:09
+HEL-0697,E22,P3,Heat spreader options,todo,in_progress,2026-08-26 15:15
+HEL-0697,E22,P3,Heat spreader options,in_progress,in_review,2026-08-27 14:10
+HEL-0693,E22,P1,Write-leveling checks,in_progress,in_review,2026-08-31 09:34
+HEL-0697,E22,P3,Heat spreader options,in_review,done,2026-09-03 08:39
+HEL-0698,E22,P3,Heat spreader options,todo,in_progress,2026-09-03 13:03
+HEL-0698,E22,P3,Heat spreader options,in_progress,in_review,2026-09-04 08:43
+HEL-0698,E22,P3,Heat spreader options,in_review,done,2026-09-04 14:47
+HEL-0699,E22,P3,Hotspot measurement,todo,in_progress,2026-09-07 09:59
+HEL-0699,E22,P3,Hotspot measurement,in_progress,in_review,2026-09-10 09:11
+HEL-0699,E22,P3,Hotspot measurement,in_review,done,2026-09-11 11:40
+HEL-0700,E22,P3,Thermal via layout,todo,in_progress,2026-09-11 12:33
+HEL-0700,E22,P3,Thermal via layout,in_progress,in_review,2026-09-11 15:27
+HEL-0700,E22,P3,Thermal via layout,in_review,done,2026-09-15 10:18
+HEL-0701,E22,P3,Interposer stress model,todo,in_progress,2026-09-16 12:33
+HEL-0701,E22,P3,Interposer stress model,in_progress,in_review,2026-09-16 14:40
+HEL-0693,E22,P1,Write-leveling checks,in_review,done,2026-09-21 12:38
+HEL-0701,E22,P3,Interposer stress model,in_review,done,2026-09-22 14:52
+HEL-0702,E22,P1,Refresh timing coverage,todo,in_progress,2026-09-23 12:40
+HEL-0703,E22,P3,Interposer stress model,todo,in_progress,2026-09-24 09:25
+HEL-0703,E22,P3,Interposer stress model,in_progress,in_review,2026-09-24 14:50
+HEL-0703,E22,P3,Interposer stress model,in_review,done,2026-09-25 11:09
+HEL-0704,E22,P3,Warpage simulation,todo,in_progress,2026-09-28 11:43
+HEL-0704,E22,P3,Warpage simulation,in_progress,in_review,2026-09-28 14:05
+HEL-0704,E22,P3,Warpage simulation,in_review,done,2026-09-29 09:10
+HEL-0702,E22,P1,Refresh timing coverage,in_progress,in_review,2026-09-29 12:22
+HEL-0705,E22,P3,Interposer stress model,todo,in_progress,2026-09-30 14:45
+HEL-0705,E22,P3,Interposer stress model,in_progress,in_review,2026-10-02 13:48
+HEL-0705,E22,P3,Interposer stress model,in_review,done,2026-10-05 08:41
+HEL-0706,E22,P3,Thermal via layout,todo,in_progress,2026-10-06 08:17
+HEL-0706,E22,P3,Thermal via layout,in_progress,in_review,2026-10-06 14:42
+HEL-0706,E22,P3,Thermal via layout,in_review,done,2026-10-08 13:13
+HEL-0707,E22,P3,Warpage simulation,todo,in_progress,2026-10-09 10:02
+HEL-0707,E22,P3,Warpage simulation,in_progress,in_review,2026-10-09 13:38
+HEL-0707,E22,P3,Warpage simulation,in_review,done,2026-10-12 10:56
+HEL-0708,E22,P3,Hotspot measurement,todo,in_progress,2026-10-12 15:38
+HEL-0708,E22,P3,Hotspot measurement,in_progress,in_review,2026-10-22 13:10
+HEL-0708,E22,P3,Hotspot measurement,in_review,done,2026-10-23 14:05
+HEL-0709,E22,P3,Interposer stress model,todo,in_progress,2026-10-26 13:01
+HEL-0702,E22,P1,Refresh timing coverage,in_review,done,2026-10-28 11:31
+HEL-0709,E22,P3,Interposer stress model,in_progress,in_review,2026-11-02 10:09
+HEL-0710,E22,P1,Ddr phy training sequence,todo,in_progress,2026-11-03 12:59
+HEL-0709,E22,P3,Interposer stress model,in_review,done,2026-11-04 10:28
+HEL-0711,E22,P3,Heat spreader options,todo,in_progress,2026-11-04 12:54
+HEL-0711,E22,P3,Heat spreader options,in_progress,in_review,2026-11-04 15:37
+HEL-0711,E22,P3,Heat spreader options,in_review,done,2026-11-05 09:57
+HEL-0712,E22,P3,Hotspot measurement,todo,in_progress,2026-11-05 10:34
+HEL-0712,E22,P3,Hotspot measurement,in_progress,in_review,2026-11-06 10:20
+HEL-0712,E22,P3,Hotspot measurement,in_review,done,2026-11-06 12:46
+HEL-0713,E22,P3,Thermal via layout,todo,in_progress,2026-11-09 11:18
+HEL-0713,E22,P3,Thermal via layout,in_progress,in_review,2026-11-09 12:55
+HEL-0713,E22,P3,Thermal via layout,in_review,done,2026-11-10 09:23
+HEL-0714,E22,P3,Warpage simulation,todo,in_progress,2026-11-10 11:39
+HEL-0710,E22,P1,Ddr phy training sequence,in_progress,in_review,2026-11-11 08:28
+HEL-0714,E22,P3,Warpage simulation,in_progress,in_review,2026-11-11 11:37
+HEL-0714,E22,P3,Warpage simulation,in_review,done,2026-11-13 14:06
+HEL-0715,E22,P3,Heat spreader options,todo,in_progress,2026-11-17 09:36
+HEL-0715,E22,P3,Heat spreader options,in_progress,in_review,2026-11-17 15:20
+HEL-0715,E22,P3,Heat spreader options,in_review,done,2026-11-18 10:50
+HEL-0716,E22,P3,Interposer stress model,todo,in_progress,2026-11-18 12:16
+HEL-0710,E22,P1,Ddr phy training sequence,in_review,done,2026-11-18 15:09
+HEL-0716,E22,P3,Interposer stress model,in_progress,in_review,2026-11-19 10:55
+HEL-0716,E22,P3,Interposer stress model,in_review,done,2026-11-20 09:39
+HEL-0717,E22,P3,Interposer stress model,todo,in_progress,2026-11-20 14:23
+HEL-0717,E22,P3,Interposer stress model,in_progress,in_review,2026-11-24 14:33
+HEL-0717,E22,P3,Interposer stress model,in_review,done,2026-11-26 10:29
+HEL-0718,E22,P3,Heat spreader options,todo,in_progress,2026-11-27 13:52
+HEL-0718,E22,P3,Heat spreader options,in_progress,in_review,2026-11-30 15:40
+HEL-0718,E22,P3,Heat spreader options,in_review,done,2026-12-01 10:32
+HEL-0719,E22,P3,Hotspot measurement,todo,in_progress,2026-12-01 11:58
+HEL-0719,E22,P3,Hotspot measurement,in_progress,in_review,2026-12-02 11:52
+HEL-0719,E22,P3,Hotspot measurement,in_review,done,2026-12-02 15:23
+HEL-0720,E22,P3,Thermal via layout,todo,in_progress,2026-12-03 09:51
+HEL-0720,E22,P3,Thermal via layout,in_progress,in_review,2026-12-03 13:43
+HEL-0720,E22,P3,Thermal via layout,in_review,done,2026-12-07 14:26
+HEL-0721,E22,P3,Die-attach thermal model,todo,in_progress,2026-12-08 12:53
+HEL-0721,E22,P3,Die-attach thermal model,in_progress,in_review,2026-12-09 09:31
+HEL-0722,E22,P1,Ecc error injection,todo,in_progress,2026-12-11 10:29
+HEL-0721,E22,P3,Die-attach thermal model,in_review,done,2026-12-11 13:50
+HEL-0723,E22,P3,Hotspot measurement,todo,in_progress,2026-12-14 12:10
+HEL-0723,E22,P3,Hotspot measurement,in_progress,in_review,2026-12-21 09:32
+HEL-0723,E22,P3,Hotspot measurement,in_review,done,2026-12-21 13:45
+HEL-0724,E22,P3,Warpage simulation,todo,in_progress,2026-12-22 09:45
+HEL-0724,E22,P3,Warpage simulation,in_progress,in_review,2026-12-23 13:02
+HEL-0724,E22,P3,Warpage simulation,in_review,done,2026-12-23 14:43
+HEL-0725,E22,P3,Hotspot measurement,todo,in_progress,2026-12-24 11:51
+HEL-0725,E22,P3,Hotspot measurement,in_progress,in_review,2026-12-24 13:25
+HEL-0725,E22,P3,Hotspot measurement,in_review,done,2026-12-28 09:29
+HEL-0726,E22,P3,Die-attach thermal model,todo,in_progress,2026-12-28 11:24
+HEL-0726,E22,P3,Die-attach thermal model,in_progress,in_review,2026-12-29 10:34
+HEL-0726,E22,P3,Die-attach thermal model,in_review,done,2026-12-30 15:00
+HEL-0727,E22,P3,Warpage simulation,todo,in_progress,2026-12-31 08:56
+HEL-0728,E23,P3,Thermal via layout,todo,in_progress,2026-07-01 14:20
+HEL-0728,E23,P3,Thermal via layout,in_progress,in_review,2026-07-01 14:33
+HEL-0728,E23,P3,Thermal via layout,in_review,done,2026-07-02 13:19
+HEL-0729,E23,P3,Warpage simulation,todo,in_progress,2026-07-02 16:52
+HEL-0730,E23,P2,Scheduler cost model,todo,in_progress,2026-07-03 08:52
+HEL-0730,E23,P2,Scheduler cost model,in_progress,in_review,2026-07-03 11:01
+HEL-0729,E23,P3,Warpage simulation,in_progress,in_review,2026-07-03 12:31
+HEL-0729,E23,P3,Warpage simulation,in_review,done,2026-07-06 16:08
+HEL-0731,E23,P3,Warpage simulation,todo,in_progress,2026-07-07 11:45
+HEL-0731,E23,P3,Warpage simulation,in_progress,in_review,2026-07-08 11:07
+HEL-0731,E23,P3,Warpage simulation,in_review,done,2026-07-08 14:04
+HEL-0732,E23,P3,Interposer stress model,todo,in_progress,2026-07-09 13:11
+HEL-0730,E23,P2,Scheduler cost model,in_review,done,2026-07-13 10:24
+HEL-0732,E23,P3,Interposer stress model,in_progress,in_review,2026-07-13 15:35
+HEL-0732,E23,P3,Interposer stress model,in_review,done,2026-07-14 16:24
+HEL-0733,E23,P3,Die-attach thermal model,todo,in_progress,2026-07-15 15:57
+HEL-0733,E23,P3,Die-attach thermal model,in_progress,in_review,2026-07-16 14:17
+HEL-0733,E23,P3,Die-attach thermal model,in_review,done,2026-07-21 09:20
+HEL-0734,E23,P2,Scheduler cost model,todo,in_progress,2026-07-21 14:57
+HEL-0734,E23,P2,Scheduler cost model,in_progress,in_review,2026-07-21 16:37
+HEL-0735,E23,P3,Hotspot measurement,todo,in_progress,2026-07-24 08:57
+HEL-0735,E23,P3,Hotspot measurement,in_progress,in_review,2026-07-24 12:00
+HEL-0735,E23,P3,Hotspot measurement,in_review,done,2026-07-24 14:01
+HEL-0736,E23,P3,Hotspot measurement,todo,in_progress,2026-07-27 12:43
+HEL-0736,E23,P3,Hotspot measurement,in_progress,in_review,2026-07-28 09:18
+HEL-0736,E23,P3,Hotspot measurement,in_review,done,2026-07-28 12:15
+HEL-0737,E23,P3,Die-attach thermal model,todo,in_progress,2026-07-29 15:56
+HEL-0737,E23,P3,Die-attach thermal model,in_progress,in_review,2026-07-31 12:47
+HEL-0737,E23,P3,Die-attach thermal model,in_review,done,2026-07-31 15:16
+HEL-0734,E23,P2,Scheduler cost model,in_review,done,2026-08-03 10:51
+HEL-0738,E23,P3,Interposer stress model,todo,in_progress,2026-08-03 13:01
+HEL-0738,E23,P3,Interposer stress model,in_progress,in_review,2026-08-03 16:30
+HEL-0738,E23,P3,Interposer stress model,in_review,done,2026-08-05 09:17
+HEL-0739,E23,P3,Hotspot measurement,todo,in_progress,2026-08-05 16:37
+HEL-0739,E23,P3,Hotspot measurement,in_progress,in_review,2026-08-06 12:38
+HEL-0739,E23,P3,Hotspot measurement,in_review,done,2026-08-07 15:49
+HEL-0740,E23,P3,Interposer stress model,todo,in_progress,2026-08-14 09:54
+HEL-0740,E23,P3,Interposer stress model,in_progress,in_review,2026-08-14 15:22
+HEL-0740,E23,P3,Interposer stress model,in_review,done,2026-08-14 16:05
+HEL-0741,E23,P3,Interposer stress model,todo,in_progress,2026-08-17 16:35
+HEL-0741,E23,P3,Interposer stress model,in_progress,in_review,2026-08-18 11:06
+HEL-0741,E23,P3,Interposer stress model,in_review,done,2026-08-18 16:44
+HEL-0742,E23,P3,Heat spreader options,todo,in_progress,2026-08-19 10:23
+HEL-0742,E23,P3,Heat spreader options,in_progress,in_review,2026-08-19 14:56
+HEL-0743,E23,P2,Vector register allocation,todo,in_progress,2026-08-24 15:03
+HEL-0742,E23,P3,Heat spreader options,in_review,done,2026-08-25 09:12
+HEL-0744,E23,P3,Heat spreader options,todo,in_progress,2026-08-27 08:59
+HEL-0744,E23,P3,Heat spreader options,in_progress,in_review,2026-08-27 12:56
+HEL-0743,E23,P2,Vector register allocation,in_progress,in_review,2026-08-28 10:45
+HEL-0744,E23,P3,Heat spreader options,in_review,done,2026-08-28 13:59
+HEL-0745,E23,P3,Die-attach thermal model,todo,in_progress,2026-08-31 16:44
+HEL-0745,E23,P3,Die-attach thermal model,in_progress,in_review,2026-09-01 14:20
+HEL-0743,E23,P2,Vector register allocation,in_review,done,2026-09-02 15:57
+HEL-0745,E23,P3,Die-attach thermal model,in_review,done,2026-09-03 11:16
+HEL-0746,E23,P3,Warpage simulation,todo,in_progress,2026-09-03 14:36
+HEL-0747,E23,P2,Vector register allocation,todo,in_progress,2026-09-03 16:07
+HEL-0746,E23,P3,Warpage simulation,in_progress,in_review,2026-09-04 10:06
+HEL-0747,E23,P2,Vector register allocation,in_progress,in_review,2026-09-04 12:02
+HEL-0746,E23,P3,Warpage simulation,in_review,done,2026-09-04 13:14
+HEL-0748,E23,P3,Die-attach thermal model,todo,in_progress,2026-09-07 13:21
+HEL-0748,E23,P3,Die-attach thermal model,in_progress,in_review,2026-09-08 09:25
+HEL-0748,E23,P3,Die-attach thermal model,in_review,done,2026-09-08 14:12
+HEL-0749,E23,P3,Thermal via layout,todo,in_progress,2026-09-08 16:07
+HEL-0749,E23,P3,Thermal via layout,in_progress,in_review,2026-09-09 10:17
+HEL-0749,E23,P3,Thermal via layout,in_review,done,2026-09-11 09:17
+HEL-0750,E23,P3,Hotspot measurement,todo,in_progress,2026-09-16 09:35
+HEL-0750,E23,P3,Hotspot measurement,in_progress,in_review,2026-09-16 15:02
+HEL-0750,E23,P3,Hotspot measurement,in_review,done,2026-09-17 12:01
+HEL-0751,E23,P3,Warpage simulation,todo,in_progress,2026-09-17 14:40
+HEL-0751,E23,P3,Warpage simulation,in_progress,in_review,2026-09-18 11:33
+HEL-0751,E23,P3,Warpage simulation,in_review,done,2026-09-18 16:36
+HEL-0747,E23,P2,Vector register allocation,in_review,done,2026-09-21 09:04
+HEL-0752,E23,P2,Scheduler cost model,todo,in_progress,2026-09-21 14:11
+HEL-0753,E23,P3,Thermal via layout,todo,in_progress,2026-09-21 16:04
+HEL-0753,E23,P3,Thermal via layout,in_progress,in_review,2026-09-24 10:58
+HEL-0753,E23,P3,Thermal via layout,in_review,done,2026-09-28 12:56
+HEL-0754,E23,P3,Hotspot measurement,todo,in_progress,2026-09-29 08:57
+HEL-0754,E23,P3,Hotspot measurement,in_progress,in_review,2026-09-29 16:24
+HEL-0754,E23,P3,Hotspot measurement,in_review,done,2026-10-01 14:46
+HEL-0755,E23,P3,Interposer stress model,todo,in_progress,2026-10-02 16:44
+HEL-0755,E23,P3,Interposer stress model,in_progress,in_review,2026-10-06 08:59
+HEL-0755,E23,P3,Interposer stress model,in_review,done,2026-10-06 14:32
+HEL-0756,E23,P3,Die-attach thermal model,todo,in_progress,2026-10-06 16:29
+HEL-0756,E23,P3,Die-attach thermal model,in_progress,in_review,2026-10-07 09:21
+HEL-0756,E23,P3,Die-attach thermal model,in_review,done,2026-10-07 14:51
+HEL-0752,E23,P2,Scheduler cost model,in_progress,in_review,2026-10-08 09:28
+HEL-0752,E23,P2,Scheduler cost model,in_review,done,2026-10-09 09:12
+HEL-0757,E23,P3,Thermal via layout,todo,in_progress,2026-10-09 14:33
+HEL-0757,E23,P3,Thermal via layout,in_progress,in_review,2026-10-12 10:12
+HEL-0758,E23,P2,Auto-vectoriser tests,todo,in_progress,2026-10-12 13:43
+HEL-0757,E23,P3,Thermal via layout,in_review,done,2026-10-12 16:49
+HEL-0758,E23,P2,Auto-vectoriser tests,in_progress,in_review,2026-10-14 10:26
+HEL-0758,E23,P2,Auto-vectoriser tests,in_review,done,2026-10-14 11:45
+HEL-0759,E23,P3,Warpage simulation,todo,in_progress,2026-10-15 10:01
+HEL-0759,E23,P3,Warpage simulation,in_progress,in_review,2026-10-16 10:57
+HEL-0759,E23,P3,Warpage simulation,in_review,done,2026-10-19 12:08
+HEL-0760,E23,P3,Heat spreader options,todo,in_progress,2026-10-20 11:07
+HEL-0760,E23,P3,Heat spreader options,in_progress,in_review,2026-10-20 14:13
+HEL-0760,E23,P3,Heat spreader options,in_review,done,2026-10-21 11:21
+HEL-0761,E23,P3,Hotspot measurement,todo,in_progress,2026-10-21 11:53
+HEL-0761,E23,P3,Hotspot measurement,in_progress,in_review,2026-10-22 15:12
+HEL-0761,E23,P3,Hotspot measurement,in_review,done,2026-10-23 15:57
+HEL-0762,E23,P2,Instruction fusion,todo,in_progress,2026-10-26 10:45
+HEL-0763,E23,P3,Thermal via layout,todo,in_progress,2026-10-26 13:09
+HEL-0763,E23,P3,Thermal via layout,in_progress,in_review,2026-10-28 12:51
+HEL-0763,E23,P3,Thermal via layout,in_review,done,2026-10-28 15:24
+HEL-0764,E23,P3,Heat spreader options,todo,in_progress,2026-10-29 13:48
+HEL-0764,E23,P3,Heat spreader options,in_progress,in_review,2026-11-03 14:26
+HEL-0764,E23,P3,Heat spreader options,in_review,done,2026-11-05 09:42
+HEL-0765,E23,P3,Thermal via layout,todo,in_progress,2026-11-05 16:13
+HEL-0762,E23,P2,Instruction fusion,in_progress,in_review,2026-11-06 09:04
+HEL-0762,E23,P2,Instruction fusion,in_review,done,2026-11-06 15:51
+HEL-0765,E23,P3,Thermal via layout,in_progress,in_review,2026-11-10 09:16
+HEL-0766,E23,P2,Auto-vectoriser tests,todo,in_progress,2026-11-10 14:16
+HEL-0765,E23,P3,Thermal via layout,in_review,done,2026-11-10 15:11
+HEL-0767,E23,P3,Hotspot measurement,todo,in_progress,2026-11-11 10:08
+HEL-0767,E23,P3,Hotspot measurement,in_progress,in_review,2026-11-12 12:19
+HEL-0767,E23,P3,Hotspot measurement,in_review,done,2026-11-13 13:53
+HEL-0768,E23,P3,Heat spreader options,todo,in_progress,2026-11-17 16:43
+HEL-0768,E23,P3,Heat spreader options,in_progress,in_review,2026-11-18 14:43
+HEL-0768,E23,P3,Heat spreader options,in_review,done,2026-11-18 16:09
+HEL-0769,E23,P3,Hotspot measurement,todo,in_progress,2026-11-19 08:46
+HEL-0769,E23,P3,Hotspot measurement,in_progress,in_review,2026-11-19 12:03
+HEL-0769,E23,P3,Hotspot measurement,in_review,done,2026-11-20 14:40
+HEL-0770,E23,P3,Hotspot measurement,todo,in_progress,2026-11-23 16:13
+HEL-0770,E23,P3,Hotspot measurement,in_progress,in_review,2026-11-24 09:00
+HEL-0770,E23,P3,Hotspot measurement,in_review,done,2026-11-24 11:23
+HEL-0766,E23,P2,Auto-vectoriser tests,in_progress,in_review,2026-11-25 10:13
+HEL-0771,E23,P3,Thermal via layout,todo,in_progress,2026-11-25 11:24
+HEL-0771,E23,P3,Thermal via layout,in_progress,in_review,2026-11-27 11:39
+HEL-0771,E23,P3,Thermal via layout,in_review,done,2026-11-30 10:28
+HEL-0772,E23,P3,Heat spreader options,todo,in_progress,2026-11-30 13:51
+HEL-0772,E23,P3,Heat spreader options,in_progress,in_review,2026-12-01 10:41
+HEL-0766,E23,P2,Auto-vectoriser tests,in_review,done,2026-12-02 14:22
+HEL-0772,E23,P3,Heat spreader options,in_review,done,2026-12-03 16:15
+HEL-0773,E23,P3,Hotspot measurement,todo,in_progress,2026-12-04 16:49
+HEL-0773,E23,P3,Hotspot measurement,in_progress,in_review,2026-12-08 11:26
+HEL-0773,E23,P3,Hotspot measurement,in_review,done,2026-12-08 14:04
+HEL-0774,E23,P3,Thermal via layout,todo,in_progress,2026-12-08 17:09
+HEL-0774,E23,P3,Thermal via layout,in_progress,in_review,2026-12-09 10:28
+HEL-0774,E23,P3,Thermal via layout,in_review,done,2026-12-14 09:48
+HEL-0775,E23,P3,Hotspot measurement,todo,in_progress,2026-12-14 16:30
+HEL-0775,E23,P3,Hotspot measurement,in_progress,in_review,2026-12-15 16:26
+HEL-0775,E23,P3,Hotspot measurement,in_review,done,2026-12-16 16:07
+HEL-0776,E23,P3,Heat spreader options,todo,in_progress,2026-12-17 10:29
+HEL-0776,E23,P3,Heat spreader options,in_progress,in_review,2026-12-17 11:50
+HEL-0776,E23,P3,Heat spreader options,in_review,done,2026-12-18 10:05
+HEL-0777,E23,P3,Hotspot measurement,todo,in_progress,2026-12-18 12:37
+HEL-0778,E23,P2,Simd intrinsics lowering,todo,in_progress,2026-12-21 09:53
+HEL-0777,E23,P3,Hotspot measurement,in_progress,in_review,2026-12-21 12:54
+HEL-0777,E23,P3,Hotspot measurement,in_review,done,2026-12-23 12:11
+HEL-0779,E23,P3,Interposer stress model,todo,in_progress,2026-12-23 14:50
+HEL-0779,E23,P3,Interposer stress model,in_progress,in_review,2026-12-24 13:16
+HEL-0779,E23,P3,Interposer stress model,in_review,done,2026-12-24 16:54
+HEL-0780,E24,P3,Thermal via layout,todo,in_progress,2026-07-01 12:44
+HEL-0780,E24,P3,Thermal via layout,in_progress,in_review,2026-07-02 10:39
+HEL-0780,E24,P3,Thermal via layout,in_review,done,2026-07-03 15:53
+HEL-0781,E24,P3,Thermal via layout,todo,in_progress,2026-07-08 09:47
+HEL-0781,E24,P3,Thermal via layout,in_progress,in_review,2026-07-14 09:50
+HEL-0781,E24,P3,Thermal via layout,in_review,done,2026-07-20 11:00
+HEL-0782,E24,P3,Heat spreader options,todo,in_progress,2026-07-21 10:38
+HEL-0783,E24,P1,Read-leveling testbench,todo,in_progress,2026-07-22 14:42
+HEL-0783,E24,P1,Read-leveling testbench,in_progress,in_review,2026-07-24 12:27
+HEL-0782,E24,P3,Heat spreader options,in_progress,in_review,2026-07-27 14:43
+HEL-0782,E24,P3,Heat spreader options,in_review,done,2026-07-28 09:37
+HEL-0784,E24,P3,Thermal via layout,todo,in_progress,2026-07-28 15:33
+HEL-0784,E24,P3,Thermal via layout,in_progress,in_review,2026-07-29 13:41
+HEL-0783,E24,P1,Read-leveling testbench,in_review,done,2026-07-29 15:22
+HEL-0784,E24,P3,Thermal via layout,in_review,done,2026-07-31 11:26
+HEL-0785,E24,P3,Interposer stress model,todo,in_progress,2026-08-11 10:00
+HEL-0785,E24,P3,Interposer stress model,in_progress,in_review,2026-08-11 11:46
+HEL-0785,E24,P3,Interposer stress model,in_review,done,2026-08-12 10:40
+HEL-0786,E24,P3,Heat spreader options,todo,in_progress,2026-08-12 16:05
+HEL-0786,E24,P3,Heat spreader options,in_progress,in_review,2026-08-14 15:18
+HEL-0786,E24,P3,Heat spreader options,in_review,done,2026-08-18 10:46
+HEL-0787,E24,P3,Interposer stress model,todo,in_progress,2026-08-18 11:21
+HEL-0787,E24,P3,Interposer stress model,in_progress,in_review,2026-08-18 14:49
+HEL-0787,E24,P3,Interposer stress model,in_review,done,2026-08-19 14:49
+HEL-0788,E24,P3,Heat spreader options,todo,in_progress,2026-08-20 09:47
+HEL-0788,E24,P3,Heat spreader options,in_progress,in_review,2026-08-21 15:03
+HEL-0788,E24,P3,Heat spreader options,in_review,done,2026-08-24 11:48
+HEL-0789,E24,P1,Refresh timing coverage,todo,in_progress,2026-08-24 14:24
+HEL-0790,E24,P3,Interposer stress model,todo,in_progress,2026-08-25 14:59
+HEL-0790,E24,P3,Interposer stress model,in_progress,in_review,2026-08-27 11:47
+HEL-0790,E24,P3,Interposer stress model,in_review,done,2026-08-31 11:44
+HEL-0791,E24,P3,Thermal via layout,todo,in_progress,2026-08-31 15:45
+HEL-0791,E24,P3,Thermal via layout,in_progress,in_review,2026-09-01 10:53
+HEL-0791,E24,P3,Thermal via layout,in_review,done,2026-09-01 13:45
+HEL-0792,E24,P3,Die-attach thermal model,todo,in_progress,2026-09-03 10:50
+HEL-0792,E24,P3,Die-attach thermal model,in_progress,in_review,2026-09-03 14:03
+HEL-0792,E24,P3,Die-attach thermal model,in_review,done,2026-09-07 14:06
+HEL-0789,E24,P1,Refresh timing coverage,in_progress,in_review,2026-09-11 13:08
+HEL-0793,E24,P3,Die-attach thermal model,todo,in_progress,2026-09-14 10:33
+HEL-0793,E24,P3,Die-attach thermal model,in_progress,in_review,2026-09-16 09:28
+HEL-0793,E24,P3,Die-attach thermal model,in_review,done,2026-09-16 12:20
+HEL-0794,E24,P3,Thermal via layout,todo,in_progress,2026-09-16 14:07
+HEL-0794,E24,P3,Thermal via layout,in_progress,in_review,2026-09-21 10:11
+HEL-0794,E24,P3,Thermal via layout,in_review,done,2026-09-24 14:03
+HEL-0795,E24,P3,Hotspot measurement,todo,in_progress,2026-09-24 15:25
+HEL-0795,E24,P3,Hotspot measurement,in_progress,in_review,2026-09-25 10:58
+HEL-0789,E24,P1,Refresh timing coverage,in_review,done,2026-09-29 11:38
+HEL-0795,E24,P3,Hotspot measurement,in_review,done,2026-09-29 13:46
+HEL-0796,E24,P3,Warpage simulation,todo,in_progress,2026-09-30 14:39
+HEL-0796,E24,P3,Warpage simulation,in_progress,in_review,2026-10-02 12:37
+HEL-0796,E24,P3,Warpage simulation,in_review,done,2026-10-05 10:10
+HEL-0797,E24,P3,Warpage simulation,todo,in_progress,2026-10-06 10:21
+HEL-0797,E24,P3,Warpage simulation,in_progress,in_review,2026-10-07 10:59
+HEL-0797,E24,P3,Warpage simulation,in_review,done,2026-10-09 10:40
+HEL-0798,E24,P3,Die-attach thermal model,todo,in_progress,2026-10-12 15:13
+HEL-0798,E24,P3,Die-attach thermal model,in_progress,in_review,2026-10-13 11:00
+HEL-0798,E24,P3,Die-attach thermal model,in_review,done,2026-10-13 14:06
+HEL-0799,E24,P3,Warpage simulation,todo,in_progress,2026-10-14 15:11
+HEL-0799,E24,P3,Warpage simulation,in_progress,in_review,2026-10-15 09:57
+HEL-0799,E24,P3,Warpage simulation,in_review,done,2026-10-15 13:03
+HEL-0800,E24,P3,Thermal via layout,todo,in_progress,2026-10-15 14:26
+HEL-0800,E24,P3,Thermal via layout,in_progress,in_review,2026-10-21 12:37
+HEL-0800,E24,P3,Thermal via layout,in_review,done,2026-10-21 15:29
+HEL-0801,E24,P1,Read-leveling testbench,todo,in_progress,2026-10-22 10:10
+HEL-0802,E24,P3,Warpage simulation,todo,in_progress,2026-10-22 13:22
+HEL-0802,E24,P3,Warpage simulation,in_progress,in_review,2026-10-26 10:07
+HEL-0802,E24,P3,Warpage simulation,in_review,done,2026-10-27 10:48
+HEL-0803,E24,P3,Warpage simulation,todo,in_progress,2026-10-27 12:42
+HEL-0803,E24,P3,Warpage simulation,in_progress,in_review,2026-10-28 15:32
+HEL-0801,E24,P1,Read-leveling testbench,in_progress,in_review,2026-10-29 11:09
+HEL-0803,E24,P3,Warpage simulation,in_review,done,2026-10-29 15:24
+HEL-0804,E24,P3,Die-attach thermal model,todo,in_progress,2026-11-03 09:57
+HEL-0804,E24,P3,Die-attach thermal model,in_progress,in_review,2026-11-03 14:55
+HEL-0804,E24,P3,Die-attach thermal model,in_review,done,2026-11-04 13:48
+HEL-0805,E24,P3,Heat spreader options,todo,in_progress,2026-11-04 14:43
+HEL-0805,E24,P3,Heat spreader options,in_progress,in_review,2026-11-05 12:43
+HEL-0801,E24,P1,Read-leveling testbench,in_review,done,2026-11-06 15:18
+HEL-0805,E24,P3,Heat spreader options,in_review,done,2026-11-09 09:46
+HEL-0806,E24,P3,Thermal via layout,todo,in_progress,2026-11-10 09:49
+HEL-0806,E24,P3,Thermal via layout,in_progress,in_review,2026-11-11 13:27
+HEL-0806,E24,P3,Thermal via layout,in_review,done,2026-11-16 10:02
+HEL-0807,E24,P3,Hotspot measurement,todo,in_progress,2026-11-18 09:48
+HEL-0807,E24,P3,Hotspot measurement,in_progress,in_review,2026-11-18 11:27
+HEL-0807,E24,P3,Hotspot measurement,in_review,done,2026-11-19 11:03
+HEL-0808,E24,P3,Die-attach thermal model,todo,in_progress,2026-11-24 10:52
+HEL-0808,E24,P3,Die-attach thermal model,in_progress,in_review,2026-11-30 13:38
+HEL-0808,E24,P3,Die-attach thermal model,in_review,done,2026-12-01 11:14
+HEL-0809,E24,P1,Memory controller assertions,todo,in_progress,2026-12-01 14:46
+HEL-0810,E24,P3,Die-attach thermal model,todo,in_progress,2026-12-02 14:46
+HEL-0810,E24,P3,Die-attach thermal model,in_progress,in_review,2026-12-03 15:22
+HEL-0810,E24,P3,Die-attach thermal model,in_review,done,2026-12-09 11:31
+HEL-0811,E24,P3,Die-attach thermal model,todo,in_progress,2026-12-10 15:01
+HEL-0811,E24,P3,Die-attach thermal model,in_progress,in_review,2026-12-11 10:45
+HEL-0811,E24,P3,Die-attach thermal model,in_review,done,2026-12-11 12:33
+HEL-0812,E24,P3,Hotspot measurement,todo,in_progress,2026-12-14 09:44
+HEL-0812,E24,P3,Hotspot measurement,in_progress,in_review,2026-12-15 11:20
+HEL-0812,E24,P3,Hotspot measurement,in_review,done,2026-12-16 10:01
+HEL-0813,E24,P3,Thermal via layout,todo,in_progress,2026-12-16 13:55
+HEL-0809,E24,P1,Memory controller assertions,in_progress,in_review,2026-12-17 10:36
+HEL-0813,E24,P3,Thermal via layout,in_progress,in_review,2026-12-18 10:25
+HEL-0813,E24,P3,Thermal via layout,in_review,done,2026-12-18 14:50
+HEL-0809,E24,P1,Memory controller assertions,in_review,done,2026-12-21 13:55
+HEL-0814,E24,P3,Thermal via layout,todo,in_progress,2026-12-21 14:47
+HEL-0814,E24,P3,Thermal via layout,in_progress,in_review,2026-12-24 10:05
+HEL-0814,E24,P3,Thermal via layout,in_review,done,2026-12-24 15:34
+HEL-0815,E25,P3,Die-attach thermal model,todo,in_progress,2026-07-01 09:20
+HEL-0815,E25,P3,Die-attach thermal model,in_progress,in_review,2026-07-01 12:14
+HEL-0816,E25,P1,Write-leveling checks,todo,in_progress,2026-07-01 13:20
+HEL-0816,E25,P1,Write-leveling checks,in_progress,in_review,2026-07-07 12:39
+HEL-0815,E25,P3,Die-attach thermal model,in_review,done,2026-07-08 11:43
+HEL-0816,E25,P1,Write-leveling checks,in_review,done,2026-07-08 14:07
+HEL-0817,E25,P3,Hotspot measurement,todo,in_progress,2026-07-10 09:12
+HEL-0817,E25,P3,Hotspot measurement,in_progress,in_review,2026-07-13 16:19
+HEL-0818,E25,P1,Ecc error injection,todo,in_progress,2026-07-14 10:48
+HEL-0817,E25,P3,Hotspot measurement,in_review,done,2026-07-14 13:24
+HEL-0819,E25,P3,Thermal via layout,todo,in_progress,2026-07-14 14:13
+HEL-0819,E25,P3,Thermal via layout,in_progress,in_review,2026-07-15 14:10
+HEL-0819,E25,P3,Thermal via layout,in_review,done,2026-07-16 10:47
+HEL-0820,E25,P3,Heat spreader options,todo,in_progress,2026-07-16 15:43
+HEL-0820,E25,P3,Heat spreader options,in_progress,in_review,2026-07-17 09:25
+HEL-0820,E25,P3,Heat spreader options,in_review,done,2026-07-21 08:41
+HEL-0821,E25,P3,Heat spreader options,todo,in_progress,2026-07-22 09:07
+HEL-0821,E25,P3,Heat spreader options,in_progress,in_review,2026-07-22 15:52
+HEL-0821,E25,P3,Heat spreader options,in_review,done,2026-07-24 11:58
+HEL-0822,E25,P3,Hotspot measurement,todo,in_progress,2026-08-10 10:04
+HEL-0822,E25,P3,Hotspot measurement,in_progress,in_review,2026-08-10 13:57
+HEL-0822,E25,P3,Hotspot measurement,in_review,done,2026-08-11 14:05
+HEL-0823,E25,P3,Heat spreader options,todo,in_progress,2026-08-11 15:37
+HEL-0823,E25,P3,Heat spreader options,in_progress,in_review,2026-08-12 16:02
+HEL-0823,E25,P3,Heat spreader options,in_review,done,2026-08-14 14:20
+HEL-0824,E25,P3,Hotspot measurement,todo,in_progress,2026-08-17 09:11
+HEL-0824,E25,P3,Hotspot measurement,in_progress,in_review,2026-08-20 12:08
+HEL-0824,E25,P3,Hotspot measurement,in_review,done,2026-08-20 16:07
+HEL-0818,E25,P1,Ecc error injection,in_progress,in_review,2026-08-21 12:30
+HEL-0825,E25,P3,Die-attach thermal model,todo,in_progress,2026-08-24 11:33
+HEL-0825,E25,P3,Die-attach thermal model,in_progress,in_review,2026-08-24 13:26
+HEL-0825,E25,P3,Die-attach thermal model,in_review,done,2026-08-25 09:35
+HEL-0826,E25,P3,Hotspot measurement,todo,in_progress,2026-08-25 12:02
+HEL-0826,E25,P3,Hotspot measurement,in_progress,in_review,2026-08-25 14:00
+HEL-0826,E25,P3,Hotspot measurement,in_review,done,2026-08-26 15:27
+HEL-0818,E25,P1,Ecc error injection,in_review,done,2026-08-28 12:33
+HEL-0827,E25,P3,Interposer stress model,todo,in_progress,2026-08-28 16:02
+HEL-0827,E25,P3,Interposer stress model,in_progress,in_review,2026-08-31 12:33
+HEL-0827,E25,P3,Interposer stress model,in_review,done,2026-09-01 11:10
+HEL-0828,E25,P3,Interposer stress model,todo,in_progress,2026-09-03 08:52
+HEL-0828,E25,P3,Interposer stress model,in_progress,in_review,2026-09-03 11:24
+HEL-0829,E25,P1,Read-leveling testbench,todo,in_progress,2026-09-03 13:07
+HEL-0828,E25,P3,Interposer stress model,in_review,done,2026-09-03 14:44
+HEL-0830,E25,P3,Hotspot measurement,todo,in_progress,2026-09-04 12:52
+HEL-0830,E25,P3,Hotspot measurement,in_progress,in_review,2026-09-07 12:48
+HEL-0830,E25,P3,Hotspot measurement,in_review,done,2026-09-08 13:47
+HEL-0831,E25,P3,Interposer stress model,todo,in_progress,2026-09-09 12:42
+HEL-0831,E25,P3,Interposer stress model,in_progress,in_review,2026-09-09 15:47
+HEL-0831,E25,P3,Interposer stress model,in_review,done,2026-09-10 09:31
+HEL-0832,E25,P3,Die-attach thermal model,todo,in_progress,2026-09-10 11:04
+HEL-0829,E25,P1,Read-leveling testbench,in_progress,in_review,2026-09-16 10:29
+HEL-0829,E25,P1,Read-leveling testbench,in_review,done,2026-09-16 15:40
+HEL-0832,E25,P3,Die-attach thermal model,in_progress,in_review,2026-09-17 10:46
+HEL-0832,E25,P3,Die-attach thermal model,in_review,done,2026-09-17 13:54
+HEL-0833,E25,P3,Hotspot measurement,todo,in_progress,2026-09-21 14:38
+HEL-0833,E25,P3,Hotspot measurement,in_progress,in_review,2026-09-21 16:20
+HEL-0833,E25,P3,Hotspot measurement,in_review,done,2026-09-22 10:17
+HEL-0834,E25,P1,Refresh timing coverage,todo,in_progress,2026-09-24 10:08
+HEL-0835,E25,P3,Die-attach thermal model,todo,in_progress,2026-09-24 11:41
+HEL-0834,E25,P1,Refresh timing coverage,in_progress,in_review,2026-09-25 09:23
+HEL-0835,E25,P3,Die-attach thermal model,in_progress,in_review,2026-09-28 14:41
+HEL-0835,E25,P3,Die-attach thermal model,in_review,done,2026-09-30 09:55
+HEL-0836,E25,P3,Warpage simulation,todo,in_progress,2026-10-01 14:32
+HEL-0836,E25,P3,Warpage simulation,in_progress,in_review,2026-10-06 13:16
+HEL-0836,E25,P3,Warpage simulation,in_review,done,2026-10-07 13:22
+HEL-0837,E25,P3,Heat spreader options,todo,in_progress,2026-10-08 16:00
+HEL-0837,E25,P3,Heat spreader options,in_progress,in_review,2026-10-09 09:24
+HEL-0837,E25,P3,Heat spreader options,in_review,done,2026-10-12 08:55
+HEL-0838,E25,P3,Hotspot measurement,todo,in_progress,2026-10-12 11:01
+HEL-0838,E25,P3,Hotspot measurement,in_progress,in_review,2026-10-13 16:23
+HEL-0838,E25,P3,Hotspot measurement,in_review,done,2026-10-14 10:45
+HEL-0834,E25,P1,Refresh timing coverage,in_review,done,2026-10-14 12:25
+HEL-0839,E25,P3,Heat spreader options,todo,in_progress,2026-10-20 08:19
+HEL-0839,E25,P3,Heat spreader options,in_progress,in_review,2026-10-20 13:39
+HEL-0839,E25,P3,Heat spreader options,in_review,done,2026-10-20 16:19
+HEL-0840,E25,P3,Warpage simulation,todo,in_progress,2026-10-21 10:15
+HEL-0840,E25,P3,Warpage simulation,in_progress,in_review,2026-10-23 10:47
+HEL-0840,E25,P3,Warpage simulation,in_review,done,2026-10-23 15:08
+HEL-0841,E25,P3,Heat spreader options,todo,in_progress,2026-10-26 09:08
+HEL-0841,E25,P3,Heat spreader options,in_progress,in_review,2026-10-26 13:20
+HEL-0841,E25,P3,Heat spreader options,in_review,done,2026-10-28 09:16
+HEL-0842,E25,P3,Die-attach thermal model,todo,in_progress,2026-10-28 15:48
+HEL-0842,E25,P3,Die-attach thermal model,in_progress,in_review,2026-10-29 11:52
+HEL-0842,E25,P3,Die-attach thermal model,in_review,done,2026-10-29 15:34
+HEL-0843,E25,P3,Hotspot measurement,todo,in_progress,2026-10-30 14:50
+HEL-0844,E25,P1,Write-leveling checks,todo,in_progress,2026-11-03 09:13
+HEL-0843,E25,P3,Hotspot measurement,in_progress,in_review,2026-11-03 12:44
+HEL-0843,E25,P3,Hotspot measurement,in_review,done,2026-11-03 15:53
+HEL-0845,E25,P3,Hotspot measurement,todo,in_progress,2026-11-09 13:04
+HEL-0845,E25,P3,Hotspot measurement,in_progress,in_review,2026-11-11 11:51
+HEL-0845,E25,P3,Hotspot measurement,in_review,done,2026-11-13 09:55
+HEL-0846,E25,P3,Hotspot measurement,todo,in_progress,2026-11-16 12:39
+HEL-0846,E25,P3,Hotspot measurement,in_progress,in_review,2026-11-16 15:53
+HEL-0846,E25,P3,Hotspot measurement,in_review,done,2026-11-17 09:51
+HEL-0847,E25,P3,Die-attach thermal model,todo,in_progress,2026-11-17 11:28
+HEL-0847,E25,P3,Die-attach thermal model,in_progress,in_review,2026-11-19 08:49
+HEL-0847,E25,P3,Die-attach thermal model,in_review,done,2026-11-19 12:13
+HEL-0848,E25,P3,Die-attach thermal model,todo,in_progress,2026-11-19 15:56
+HEL-0848,E25,P3,Die-attach thermal model,in_progress,in_review,2026-11-20 13:12
+HEL-0848,E25,P3,Die-attach thermal model,in_review,done,2026-11-24 09:35
+HEL-0849,E25,P3,Hotspot measurement,todo,in_progress,2026-11-24 13:55
+HEL-0849,E25,P3,Hotspot measurement,in_progress,in_review,2026-11-25 13:06
+HEL-0849,E25,P3,Hotspot measurement,in_review,done,2026-11-26 13:49
+HEL-0850,E25,P3,Thermal via layout,todo,in_progress,2026-12-01 10:03
+HEL-0850,E25,P3,Thermal via layout,in_progress,in_review,2026-12-01 13:25
+HEL-0850,E25,P3,Thermal via layout,in_review,done,2026-12-02 11:39
+HEL-0851,E25,P3,Warpage simulation,todo,in_progress,2026-12-07 10:27
+HEL-0851,E25,P3,Warpage simulation,in_progress,in_review,2026-12-07 13:11
+HEL-0851,E25,P3,Warpage simulation,in_review,done,2026-12-09 15:33
+HEL-0852,E25,P3,Hotspot measurement,todo,in_progress,2026-12-10 11:50
+HEL-0852,E25,P3,Hotspot measurement,in_progress,in_review,2026-12-10 14:54
+HEL-0852,E25,P3,Hotspot measurement,in_review,done,2026-12-10 15:55
+HEL-0853,E25,P3,Warpage simulation,todo,in_progress,2026-12-11 13:47
+HEL-0853,E25,P3,Warpage simulation,in_progress,in_review,2026-12-11 16:11
+HEL-0853,E25,P3,Warpage simulation,in_review,done,2026-12-14 10:41
+HEL-0854,E25,P3,Warpage simulation,todo,in_progress,2026-12-14 13:35
+HEL-0844,E25,P1,Write-leveling checks,in_progress,in_review,2026-12-14 14:51
+HEL-0854,E25,P3,Warpage simulation,in_progress,in_review,2026-12-15 09:34
+HEL-0854,E25,P3,Warpage simulation,in_review,done,2026-12-16 09:21
+HEL-0855,E25,P3,Die-attach thermal model,todo,in_progress,2026-12-17 11:42
+HEL-0855,E25,P3,Die-attach thermal model,in_progress,in_review,2026-12-18 13:23
+HEL-0855,E25,P3,Die-attach thermal model,in_review,done,2026-12-21 09:02
+HEL-0844,E25,P1,Write-leveling checks,in_review,done,2026-12-22 10:52
+HEL-0856,E25,P3,Hotspot measurement,todo,in_progress,2026-12-24 14:43

@@ -1,0 +1,5 @@
+project_id,name,is_wbso,allocated_hours
+P1,Memory interface verification,True,7000
+P2,Compiler for the SIMD processor array,True,4300
+P3,Thermal behaviour of advanced packaging,True,4500
+P9,Customer demo preparation,False,0
