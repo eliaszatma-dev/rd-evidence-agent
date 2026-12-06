@@ -1,2 +1,3 @@
 # rd-evidence-agent
-AI agent that turns engineers' work trail into audit-ready R&amp;D tax-credit evidence (WBSO). Demo on fictional data.
+
+An AI-assisted system that turns the trail engineers already leave — calendar events, tickets, commits, simulation jobs and lab bookings — into audit-ready evidence for the Dutch R&D tax credit (WBSO). The agent drafts each engineer's day, the engineer confirms it in seconds, deterministic rules check it, and finance gets a ledger, a dashboard and an audit pack. This is a portfolio project that runs **only on fictional data**: the company (Helio Silicon BV), its people and all their activity are invented, and no real people, companies or personal data appear anywhere in this repo.
